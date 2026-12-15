@@ -1,14 +1,14 @@
 ﻿# ATLAS Development Roadmap
 
 ## PHASE 1 — FOUNDATION
-Status: In Progress
+Status: Completed
 
 - [x] Membuat struktur folder ATLAS.
-- [ ] Membuat dokumentasi visi.
-- [ ] Membuat dokumentasi arsitektur.
-- [ ] Membuat roadmap.
-- [ ] Menentukan standar coding dan aset.
-- [ ] Menginisialisasi Git.
+- [x] Membuat dokumentasi visi.
+- [x] Membuat dokumentasi arsitektur.
+- [x] Membuat roadmap.
+- [x] Menentukan standar coding dan aset.
+- [x] Menginisialisasi Git.
 
 ## PHASE 2 — CORE WORKFLOW
 

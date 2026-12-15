@@ -11,12 +11,13 @@ Status: Completed
 - [x] Menginisialisasi Git.
 
 ## PHASE 2 — CORE WORKFLOW
+Status: Completed
 
-- Membuat format task yang konsisten.
-- Menentukan alur Hermes ke OpenCode.
-- Menentukan aturan penggunaan model premium.
-- Membuat sistem laporan pekerjaan.
-- Membuat dokumentasi perubahan.
+- [x] Membuat format task yang konsisten.
+- [x] Menentukan alur Hermes ke OpenCode.
+- [x] Menentukan aturan penggunaan model premium.
+- [x] Membuat sistem laporan pekerjaan.
+- [x] Membuat dokumentasi perubahan.
 
 ## PHASE 3 — QUALITY ASSURANCE
 

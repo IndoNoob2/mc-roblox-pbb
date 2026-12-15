@@ -1,0 +1,69 @@
+=== CRASHED SUITE: Test-GitStatusMonitor.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-GitStatusMonitor.ps1:73 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...status_b241203c:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+=== CRASHED SUITE: Test-CheckpointManager.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-CheckpointManager.ps1:63 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...est_cp_516d8dd1:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+=== CRASHED SUITE: Test-CommitManager.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-CommitManager.ps1:59 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...commit_7de259f3:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+=== CRASHED SUITE: Test-HistoryHelper.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-HistoryHelper.ps1:59 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...t_hist_9a04238a:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+=== CRASHED SUITE: Test-RollbackProtection.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-RollbackProtection.ps1:81 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...est_rb_9e523bb6:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+=== CRASHED SUITE: Test-QAGate.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-QAGate.ps1:126 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...est_qa_5a655a4d:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+=== CRASHED SUITE: Test-GitManagerIntegration.ps1 (Exit 1) ===
+Test-Path : Illegal characters in path.
+At D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-GitManagerIntegration.ps1:159 char:13
++         if (Test-Path $workDir) { Remove-Item -Recurse -Force $workDi ...
++             ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (C:\Users\acer n...st_int_6b4c385e:String) [Test-Path], ArgumentExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsArgumentError,Microsoft.PowerShell.Commands.TestPathCommand
+ 

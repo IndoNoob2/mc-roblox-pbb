@@ -14,10 +14,18 @@ Central change log for Project ATLAS. Follows `KNOWLEDGE/changelog_standard.md`.
 ## [Unreleased]
 
 ### Added
+- **Task ID:** `ATLAS-GIT-005` | **Commit:** Pending commit | **Verification:** Command/Test Verified (`Test-RollbackProtection.ps1`, 7/7 passed)
+  - Implemented safe Git Rollback Protection (`SYSTEMS/GIT_MANAGER/scripts/Restore-AtlasCheckpoint.ps1`) with `Preview`, `ScopedRestore`, and history-preserving `FullRecovery` (`git revert`), blob-hash verification, and `rollback_history.json` logging.
+- **Task ID:** `ATLAS-GIT-006` | **Commit:** Pending commit | **Verification:** Command/Test Verified (`Test-QAGate.ps1`, 12/12 passed)
+  - Implemented standalone QA Gate (`SYSTEMS/GIT_MANAGER/scripts/Test-AtlasQAGate.ps1`) with `QA/qa_review_template.md` parsing, verdict/severity/evidence enforcement, SHA-256 tamper detection, scope checks, and integration with `New-AtlasCommit.ps1`.
+- **Task ID:** `ATLAS-GIT-007` | **Commit:** Pending commit | **Verification:** Command/Test Verified (`Invoke-AtlasGitManagerTests.ps1`, 7 suites, 43/43 passed)
+  - Created full isolated Git Manager test suite (`SYSTEMS/GIT_MANAGER/tests/*.ps1`), master test runner (`SYSTEMS/GIT_MANAGER/scripts/Invoke-AtlasGitManagerTests.ps1`), and recorded test report (`QA/test_results/ATLAS-GIT-007_test_results.md`).
 - **Task ID:** `ATLAS-P2-CHANGELOG-001` | **Commit:** Pending commit | **Verification:** Manual Inspection
   - Created ATLAS Change Documentation System (`KNOWLEDGE/changelog_standard.md`, `CHANGELOG/CHANGELOG.md`, `CHANGELOG/entry_template.md`).
 
 ### Changed
+- **Task ID:** `ATLAS-GIT-005` / `ATLAS-GIT-006` / `ATLAS-GIT-007` | **Commit:** Pending commit | **Verification:** Command/Test Verified + Manual Inspection
+  - Integrated QA Gate into `SYSTEMS/GIT_MANAGER/scripts/New-AtlasCommit.ps1`, updated `SYSTEMS/GIT_MANAGER/README.md`, and marked verified acceptance criteria in `KNOWLEDGE/git_manager_implementation_roadmap.md`.
 - **Task ID:** `ATLAS-P2-CHANGELOG-001` | **Commit:** Pending commit | **Verification:** Manual Inspection
   - Updated `PROJECT/roadmap.md` Phase 2 checklist and marked Phase 2 `Completed`.
 

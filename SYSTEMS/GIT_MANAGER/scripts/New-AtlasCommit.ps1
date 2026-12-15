@@ -14,6 +14,13 @@
     Explicit list of repo-relative file paths approved for staging and commit.
 .PARAMETER Approve
     Required explicit approval switch to allow staging and committing.
+.PARAMETER QAReportPath
+    Optional path to a completed QA Review report. When provided (or with -RequireQAGate),
+    Test-AtlasQAGate.ps1 must return Approved (Exit 0) before staging or committing.
+.PARAMETER ExpectedQAReportHash
+    Optional SHA-256 hash of the approved QA report passed to Test-AtlasQAGate.ps1.
+.PARAMETER RequireQAGate
+    Enforces QA Gate verification before commit (requires -QAReportPath).
 .PARAMETER Path
     Target Git repository directory. Defaults to current working directory.
 .PARAMETER Json
@@ -29,6 +36,7 @@
       6 = Empty or invalid FilesInScope (wildcard, traversal, or missing file)
       7 = Explicit approval required (-Approve not specified)
       8 = Out-of-scope staged changes detected — aborted without modifying index
+      9 = Blocked by QA Gate (missing, unapproved, or failed QA review)
 #>
 [CmdletBinding()]
 param(
@@ -41,6 +49,12 @@ param(
     [string[]]$FilesInScope = @(),
 
     [switch]$Approve,
+
+    [string]$QAReportPath = '',
+
+    [string]$ExpectedQAReportHash = '',
+
+    [switch]$RequireQAGate,
 
     [string]$Path = (Get-Location).Path,
 
@@ -139,6 +153,8 @@ $report = [ordered]@{
     Branch                = $null
     CommitStatus          = 'Failed'
     Approved              = [bool]$Approve
+    QAGateChecked         = $false
+    QAGateStatus          = 'NotRequested'
     FormattedMessage      = $null
     CommitHash            = $null
     CommitVerified        = $false
@@ -304,6 +320,61 @@ if (-not $Approve) {
     $report.CommitStatus = 'ApprovalRequired'
     $report.Error = 'Explicit approval required. Re-run with -Approve to stage FilesInScope and create commit.'
     Write-CommitResultAndExit -Report $report -Code 7 -AsJson:$Json
+}
+
+# 6b. Enforce QA Gate when -QAReportPath or -RequireQAGate is provided
+if ($RequireQAGate -or -not [string]::IsNullOrWhiteSpace($QAReportPath)) {
+    $report.QAGateChecked = $true
+    if ([string]::IsNullOrWhiteSpace($QAReportPath)) {
+        $report.QAGateStatus = 'MissingQAReport'
+        $report.CommitStatus = 'BlockedByQAGate'
+        $report.Error = 'QA Gate required (-RequireQAGate) but -QAReportPath was not provided.'
+        Write-CommitResultAndExit -Report $report -Code 9 -AsJson:$Json
+    }
+
+    $qaScript = Join-Path $PSScriptRoot 'Test-AtlasQAGate.ps1'
+    if (-not (Test-Path -LiteralPath $qaScript)) {
+        $report.QAGateStatus = 'DependencyMissing'
+        $report.CommitStatus = 'BlockedByQAGate'
+        $report.Error = "Required QA Gate script not found: $qaScript"
+        Write-CommitResultAndExit -Report $report -Code 9 -AsJson:$Json
+    }
+
+    $qaArgs = @{
+        TaskID       = $TaskID
+        QAReportPath = $QAReportPath
+        FilesInScope = $report.FilesInScope
+        Path         = $repoRoot
+        Json         = $true
+    }
+    if (-not [string]::IsNullOrWhiteSpace($ExpectedQAReportHash)) {
+        $qaArgs['ExpectedReportHash'] = $ExpectedQAReportHash
+    }
+
+    $prevPrefQa = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    try {
+        $qaRaw = & $qaScript @qaArgs 2>&1
+        $qaCode = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $prevPrefQa
+    }
+
+    try {
+        $qaObj = (($qaRaw | ForEach-Object { $_.ToString() }) -join "`n") | ConvertFrom-Json
+        $report.QAGateStatus = $qaObj.GateStatus
+        if ($qaCode -ne 0 -or -not $qaObj.ApprovalEligibility) {
+            $reasons = if (@($qaObj.BlockingReasons).Count -gt 0) { @($qaObj.BlockingReasons) -join '; ' } else { "QA Gate exit code $qaCode" }
+            $report.CommitStatus = 'BlockedByQAGate'
+            $report.Error = "QA Gate blocked commit ($($qaObj.GateStatus)): $reasons"
+            Write-CommitResultAndExit -Report $report -Code 9 -AsJson:$Json
+        }
+    } catch {
+        $report.QAGateStatus = 'ParseFailed'
+        $report.CommitStatus = 'BlockedByQAGate'
+        $report.Error = "Failed to parse QA Gate output (exit $qaCode): $($_.Exception.Message)"
+        Write-CommitResultAndExit -Report $report -Code 9 -AsJson:$Json
+    }
 }
 
 # 7. Stage ONLY explicitly approved files (never git add .)

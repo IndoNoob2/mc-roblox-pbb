@@ -1,0 +1,48 @@
+=== CRASHED SUITE: Test-GitStatusMonitor.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-GitStatusMonitor.ps1 : A parameter cannot be found that matches parameter name 
+'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-GitStatusMonitor.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-GitStatusMonitor.ps1
+ 
+
+=== CRASHED SUITE: Test-CheckpointManager.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-CheckpointManager.ps1 : A parameter cannot be found that matches parameter 
+name 'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-CheckpointManager.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-CheckpointManager.ps1
+ 
+
+=== CRASHED SUITE: Test-CommitManager.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-CommitManager.ps1 : A parameter cannot be found that matches parameter name 
+'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-CommitManager.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-CommitManager.ps1
+ 
+
+=== CRASHED SUITE: Test-HistoryHelper.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-HistoryHelper.ps1 : A parameter cannot be found that matches parameter name 
+'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-HistoryHelper.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-HistoryHelper.ps1
+ 
+
+=== CRASHED SUITE: Test-RollbackProtection.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-RollbackProtection.ps1 : A parameter cannot be found that matches parameter 
+name 'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-RollbackProtection.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-RollbackProtection.ps1
+ 
+
+=== CRASHED SUITE: Test-QAGate.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-QAGate.ps1 : A parameter cannot be found that matches parameter name 'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-QAGate.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-QAGate.ps1
+ 
+
+=== CRASHED SUITE: Test-GitManagerIntegration.ps1 (Exit 1) ===
+D:\ATLAS\SYSTEMS\GIT_MANAGER\tests\Test-GitManagerIntegration.ps1 : A parameter cannot be found that matches parameter 
+name 'Json'.
+    + CategoryInfo          : InvalidArgument: (:) [Test-GitManagerIntegration.ps1], ParentContainsErrorRecordExceptio 
+   n
+    + FullyQualifiedErrorId : NamedParameterNotFound,Test-GitManagerIntegration.ps1
+ 

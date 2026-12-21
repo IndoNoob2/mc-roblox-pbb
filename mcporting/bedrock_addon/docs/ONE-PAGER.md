@@ -10,7 +10,9 @@
 - **Who Plays:** Solo or multiplayer (LAN / Realm / BDS) on Windows, Mobile (Android/iOS), and Consoles (via Realm).
 - **Core Loop:** **Explore → Encounter → Battle → Capture → Train/Evolve → Challenge Gyms & Trade/PvP**.
 - **Session Length:** 15–60+ minutes, auto-saved persistently to world dynamic properties.
-- **In Scope:** Complete Gen 1–7 creature database (950 entries / 802 species), Showdown-faithful turn-based BattleEngine (717 moves, 196 abilities, 346 items, 27 statuses, 18×18 TypeChart), 31 Capture Balls (incl. 18 custom 3.5× Type Balls), 374 Evolution rules, Breeding/Day Care/Hatching, 5-Pouch Bag (668 items) + 118 infinite TMs, 50-Box PC Storage, 3 Currencies (`Pokédollars`, `BP`, and **`Crystals`** replacing all Roblox Robux monetization), 5 Shop modes + Crystal Shop + Fixed Lucky Lotto, Multiplayer Atomic Trade, 1v1/2v2 PvP + ELO (`StandardPVPd`), Underwater Mining (`14×10`), Poké Ball Stamps (`832`), 104+ Story Quests, and `/scriptevent roria_rpg:selftest`.
+- **In Scope (Gen 1–2 Target Architecture):**
+  - **Implemented & Statically Validated (Milestone 1 Foundation):** Gen 1–2 creature database (`251` species, `src/data/species.json`, `evolutions.json`, `abilities.json`, `balls.json`), `34` Capture Balls (`16` Standard + `18` custom `3.5×` Type Balls), central `GameConfig` (`src/config.ts`), TypeScript + esbuild + ESLint + `node --test` pipeline, and `/scriptevent roria_rpg:selftest`.
+  - **Planned (Gameplay Milestones — NOT YET IMPLEMENTED):** Showdown-faithful turn-based BattleEngine, Breeding/Day Care/Hatching, 5-Pouch Bag + infinite TMs, 50-Box PC Storage, 3 Currencies (`Pokédollars`, `BP`, `Crystals`), 5 Shop modes + Crystal Shop + Fixed Lucky Lotto, Multiplayer Atomic Trade, 1v1/2v2 PvP + ELO (`StandardPVPd`), Underwater Mining (`14×10`), Poké Ball Stamps, and Story Quests.
 - **Explicitly Out of Scope / Removed:**
   - **All Admin Panels Removed:** Zero `HD Admin`, zero `Workspace.AdminPanel`, zero `OwnerAdmin` UI panels, zero `/skip` or `GiveAurSArceus` backdoors.
   - **No Roblox-Only Systems:** Zero `RorianBraviary`, zero Discord webhooks, zero 2015 CoreScripts, zero `ShutdownWarning`.

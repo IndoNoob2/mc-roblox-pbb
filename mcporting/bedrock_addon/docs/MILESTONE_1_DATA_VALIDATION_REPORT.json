@@ -1,0 +1,256 @@
+{
+  "valid": true,
+  "speciesCount": 251,
+  "expectedSpeciesCount": 251,
+  "missingDexIds": [],
+  "duplicateDexIds": [],
+  "duplicateIds": [],
+  "invalidReferences": [],
+  "missingRequiredFields": [],
+  "excludedCrossGenEvolutions": [
+    {
+      "fromDex": 52,
+      "fromId": "meowth",
+      "toDex": 863,
+      "toId": "perrserker"
+    },
+    {
+      "fromDex": 57,
+      "fromId": "primeape",
+      "toDex": 979,
+      "toId": "annihilape"
+    },
+    {
+      "fromDex": 82,
+      "fromId": "magneton",
+      "toDex": 462,
+      "toId": "magnezone"
+    },
+    {
+      "fromDex": 83,
+      "fromId": "farfetchd",
+      "toDex": 865,
+      "toId": "sirfetchd"
+    },
+    {
+      "fromDex": 108,
+      "fromId": "lickitung",
+      "toDex": 463,
+      "toId": "lickilicky"
+    },
+    {
+      "fromDex": 112,
+      "fromId": "rhydon",
+      "toDex": 464,
+      "toId": "rhyperior"
+    },
+    {
+      "fromDex": 440,
+      "fromId": "happiny",
+      "toDex": 113,
+      "toId": "chansey"
+    },
+    {
+      "fromDex": 114,
+      "fromId": "tangela",
+      "toDex": 465,
+      "toId": "tangrowth"
+    },
+    {
+      "fromDex": 439,
+      "fromId": "mime-jr",
+      "toDex": 122,
+      "toId": "mr-mime"
+    },
+    {
+      "fromDex": 122,
+      "fromId": "mr-mime",
+      "toDex": 866,
+      "toId": "mr-rime"
+    },
+    {
+      "fromDex": 123,
+      "fromId": "scyther",
+      "toDex": 900,
+      "toId": "kleavor"
+    },
+    {
+      "fromDex": 125,
+      "fromId": "electabuzz",
+      "toDex": 466,
+      "toId": "electivire"
+    },
+    {
+      "fromDex": 126,
+      "fromId": "magmar",
+      "toDex": 467,
+      "toId": "magmortar"
+    },
+    {
+      "fromDex": 133,
+      "fromId": "eevee",
+      "toDex": 470,
+      "toId": "leafeon"
+    },
+    {
+      "fromDex": 133,
+      "fromId": "eevee",
+      "toDex": 471,
+      "toId": "glaceon"
+    },
+    {
+      "fromDex": 133,
+      "fromId": "eevee",
+      "toDex": 700,
+      "toId": "sylveon"
+    },
+    {
+      "fromDex": 233,
+      "fromId": "porygon2",
+      "toDex": 474,
+      "toId": "porygon-z"
+    },
+    {
+      "fromDex": 446,
+      "fromId": "munchlax",
+      "toDex": 143,
+      "toId": "snorlax"
+    },
+    {
+      "fromDex": 176,
+      "fromId": "togetic",
+      "toDex": 468,
+      "toId": "togekiss"
+    },
+    {
+      "fromDex": 298,
+      "fromId": "azurill",
+      "toDex": 183,
+      "toId": "marill"
+    },
+    {
+      "fromDex": 438,
+      "fromId": "bonsly",
+      "toDex": 185,
+      "toId": "sudowoodo"
+    },
+    {
+      "fromDex": 190,
+      "fromId": "aipom",
+      "toDex": 424,
+      "toId": "ambipom"
+    },
+    {
+      "fromDex": 193,
+      "fromId": "yanma",
+      "toDex": 469,
+      "toId": "yanmega"
+    },
+    {
+      "fromDex": 194,
+      "fromId": "wooper",
+      "toDex": 980,
+      "toId": "clodsire"
+    },
+    {
+      "fromDex": 198,
+      "fromId": "murkrow",
+      "toDex": 430,
+      "toId": "honchkrow"
+    },
+    {
+      "fromDex": 200,
+      "fromId": "misdreavus",
+      "toDex": 429,
+      "toId": "mismagius"
+    },
+    {
+      "fromDex": 360,
+      "fromId": "wynaut",
+      "toDex": 202,
+      "toId": "wobbuffet"
+    },
+    {
+      "fromDex": 203,
+      "fromId": "girafarig",
+      "toDex": 981,
+      "toId": "farigiraf"
+    },
+    {
+      "fromDex": 206,
+      "fromId": "dunsparce",
+      "toDex": 982,
+      "toId": "dudunsparce"
+    },
+    {
+      "fromDex": 207,
+      "fromId": "gligar",
+      "toDex": 472,
+      "toId": "gliscor"
+    },
+    {
+      "fromDex": 211,
+      "fromId": "qwilfish",
+      "toDex": 904,
+      "toId": "overqwil"
+    },
+    {
+      "fromDex": 215,
+      "fromId": "sneasel",
+      "toDex": 461,
+      "toId": "weavile"
+    },
+    {
+      "fromDex": 215,
+      "fromId": "sneasel",
+      "toDex": 903,
+      "toId": "sneasler"
+    },
+    {
+      "fromDex": 217,
+      "fromId": "ursaring",
+      "toDex": 901,
+      "toId": "ursaluna"
+    },
+    {
+      "fromDex": 221,
+      "fromId": "piloswine",
+      "toDex": 473,
+      "toId": "mamoswine"
+    },
+    {
+      "fromDex": 222,
+      "fromId": "corsola",
+      "toDex": 864,
+      "toId": "cursola"
+    },
+    {
+      "fromDex": 458,
+      "fromId": "mantyke",
+      "toDex": 226,
+      "toId": "mantine"
+    },
+    {
+      "fromDex": 234,
+      "fromId": "stantler",
+      "toDex": 899,
+      "toId": "wyrdeer"
+    }
+  ],
+  "sourceConflicts": [
+    "DEC-015 precedence applied: 34 Capture Balls (16 Standard + 18 Type) from generate_tier1_assets.py / item_texture.json supersede older 31-ball docs."
+  ],
+  "sourceGaps": [
+    "moves, encounters, trainers, and non-ball items lack raw JSON/Lua source tables in workspace; not fabricated.",
+    "abilities.json contains Gen 1-2 ability IDs referenced by PokeAPI species; battle effect handlers remain unimplemented until gameplay milestone."
+  ],
+  "ballCount": 34,
+  "missingBallTextures": [],
+  "generatedPaths": [
+    "D:\\ATLAS\\mcporting\\bedrock_addon\\dist\\normalized\\gen1_2_normalized.json",
+    "D:\\ATLAS\\mcporting\\bedrock_addon\\src\\data\\species.json",
+    "D:\\ATLAS\\mcporting\\bedrock_addon\\src\\data\\evolutions.json",
+    "D:\\ATLAS\\mcporting\\bedrock_addon\\src\\data\\abilities.json",
+    "D:\\ATLAS\\mcporting\\bedrock_addon\\src\\data\\balls.json"
+  ]
+}

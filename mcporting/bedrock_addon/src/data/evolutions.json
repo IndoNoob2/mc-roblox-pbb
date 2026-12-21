@@ -1,0 +1,1737 @@
+[
+  {
+    "chainId": 1,
+    "fromDex": 1,
+    "fromId": "bulbasaur",
+    "toDex": 2,
+    "toId": "ivysaur",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 1,
+    "fromDex": 2,
+    "fromId": "ivysaur",
+    "toDex": 3,
+    "toId": "venusaur",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 32
+      }
+    ]
+  },
+  {
+    "chainId": 2,
+    "fromDex": 4,
+    "fromId": "charmander",
+    "toDex": 5,
+    "toId": "charmeleon",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 2,
+    "fromDex": 5,
+    "fromId": "charmeleon",
+    "toDex": 6,
+    "toId": "charizard",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 36
+      }
+    ]
+  },
+  {
+    "chainId": 3,
+    "fromDex": 7,
+    "fromId": "squirtle",
+    "toDex": 8,
+    "toId": "wartortle",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 3,
+    "fromDex": 8,
+    "fromId": "wartortle",
+    "toDex": 9,
+    "toId": "blastoise",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 36
+      }
+    ]
+  },
+  {
+    "chainId": 4,
+    "fromDex": 10,
+    "fromId": "caterpie",
+    "toDex": 11,
+    "toId": "metapod",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 7
+      }
+    ]
+  },
+  {
+    "chainId": 4,
+    "fromDex": 11,
+    "fromId": "metapod",
+    "toDex": 12,
+    "toId": "butterfree",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 10
+      }
+    ]
+  },
+  {
+    "chainId": 5,
+    "fromDex": 13,
+    "fromId": "weedle",
+    "toDex": 14,
+    "toId": "kakuna",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 7
+      }
+    ]
+  },
+  {
+    "chainId": 5,
+    "fromDex": 14,
+    "fromId": "kakuna",
+    "toDex": 15,
+    "toId": "beedrill",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 10
+      }
+    ]
+  },
+  {
+    "chainId": 6,
+    "fromDex": 16,
+    "fromId": "pidgey",
+    "toDex": 17,
+    "toId": "pidgeotto",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 18
+      }
+    ]
+  },
+  {
+    "chainId": 6,
+    "fromDex": 17,
+    "fromId": "pidgeotto",
+    "toDex": 18,
+    "toId": "pidgeot",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 36
+      }
+    ]
+  },
+  {
+    "chainId": 7,
+    "fromDex": 19,
+    "fromId": "rattata",
+    "toDex": 20,
+    "toId": "raticate",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 20,
+        "time_of_day": "night",
+        "required_pokemon_form": "rattata-alola",
+        "evolved_pokemon_form": "raticate-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 8,
+    "fromDex": 21,
+    "fromId": "spearow",
+    "toDex": 22,
+    "toId": "fearow",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20
+      }
+    ]
+  },
+  {
+    "chainId": 9,
+    "fromDex": 23,
+    "fromId": "ekans",
+    "toDex": 24,
+    "toId": "arbok",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 22
+      }
+    ]
+  },
+  {
+    "chainId": 10,
+    "fromDex": 172,
+    "fromId": "pichu",
+    "toDex": 25,
+    "toId": "pikachu",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 220
+      }
+    ]
+  },
+  {
+    "chainId": 10,
+    "fromDex": 25,
+    "fromId": "pikachu",
+    "toDex": 26,
+    "toId": "raichu",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "thunder-stone",
+        "required_pokemon_form": "pikachu"
+      },
+      {
+        "trigger": "use-item",
+        "item": "thunder-stone",
+        "region": "alola",
+        "required_pokemon_form": "pikachu",
+        "evolved_pokemon_form": "raichu-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 11,
+    "fromDex": 27,
+    "fromId": "sandshrew",
+    "toDex": 28,
+    "toId": "sandslash",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 22
+      },
+      {
+        "trigger": "use-item",
+        "item": "ice-stone",
+        "required_pokemon_form": "sandshrew-alola",
+        "evolved_pokemon_form": "sandslash-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 12,
+    "fromDex": 29,
+    "fromId": "nidoran-f",
+    "toDex": 30,
+    "toId": "nidorina",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 12,
+    "fromDex": 30,
+    "fromId": "nidorina",
+    "toDex": 31,
+    "toId": "nidoqueen",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "moon-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 13,
+    "fromDex": 32,
+    "fromId": "nidoran-m",
+    "toDex": 33,
+    "toId": "nidorino",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 13,
+    "fromDex": 33,
+    "fromId": "nidorino",
+    "toDex": 34,
+    "toId": "nidoking",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "moon-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 14,
+    "fromDex": 173,
+    "fromId": "cleffa",
+    "toDex": 35,
+    "toId": "clefairy",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160
+      }
+    ]
+  },
+  {
+    "chainId": 14,
+    "fromDex": 35,
+    "fromId": "clefairy",
+    "toDex": 36,
+    "toId": "clefable",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "moon-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 15,
+    "fromDex": 37,
+    "fromId": "vulpix",
+    "toDex": 38,
+    "toId": "ninetales",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "fire-stone"
+      },
+      {
+        "trigger": "use-item",
+        "item": "ice-stone",
+        "required_pokemon_form": "vulpix-alola",
+        "evolved_pokemon_form": "ninetales-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 16,
+    "fromDex": 174,
+    "fromId": "igglybuff",
+    "toDex": 39,
+    "toId": "jigglypuff",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160
+      }
+    ]
+  },
+  {
+    "chainId": 16,
+    "fromDex": 39,
+    "fromId": "jigglypuff",
+    "toDex": 40,
+    "toId": "wigglytuff",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "moon-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 17,
+    "fromDex": 41,
+    "fromId": "zubat",
+    "toDex": 42,
+    "toId": "golbat",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 22
+      }
+    ]
+  },
+  {
+    "chainId": 17,
+    "fromDex": 42,
+    "fromId": "golbat",
+    "toDex": 169,
+    "toId": "crobat",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160
+      }
+    ]
+  },
+  {
+    "chainId": 18,
+    "fromDex": 43,
+    "fromId": "oddish",
+    "toDex": 44,
+    "toId": "gloom",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 21
+      }
+    ]
+  },
+  {
+    "chainId": 18,
+    "fromDex": 44,
+    "fromId": "gloom",
+    "toDex": 45,
+    "toId": "vileplume",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "leaf-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 18,
+    "fromDex": 44,
+    "fromId": "gloom",
+    "toDex": 182,
+    "toId": "bellossom",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "sun-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 19,
+    "fromDex": 46,
+    "fromId": "paras",
+    "toDex": 47,
+    "toId": "parasect",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 24
+      }
+    ]
+  },
+  {
+    "chainId": 20,
+    "fromDex": 48,
+    "fromId": "venonat",
+    "toDex": 49,
+    "toId": "venomoth",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 31
+      }
+    ]
+  },
+  {
+    "chainId": 21,
+    "fromDex": 50,
+    "fromId": "diglett",
+    "toDex": 51,
+    "toId": "dugtrio",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 26
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 26,
+        "required_pokemon_form": "diglett-alola",
+        "evolved_pokemon_form": "dugtrio-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 22,
+    "fromDex": 52,
+    "fromId": "meowth",
+    "toDex": 53,
+    "toId": "persian",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 28
+      },
+      {
+        "trigger": "level-up",
+        "min_happiness": 160,
+        "required_pokemon_form": "meowth-alola",
+        "evolved_pokemon_form": "persian-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 23,
+    "fromDex": 54,
+    "fromId": "psyduck",
+    "toDex": 55,
+    "toId": "golduck",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 33
+      }
+    ]
+  },
+  {
+    "chainId": 24,
+    "fromDex": 56,
+    "fromId": "mankey",
+    "toDex": 57,
+    "toId": "primeape",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 28
+      }
+    ]
+  },
+  {
+    "chainId": 25,
+    "fromDex": 58,
+    "fromId": "growlithe",
+    "toDex": 59,
+    "toId": "arcanine",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "fire-stone"
+      },
+      {
+        "trigger": "use-item",
+        "item": "fire-stone",
+        "required_pokemon_form": "growlithe-hisui",
+        "evolved_pokemon_form": "arcanine-hisui"
+      }
+    ]
+  },
+  {
+    "chainId": 26,
+    "fromDex": 60,
+    "fromId": "poliwag",
+    "toDex": 61,
+    "toId": "poliwhirl",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 25
+      }
+    ]
+  },
+  {
+    "chainId": 26,
+    "fromDex": 61,
+    "fromId": "poliwhirl",
+    "toDex": 62,
+    "toId": "poliwrath",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "water-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 26,
+    "fromDex": 61,
+    "fromId": "poliwhirl",
+    "toDex": 186,
+    "toId": "politoed",
+    "requirements": [
+      {
+        "trigger": "trade",
+        "held_item": "kings-rock"
+      }
+    ]
+  },
+  {
+    "chainId": 27,
+    "fromDex": 63,
+    "fromId": "abra",
+    "toDex": 64,
+    "toId": "kadabra",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 27,
+    "fromDex": 64,
+    "fromId": "kadabra",
+    "toDex": 65,
+    "toId": "alakazam",
+    "requirements": [
+      {
+        "trigger": "trade"
+      },
+      {
+        "trigger": "use-item",
+        "item": "linking-cord"
+      }
+    ]
+  },
+  {
+    "chainId": 28,
+    "fromDex": 66,
+    "fromId": "machop",
+    "toDex": 67,
+    "toId": "machoke",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 28
+      }
+    ]
+  },
+  {
+    "chainId": 28,
+    "fromDex": 67,
+    "fromId": "machoke",
+    "toDex": 68,
+    "toId": "machamp",
+    "requirements": [
+      {
+        "trigger": "trade"
+      },
+      {
+        "trigger": "use-item",
+        "item": "linking-cord"
+      }
+    ]
+  },
+  {
+    "chainId": 29,
+    "fromDex": 69,
+    "fromId": "bellsprout",
+    "toDex": 70,
+    "toId": "weepinbell",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 21
+      }
+    ]
+  },
+  {
+    "chainId": 29,
+    "fromDex": 70,
+    "fromId": "weepinbell",
+    "toDex": 71,
+    "toId": "victreebel",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "leaf-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 30,
+    "fromDex": 72,
+    "fromId": "tentacool",
+    "toDex": 73,
+    "toId": "tentacruel",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 31,
+    "fromDex": 74,
+    "fromId": "geodude",
+    "toDex": 75,
+    "toId": "graveler",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 25
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 25,
+        "required_pokemon_form": "geodude-alola",
+        "evolved_pokemon_form": "graveler-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 31,
+    "fromDex": 75,
+    "fromId": "graveler",
+    "toDex": 76,
+    "toId": "golem",
+    "requirements": [
+      {
+        "trigger": "trade"
+      },
+      {
+        "trigger": "trade",
+        "required_pokemon_form": "graveler-alola",
+        "evolved_pokemon_form": "golem-alola"
+      },
+      {
+        "trigger": "use-item",
+        "item": "linking-cord"
+      }
+    ]
+  },
+  {
+    "chainId": 32,
+    "fromDex": 77,
+    "fromId": "ponyta",
+    "toDex": 78,
+    "toId": "rapidash",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 40
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 40,
+        "required_pokemon_form": "ponyta-galar",
+        "evolved_pokemon_form": "rapidash-galar"
+      }
+    ]
+  },
+  {
+    "chainId": 33,
+    "fromDex": 79,
+    "fromId": "slowpoke",
+    "toDex": 80,
+    "toId": "slowbro",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 37
+      },
+      {
+        "trigger": "use-item",
+        "item": "galarica-cuff",
+        "required_pokemon_form": "slowpoke-galar",
+        "evolved_pokemon_form": "slowbro-galar"
+      }
+    ]
+  },
+  {
+    "chainId": 33,
+    "fromDex": 79,
+    "fromId": "slowpoke",
+    "toDex": 199,
+    "toId": "slowking",
+    "requirements": [
+      {
+        "trigger": "trade",
+        "held_item": "kings-rock"
+      },
+      {
+        "trigger": "use-item",
+        "item": "galarica-wreath",
+        "required_pokemon_form": "slowpoke-galar",
+        "evolved_pokemon_form": "slowking-galar"
+      }
+    ]
+  },
+  {
+    "chainId": 34,
+    "fromDex": 81,
+    "fromId": "magnemite",
+    "toDex": 82,
+    "toId": "magneton",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 36,
+    "fromDex": 84,
+    "fromId": "doduo",
+    "toDex": 85,
+    "toId": "dodrio",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 31
+      }
+    ]
+  },
+  {
+    "chainId": 37,
+    "fromDex": 86,
+    "fromId": "seel",
+    "toDex": 87,
+    "toId": "dewgong",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 34
+      }
+    ]
+  },
+  {
+    "chainId": 38,
+    "fromDex": 88,
+    "fromId": "grimer",
+    "toDex": 89,
+    "toId": "muk",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 38
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 38,
+        "required_pokemon_form": "grimer-alola",
+        "evolved_pokemon_form": "muk-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 39,
+    "fromDex": 90,
+    "fromId": "shellder",
+    "toDex": 91,
+    "toId": "cloyster",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "water-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 40,
+    "fromDex": 92,
+    "fromId": "gastly",
+    "toDex": 93,
+    "toId": "haunter",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 25
+      }
+    ]
+  },
+  {
+    "chainId": 40,
+    "fromDex": 93,
+    "fromId": "haunter",
+    "toDex": 94,
+    "toId": "gengar",
+    "requirements": [
+      {
+        "trigger": "trade"
+      },
+      {
+        "trigger": "use-item",
+        "item": "linking-cord"
+      }
+    ]
+  },
+  {
+    "chainId": 41,
+    "fromDex": 95,
+    "fromId": "onix",
+    "toDex": 208,
+    "toId": "steelix",
+    "requirements": [
+      {
+        "trigger": "trade",
+        "held_item": "metal-coat"
+      },
+      {
+        "trigger": "use-item",
+        "item": "metal-coat"
+      }
+    ]
+  },
+  {
+    "chainId": 42,
+    "fromDex": 96,
+    "fromId": "drowzee",
+    "toDex": 97,
+    "toId": "hypno",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 26
+      }
+    ]
+  },
+  {
+    "chainId": 43,
+    "fromDex": 98,
+    "fromId": "krabby",
+    "toDex": 99,
+    "toId": "kingler",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 28
+      }
+    ]
+  },
+  {
+    "chainId": 44,
+    "fromDex": 100,
+    "fromId": "voltorb",
+    "toDex": 101,
+    "toId": "electrode",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      },
+      {
+        "trigger": "use-item",
+        "item": "leaf-stone",
+        "required_pokemon_form": "voltorb-hisui",
+        "evolved_pokemon_form": "electrode-hisui"
+      }
+    ]
+  },
+  {
+    "chainId": 45,
+    "fromDex": 102,
+    "fromId": "exeggcute",
+    "toDex": 103,
+    "toId": "exeggutor",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "leaf-stone"
+      },
+      {
+        "trigger": "use-item",
+        "item": "leaf-stone",
+        "region": "alola",
+        "evolved_pokemon_form": "exeggutor-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 46,
+    "fromDex": 104,
+    "fromId": "cubone",
+    "toDex": 105,
+    "toId": "marowak",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 28
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 28,
+        "time_of_day": "night",
+        "region": "alola",
+        "evolved_pokemon_form": "marowak-alola"
+      }
+    ]
+  },
+  {
+    "chainId": 47,
+    "fromDex": 236,
+    "fromId": "tyrogue",
+    "toDex": 106,
+    "toId": "hitmonlee",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20,
+        "relative_physical_stats": 1
+      }
+    ]
+  },
+  {
+    "chainId": 47,
+    "fromDex": 236,
+    "fromId": "tyrogue",
+    "toDex": 107,
+    "toId": "hitmonchan",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20,
+        "relative_physical_stats": -1
+      }
+    ]
+  },
+  {
+    "chainId": 47,
+    "fromDex": 236,
+    "fromId": "tyrogue",
+    "toDex": 237,
+    "toId": "hitmontop",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20
+      }
+    ]
+  },
+  {
+    "chainId": 49,
+    "fromDex": 109,
+    "fromId": "koffing",
+    "toDex": 110,
+    "toId": "weezing",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 35
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 35,
+        "region": "galar",
+        "evolved_pokemon_form": "weezing-galar"
+      }
+    ]
+  },
+  {
+    "chainId": 50,
+    "fromDex": 111,
+    "fromId": "rhyhorn",
+    "toDex": 112,
+    "toId": "rhydon",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 42
+      }
+    ]
+  },
+  {
+    "chainId": 51,
+    "fromDex": 113,
+    "fromId": "chansey",
+    "toDex": 242,
+    "toId": "blissey",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160
+      }
+    ]
+  },
+  {
+    "chainId": 54,
+    "fromDex": 116,
+    "fromId": "horsea",
+    "toDex": 117,
+    "toId": "seadra",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 32
+      }
+    ]
+  },
+  {
+    "chainId": 54,
+    "fromDex": 117,
+    "fromId": "seadra",
+    "toDex": 230,
+    "toId": "kingdra",
+    "requirements": [
+      {
+        "trigger": "trade",
+        "held_item": "dragon-scale"
+      }
+    ]
+  },
+  {
+    "chainId": 55,
+    "fromDex": 118,
+    "fromId": "goldeen",
+    "toDex": 119,
+    "toId": "seaking",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 33
+      }
+    ]
+  },
+  {
+    "chainId": 56,
+    "fromDex": 120,
+    "fromId": "staryu",
+    "toDex": 121,
+    "toId": "starmie",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "water-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 58,
+    "fromDex": 123,
+    "fromId": "scyther",
+    "toDex": 212,
+    "toId": "scizor",
+    "requirements": [
+      {
+        "trigger": "trade",
+        "held_item": "metal-coat"
+      },
+      {
+        "trigger": "use-item",
+        "item": "metal-coat"
+      }
+    ]
+  },
+  {
+    "chainId": 59,
+    "fromDex": 238,
+    "fromId": "smoochum",
+    "toDex": 124,
+    "toId": "jynx",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 60,
+    "fromDex": 239,
+    "fromId": "elekid",
+    "toDex": 125,
+    "toId": "electabuzz",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 61,
+    "fromDex": 240,
+    "fromId": "magby",
+    "toDex": 126,
+    "toId": "magmar",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 64,
+    "fromDex": 129,
+    "fromId": "magikarp",
+    "toDex": 130,
+    "toId": "gyarados",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20
+      }
+    ]
+  },
+  {
+    "chainId": 67,
+    "fromDex": 133,
+    "fromId": "eevee",
+    "toDex": 134,
+    "toId": "vaporeon",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "water-stone",
+        "required_pokemon_form": "eevee"
+      }
+    ]
+  },
+  {
+    "chainId": 67,
+    "fromDex": 133,
+    "fromId": "eevee",
+    "toDex": 135,
+    "toId": "jolteon",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "thunder-stone",
+        "required_pokemon_form": "eevee"
+      }
+    ]
+  },
+  {
+    "chainId": 67,
+    "fromDex": 133,
+    "fromId": "eevee",
+    "toDex": 136,
+    "toId": "flareon",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "fire-stone",
+        "required_pokemon_form": "eevee"
+      }
+    ]
+  },
+  {
+    "chainId": 67,
+    "fromDex": 133,
+    "fromId": "eevee",
+    "toDex": 196,
+    "toId": "espeon",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160,
+        "time_of_day": "day",
+        "required_pokemon_form": "eevee"
+      }
+    ]
+  },
+  {
+    "chainId": 67,
+    "fromDex": 133,
+    "fromId": "eevee",
+    "toDex": 197,
+    "toId": "umbreon",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160,
+        "time_of_day": "night",
+        "required_pokemon_form": "eevee"
+      }
+    ]
+  },
+  {
+    "chainId": 68,
+    "fromDex": 137,
+    "fromId": "porygon",
+    "toDex": 233,
+    "toId": "porygon2",
+    "requirements": [
+      {
+        "trigger": "trade",
+        "held_item": "up-grade"
+      },
+      {
+        "trigger": "use-item",
+        "item": "up-grade"
+      }
+    ]
+  },
+  {
+    "chainId": 69,
+    "fromDex": 138,
+    "fromId": "omanyte",
+    "toDex": 139,
+    "toId": "omastar",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 40
+      }
+    ]
+  },
+  {
+    "chainId": 70,
+    "fromDex": 140,
+    "fromId": "kabuto",
+    "toDex": 141,
+    "toId": "kabutops",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 40
+      }
+    ]
+  },
+  {
+    "chainId": 76,
+    "fromDex": 147,
+    "fromId": "dratini",
+    "toDex": 148,
+    "toId": "dragonair",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 76,
+    "fromDex": 148,
+    "fromId": "dragonair",
+    "toDex": 149,
+    "toId": "dragonite",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 55
+      }
+    ]
+  },
+  {
+    "chainId": 79,
+    "fromDex": 152,
+    "fromId": "chikorita",
+    "toDex": 153,
+    "toId": "bayleef",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 16
+      }
+    ]
+  },
+  {
+    "chainId": 79,
+    "fromDex": 153,
+    "fromId": "bayleef",
+    "toDex": 154,
+    "toId": "meganium",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 32
+      }
+    ]
+  },
+  {
+    "chainId": 80,
+    "fromDex": 155,
+    "fromId": "cyndaquil",
+    "toDex": 156,
+    "toId": "quilava",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 14
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 17,
+        "region": "hisui"
+      }
+    ]
+  },
+  {
+    "chainId": 80,
+    "fromDex": 156,
+    "fromId": "quilava",
+    "toDex": 157,
+    "toId": "typhlosion",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 36
+      },
+      {
+        "trigger": "level-up",
+        "min_level": 36,
+        "region": "hisui",
+        "evolved_pokemon_form": "typhlosion-hisui"
+      }
+    ]
+  },
+  {
+    "chainId": 81,
+    "fromDex": 158,
+    "fromId": "totodile",
+    "toDex": 159,
+    "toId": "croconaw",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 18
+      }
+    ]
+  },
+  {
+    "chainId": 81,
+    "fromDex": 159,
+    "fromId": "croconaw",
+    "toDex": 160,
+    "toId": "feraligatr",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 82,
+    "fromDex": 161,
+    "fromId": "sentret",
+    "toDex": 162,
+    "toId": "furret",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 15
+      }
+    ]
+  },
+  {
+    "chainId": 83,
+    "fromDex": 163,
+    "fromId": "hoothoot",
+    "toDex": 164,
+    "toId": "noctowl",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20
+      }
+    ]
+  },
+  {
+    "chainId": 84,
+    "fromDex": 165,
+    "fromId": "ledyba",
+    "toDex": 166,
+    "toId": "ledian",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 18
+      }
+    ]
+  },
+  {
+    "chainId": 85,
+    "fromDex": 167,
+    "fromId": "spinarak",
+    "toDex": 168,
+    "toId": "ariados",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 22
+      }
+    ]
+  },
+  {
+    "chainId": 86,
+    "fromDex": 170,
+    "fromId": "chinchou",
+    "toDex": 171,
+    "toId": "lanturn",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 27
+      }
+    ]
+  },
+  {
+    "chainId": 87,
+    "fromDex": 175,
+    "fromId": "togepi",
+    "toDex": 176,
+    "toId": "togetic",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_happiness": 160
+      }
+    ]
+  },
+  {
+    "chainId": 88,
+    "fromDex": 177,
+    "fromId": "natu",
+    "toDex": 178,
+    "toId": "xatu",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 25
+      }
+    ]
+  },
+  {
+    "chainId": 89,
+    "fromDex": 179,
+    "fromId": "mareep",
+    "toDex": 180,
+    "toId": "flaaffy",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 15
+      }
+    ]
+  },
+  {
+    "chainId": 89,
+    "fromDex": 180,
+    "fromId": "flaaffy",
+    "toDex": 181,
+    "toId": "ampharos",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 90,
+    "fromDex": 183,
+    "fromId": "marill",
+    "toDex": 184,
+    "toId": "azumarill",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 18
+      }
+    ]
+  },
+  {
+    "chainId": 92,
+    "fromDex": 187,
+    "fromId": "hoppip",
+    "toDex": 188,
+    "toId": "skiploom",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 18
+      }
+    ]
+  },
+  {
+    "chainId": 92,
+    "fromDex": 188,
+    "fromId": "skiploom",
+    "toDex": 189,
+    "toId": "jumpluff",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 27
+      }
+    ]
+  },
+  {
+    "chainId": 94,
+    "fromDex": 191,
+    "fromId": "sunkern",
+    "toDex": 192,
+    "toId": "sunflora",
+    "requirements": [
+      {
+        "trigger": "use-item",
+        "item": "sun-stone"
+      }
+    ]
+  },
+  {
+    "chainId": 96,
+    "fromDex": 194,
+    "fromId": "wooper",
+    "toDex": 195,
+    "toId": "quagsire",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 20
+      }
+    ]
+  },
+  {
+    "chainId": 102,
+    "fromDex": 204,
+    "fromId": "pineco",
+    "toDex": 205,
+    "toId": "forretress",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 31
+      }
+    ]
+  },
+  {
+    "chainId": 105,
+    "fromDex": 209,
+    "fromId": "snubbull",
+    "toDex": 210,
+    "toId": "granbull",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 23
+      }
+    ]
+  },
+  {
+    "chainId": 110,
+    "fromDex": 216,
+    "fromId": "teddiursa",
+    "toDex": 217,
+    "toId": "ursaring",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 111,
+    "fromDex": 218,
+    "fromId": "slugma",
+    "toDex": 219,
+    "toId": "magcargo",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 38
+      }
+    ]
+  },
+  {
+    "chainId": 112,
+    "fromDex": 220,
+    "fromId": "swinub",
+    "toDex": 221,
+    "toId": "piloswine",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 33
+      }
+    ]
+  },
+  {
+    "chainId": 114,
+    "fromDex": 223,
+    "fromId": "remoraid",
+    "toDex": 224,
+    "toId": "octillery",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 25
+      }
+    ]
+  },
+  {
+    "chainId": 118,
+    "fromDex": 228,
+    "fromId": "houndour",
+    "toDex": 229,
+    "toId": "houndoom",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 24
+      }
+    ]
+  },
+  {
+    "chainId": 119,
+    "fromDex": 231,
+    "fromId": "phanpy",
+    "toDex": 232,
+    "toId": "donphan",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 25
+      }
+    ]
+  },
+  {
+    "chainId": 126,
+    "fromDex": 246,
+    "fromId": "larvitar",
+    "toDex": 247,
+    "toId": "pupitar",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 30
+      }
+    ]
+  },
+  {
+    "chainId": 126,
+    "fromDex": 247,
+    "fromId": "pupitar",
+    "toDex": 248,
+    "toId": "tyranitar",
+    "requirements": [
+      {
+        "trigger": "level-up",
+        "min_level": 55
+      }
+    ]
+  }
+]

@@ -4,14 +4,15 @@
   "description": "Roria RPG - Pokémon Brick Bronze overhaul for Minecraft Bedrock Edition",
   "type": "module",
   "scripts": {
-    "build": "tsc && npm run copy-scripts",
+    "build": "npm run typecheck && esbuild src/main.ts --bundle --platform=neutral --format=esm --target=es2022 --external:@minecraft/server --external:@minecraft/server-ui --outfile=dist/main.js && node scripts/copy-scripts.js",
     "copy-scripts": "node scripts/copy-scripts.js",
-    "generate-data": "node scripts/generate-data.js",
-    "lint": "eslint src --ext .ts",
-    "test": "node --test",
-    "test:watch": "node --test --watch",
-    "clean": "rm -rf dist && rm -f behavior_pack/scripts/*.js",
-    "postbuild": "npm run lint",
+    "generate-data": "node scripts/generate-data.ts",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "test:watch": "node --test --watch test/*.test.ts",
+    "clean": "node -e \"import('fs').then(fs => { fs.rmSync('dist', { recursive: true, force: true }); if (fs.existsSync('behavior_pack/scripts')) { for (const f of fs.readdirSync('behavior_pack/scripts', { withFileTypes: true })) { if (f.isDirectory() || f.name.endsWith('.js')) fs.rmSync('behavior_pack/scripts/' + f.name, { recursive: true, force: true }); } } })\"",
+    "validate": "npm run typecheck && npm run lint && npm run generate-data && npm run build && npm test",
     "prepack": "npm run build"
   },
   "dependencies": {
@@ -24,6 +25,7 @@
     "@typescript-eslint/parser": "^8.19.0",
     "esbuild": "^0.25.0",
     "eslint": "^9.17.0",
+    "globals": "^15.14.0",
     "typescript": "^5.7.3"
   },
   "author": "Roria RPG Project",

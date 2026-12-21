@@ -1,0 +1,530 @@
+[
+  {
+    "id": "adaptability",
+    "speciesCount": 1
+  },
+  {
+    "id": "aftermath",
+    "speciesCount": 2
+  },
+  {
+    "id": "analytic",
+    "speciesCount": 6
+  },
+  {
+    "id": "anger-point",
+    "speciesCount": 3
+  },
+  {
+    "id": "anticipation",
+    "speciesCount": 1
+  },
+  {
+    "id": "arena-trap",
+    "speciesCount": 2
+  },
+  {
+    "id": "battle-armor",
+    "speciesCount": 4
+  },
+  {
+    "id": "big-pecks",
+    "speciesCount": 3
+  },
+  {
+    "id": "blaze",
+    "speciesCount": 6
+  },
+  {
+    "id": "chlorophyll",
+    "speciesCount": 18
+  },
+  {
+    "id": "clear-body",
+    "speciesCount": 2
+  },
+  {
+    "id": "cloud-nine",
+    "speciesCount": 3
+  },
+  {
+    "id": "competitive",
+    "speciesCount": 3
+  },
+  {
+    "id": "compound-eyes",
+    "speciesCount": 3
+  },
+  {
+    "id": "contrary",
+    "speciesCount": 1
+  },
+  {
+    "id": "cursed-body",
+    "speciesCount": 1
+  },
+  {
+    "id": "cute-charm",
+    "speciesCount": 6
+  },
+  {
+    "id": "damp",
+    "speciesCount": 13
+  },
+  {
+    "id": "defiant",
+    "speciesCount": 3
+  },
+  {
+    "id": "download",
+    "speciesCount": 2
+  },
+  {
+    "id": "drizzle",
+    "speciesCount": 1
+  },
+  {
+    "id": "drought",
+    "speciesCount": 2
+  },
+  {
+    "id": "dry-skin",
+    "speciesCount": 3
+  },
+  {
+    "id": "early-bird",
+    "speciesCount": 12
+  },
+  {
+    "id": "effect-spore",
+    "speciesCount": 3
+  },
+  {
+    "id": "filter",
+    "speciesCount": 1
+  },
+  {
+    "id": "flame-body",
+    "speciesCount": 7
+  },
+  {
+    "id": "flash-fire",
+    "speciesCount": 12
+  },
+  {
+    "id": "forewarn",
+    "speciesCount": 4
+  },
+  {
+    "id": "friend-guard",
+    "speciesCount": 4
+  },
+  {
+    "id": "frisk",
+    "speciesCount": 5
+  },
+  {
+    "id": "gluttony",
+    "speciesCount": 5
+  },
+  {
+    "id": "guts",
+    "speciesCount": 10
+  },
+  {
+    "id": "harvest",
+    "speciesCount": 2
+  },
+  {
+    "id": "healer",
+    "speciesCount": 3
+  },
+  {
+    "id": "honey-gather",
+    "speciesCount": 1
+  },
+  {
+    "id": "huge-power",
+    "speciesCount": 2
+  },
+  {
+    "id": "hustle",
+    "speciesCount": 11
+  },
+  {
+    "id": "hydration",
+    "speciesCount": 5
+  },
+  {
+    "id": "hyper-cutter",
+    "speciesCount": 4
+  },
+  {
+    "id": "ice-body",
+    "speciesCount": 2
+  },
+  {
+    "id": "illuminate",
+    "speciesCount": 4
+  },
+  {
+    "id": "immunity",
+    "speciesCount": 2
+  },
+  {
+    "id": "imposter",
+    "speciesCount": 1
+  },
+  {
+    "id": "infiltrator",
+    "speciesCount": 6
+  },
+  {
+    "id": "inner-focus",
+    "speciesCount": 18
+  },
+  {
+    "id": "insomnia",
+    "speciesCount": 8
+  },
+  {
+    "id": "intimidate",
+    "speciesCount": 11
+  },
+  {
+    "id": "iron-fist",
+    "speciesCount": 2
+  },
+  {
+    "id": "justified",
+    "speciesCount": 2
+  },
+  {
+    "id": "keen-eye",
+    "speciesCount": 13
+  },
+  {
+    "id": "leaf-guard",
+    "speciesCount": 7
+  },
+  {
+    "id": "levitate",
+    "speciesCount": 6
+  },
+  {
+    "id": "light-metal",
+    "speciesCount": 1
+  },
+  {
+    "id": "lightning-rod",
+    "speciesCount": 9
+  },
+  {
+    "id": "limber",
+    "speciesCount": 3
+  },
+  {
+    "id": "liquid-ooze",
+    "speciesCount": 2
+  },
+  {
+    "id": "magic-bounce",
+    "speciesCount": 3
+  },
+  {
+    "id": "magic-guard",
+    "speciesCount": 6
+  },
+  {
+    "id": "magma-armor",
+    "speciesCount": 2
+  },
+  {
+    "id": "magnet-pull",
+    "speciesCount": 2
+  },
+  {
+    "id": "marvel-scale",
+    "speciesCount": 2
+  },
+  {
+    "id": "mold-breaker",
+    "speciesCount": 1
+  },
+  {
+    "id": "moody",
+    "speciesCount": 3
+  },
+  {
+    "id": "moxie",
+    "speciesCount": 3
+  },
+  {
+    "id": "multiscale",
+    "speciesCount": 2
+  },
+  {
+    "id": "natural-cure",
+    "speciesCount": 6
+  },
+  {
+    "id": "neutralizing-gas",
+    "speciesCount": 2
+  },
+  {
+    "id": "no-guard",
+    "speciesCount": 3
+  },
+  {
+    "id": "oblivious",
+    "speciesCount": 8
+  },
+  {
+    "id": "overcoat",
+    "speciesCount": 4
+  },
+  {
+    "id": "overgrow",
+    "speciesCount": 6
+  },
+  {
+    "id": "own-tempo",
+    "speciesCount": 5
+  },
+  {
+    "id": "pickpocket",
+    "speciesCount": 1
+  },
+  {
+    "id": "pickup",
+    "speciesCount": 4
+  },
+  {
+    "id": "plus",
+    "speciesCount": 3
+  },
+  {
+    "id": "poison-point",
+    "speciesCount": 8
+  },
+  {
+    "id": "poison-touch",
+    "speciesCount": 2
+  },
+  {
+    "id": "prankster",
+    "speciesCount": 1
+  },
+  {
+    "id": "pressure",
+    "speciesCount": 10
+  },
+  {
+    "id": "quick-feet",
+    "speciesCount": 4
+  },
+  {
+    "id": "rain-dish",
+    "speciesCount": 5
+  },
+  {
+    "id": "rattled",
+    "speciesCount": 6
+  },
+  {
+    "id": "reckless",
+    "speciesCount": 3
+  },
+  {
+    "id": "regenerator",
+    "speciesCount": 6
+  },
+  {
+    "id": "rivalry",
+    "speciesCount": 6
+  },
+  {
+    "id": "rock-head",
+    "speciesCount": 11
+  },
+  {
+    "id": "run-away",
+    "speciesCount": 16
+  },
+  {
+    "id": "sand-force",
+    "speciesCount": 2
+  },
+  {
+    "id": "sand-rush",
+    "speciesCount": 2
+  },
+  {
+    "id": "sand-stream",
+    "speciesCount": 1
+  },
+  {
+    "id": "sand-veil",
+    "speciesCount": 11
+  },
+  {
+    "id": "sap-sipper",
+    "speciesCount": 5
+  },
+  {
+    "id": "scrappy",
+    "speciesCount": 2
+  },
+  {
+    "id": "serene-grace",
+    "speciesCount": 5
+  },
+  {
+    "id": "shadow-tag",
+    "speciesCount": 1
+  },
+  {
+    "id": "shed-skin",
+    "speciesCount": 7
+  },
+  {
+    "id": "sheer-force",
+    "speciesCount": 9
+  },
+  {
+    "id": "shell-armor",
+    "speciesCount": 7
+  },
+  {
+    "id": "shield-dust",
+    "speciesCount": 3
+  },
+  {
+    "id": "skill-link",
+    "speciesCount": 3
+  },
+  {
+    "id": "sniper",
+    "speciesCount": 10
+  },
+  {
+    "id": "snow-cloak",
+    "speciesCount": 3
+  },
+  {
+    "id": "solar-power",
+    "speciesCount": 5
+  },
+  {
+    "id": "soundproof",
+    "speciesCount": 3
+  },
+  {
+    "id": "speed-boost",
+    "speciesCount": 1
+  },
+  {
+    "id": "static",
+    "speciesCount": 11
+  },
+  {
+    "id": "steadfast",
+    "speciesCount": 6
+  },
+  {
+    "id": "stench",
+    "speciesCount": 5
+  },
+  {
+    "id": "sticky-hold",
+    "speciesCount": 2
+  },
+  {
+    "id": "sturdy",
+    "speciesCount": 13
+  },
+  {
+    "id": "suction-cups",
+    "speciesCount": 1
+  },
+  {
+    "id": "super-luck",
+    "speciesCount": 3
+  },
+  {
+    "id": "swarm",
+    "speciesCount": 8
+  },
+  {
+    "id": "swift-swim",
+    "speciesCount": 16
+  },
+  {
+    "id": "synchronize",
+    "speciesCount": 8
+  },
+  {
+    "id": "tangled-feet",
+    "speciesCount": 5
+  },
+  {
+    "id": "technician",
+    "speciesCount": 7
+  },
+  {
+    "id": "telepathy",
+    "speciesCount": 1
+  },
+  {
+    "id": "thick-fat",
+    "speciesCount": 8
+  },
+  {
+    "id": "tinted-lens",
+    "speciesCount": 5
+  },
+  {
+    "id": "torrent",
+    "speciesCount": 6
+  },
+  {
+    "id": "trace",
+    "speciesCount": 2
+  },
+  {
+    "id": "unaware",
+    "speciesCount": 3
+  },
+  {
+    "id": "unburden",
+    "speciesCount": 1
+  },
+  {
+    "id": "unnerve",
+    "speciesCount": 10
+  },
+  {
+    "id": "vital-spirit",
+    "speciesCount": 8
+  },
+  {
+    "id": "volt-absorb",
+    "speciesCount": 3
+  },
+  {
+    "id": "water-absorb",
+    "speciesCount": 11
+  },
+  {
+    "id": "water-veil",
+    "speciesCount": 3
+  },
+  {
+    "id": "weak-armor",
+    "speciesCount": 8
+  },
+  {
+    "id": "wonder-skin",
+    "speciesCount": 1
+  }
+]

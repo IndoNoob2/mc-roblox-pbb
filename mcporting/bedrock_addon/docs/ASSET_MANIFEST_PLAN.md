@@ -1,6 +1,6 @@
 # ASSET MANIFEST & REPLACEMENT PLAN (MILESTONE 0)
 
-> **Purpose:** Replace all `5,172` external Roblox asset IDs identified in [ASSET_INVENTORY.md](file:///d:/Code/UjiCoba/mcporting/REVERSE_ENGINEERING/09_ASSETS/ASSET_INVENTORY.md) with 100% original, legally clean Minecraft Bedrock Resource Pack assets.  
+> **Purpose:** Replace external Roblox asset IDs identified in [ASSET_INVENTORY.md](../../REVERSE_ENGINEERING/09_ASSETS/ASSET_INVENTORY.md) with 100% original, legally clean Minecraft Bedrock Resource Pack assets.  
 > **Namespace:** `roria_rpg` | **Zero unauthorized Roblox downloads or conversions.**
 
 ---
@@ -9,7 +9,7 @@
 
 | Asset Group | Quantity | Resource Pack Paths | Usage in Game |
 |---|---:|---|---|
-| **Capture Balls (Standard + 18 Custom Type Balls)** | **31** | `textures/items/balls/<ball_id>.png` + `textures/item_texture.json` | Bag UI, Battle Capture, Shop, PC Icons |
+| **Capture Balls (16 Standard + 18 Custom Type Balls)** | **34** | `textures/items/balls/<ball_id>.png` + `textures/item_texture.json` | Bag UI, Battle Capture, Shop, PC Icons |
 | **Gym Badges (Gyms 1–8)** | **8** | `textures/ui/roria/badges/badge_1..8.png` | Trainer Card, Progression HUD |
 | **Currencies (Pokédollar, BP, Crystals)** | **3** | `textures/ui/roria/currency/{money,bp,crystals}.png` | Shops, Crystal Shop, Trainer Card |
 | **Bag Pouch & Menu Icons** | **6** | `textures/ui/roria/pouch/{items,medicine,balls,berries,key,tms}.png` | Bag UI (`ActionFormData` button icons) |

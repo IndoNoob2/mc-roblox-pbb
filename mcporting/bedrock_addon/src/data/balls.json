@@ -1,0 +1,172 @@
+[
+  {
+    "id": "pokeball",
+    "category": "standard",
+    "textureKey": "roria_rpg:pokeball"
+  },
+  {
+    "id": "greatball",
+    "category": "standard",
+    "textureKey": "roria_rpg:greatball"
+  },
+  {
+    "id": "ultraball",
+    "category": "standard",
+    "textureKey": "roria_rpg:ultraball"
+  },
+  {
+    "id": "masterball",
+    "category": "standard",
+    "textureKey": "roria_rpg:masterball"
+  },
+  {
+    "id": "safariball",
+    "category": "standard",
+    "textureKey": "roria_rpg:safariball"
+  },
+  {
+    "id": "netball",
+    "category": "standard",
+    "textureKey": "roria_rpg:netball"
+  },
+  {
+    "id": "diveball",
+    "category": "standard",
+    "textureKey": "roria_rpg:diveball"
+  },
+  {
+    "id": "nestball",
+    "category": "standard",
+    "textureKey": "roria_rpg:nestball"
+  },
+  {
+    "id": "repeatball",
+    "category": "standard",
+    "textureKey": "roria_rpg:repeatball"
+  },
+  {
+    "id": "timerball",
+    "category": "standard",
+    "textureKey": "roria_rpg:timerball"
+  },
+  {
+    "id": "luxuryball",
+    "category": "standard",
+    "textureKey": "roria_rpg:luxuryball"
+  },
+  {
+    "id": "premierball",
+    "category": "standard",
+    "textureKey": "roria_rpg:premierball"
+  },
+  {
+    "id": "duskball",
+    "category": "standard",
+    "textureKey": "roria_rpg:duskball"
+  },
+  {
+    "id": "healball",
+    "category": "standard",
+    "textureKey": "roria_rpg:healball"
+  },
+  {
+    "id": "quickball",
+    "category": "standard",
+    "textureKey": "roria_rpg:quickball"
+  },
+  {
+    "id": "cherishball",
+    "category": "standard",
+    "textureKey": "roria_rpg:cherishball"
+  },
+  {
+    "id": "toxicball",
+    "category": "type",
+    "textureKey": "roria_rpg:toxicball"
+  },
+  {
+    "id": "insectball",
+    "category": "type",
+    "textureKey": "roria_rpg:insectball"
+  },
+  {
+    "id": "icicleball",
+    "category": "type",
+    "textureKey": "roria_rpg:icicleball"
+  },
+  {
+    "id": "skyball",
+    "category": "type",
+    "textureKey": "roria_rpg:skyball"
+  },
+  {
+    "id": "zapball",
+    "category": "type",
+    "textureKey": "roria_rpg:zapball"
+  },
+  {
+    "id": "fistball",
+    "category": "type",
+    "textureKey": "roria_rpg:fistball"
+  },
+  {
+    "id": "flameball",
+    "category": "type",
+    "textureKey": "roria_rpg:flameball"
+  },
+  {
+    "id": "dracoball",
+    "category": "type",
+    "textureKey": "roria_rpg:dracoball"
+  },
+  {
+    "id": "spookyball",
+    "category": "type",
+    "textureKey": "roria_rpg:spookyball"
+  },
+  {
+    "id": "pixieball",
+    "category": "type",
+    "textureKey": "roria_rpg:pixieball"
+  },
+  {
+    "id": "earthball",
+    "category": "type",
+    "textureKey": "roria_rpg:earthball"
+  },
+  {
+    "id": "stoneball",
+    "category": "type",
+    "textureKey": "roria_rpg:stoneball"
+  },
+  {
+    "id": "dreadball",
+    "category": "type",
+    "textureKey": "roria_rpg:dreadball"
+  },
+  {
+    "id": "colorlessball",
+    "category": "type",
+    "textureKey": "roria_rpg:colorlessball"
+  },
+  {
+    "id": "splashball",
+    "category": "type",
+    "textureKey": "roria_rpg:splashball"
+  },
+  {
+    "id": "mindball",
+    "category": "type",
+    "textureKey": "roria_rpg:mindball"
+  },
+  {
+    "id": "meadowball",
+    "category": "type",
+    "textureKey": "roria_rpg:meadowball"
+  },
+  {
+    "id": "steelball",
+    "category": "type",
+    "textureKey": "roria_rpg:steelball"
+  }
+]

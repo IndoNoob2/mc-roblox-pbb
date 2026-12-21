@@ -7,7 +7,9 @@ Generates 100% original, legally clean pixel-art PNG textures (zero PIL dependen
 import json, struct, zlib, math
 from pathlib import Path
 
-ROOT = Path(r"d:\Code\UjiCoba\mcporting\bedrock_addon")
+import os
+SCRIPT_DIR = Path(__file__).parent
+ROOT = SCRIPT_DIR.parent
 RP = ROOT / "resource_pack"
 BP = ROOT / "behavior_pack"
 

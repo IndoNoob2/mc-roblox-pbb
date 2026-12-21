@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:persian",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/persian",
+        "shiny": "textures/entity/pokemon/persian_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.persian"
+      },
+      "animations": {
+        "idle": "animation.persian.idle",
+        "walk": "animation.persian.walk",
+        "run": "animation.persian.run",
+        "attack": "animation.persian.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.persian"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:meowth",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/meowth",
+        "shiny": "textures/entity/pokemon/meowth_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.meowth"
+      },
+      "animations": {
+        "idle": "animation.meowth.idle",
+        "walk": "animation.meowth.walk",
+        "run": "animation.meowth.run",
+        "attack": "animation.meowth.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.meowth"
+      ]
+    }
+  }
+}

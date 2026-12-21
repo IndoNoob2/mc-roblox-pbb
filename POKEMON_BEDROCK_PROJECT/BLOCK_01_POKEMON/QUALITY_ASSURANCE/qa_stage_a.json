@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-14T20:52:00+08:00",
+  "stage": "STAGE_A_SURVEY_AND_DISCOVERY",
+  "overall_stage_a_status": "PASS",
+  "checks_passed": 15,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "category": "Database QA",
+      "check": "Valid JSON: species.json",
+      "status": "PASS",
+      "details": "Loaded cleanly (691,427 bytes)"
+    },
+    {
+      "category": "Database QA",
+      "check": "Valid JSON: pokemon.json",
+      "status": "PASS",
+      "details": "Loaded cleanly (3,173,550 bytes)"
+    },
+    {
+      "category": "Database QA",
+      "check": "Valid JSON: forms.json",
+      "status": "PASS",
+      "details": "Loaded cleanly (2,709,010 bytes)"
+    },
+    {
+      "category": "Database QA",
+      "check": "Valid JSON: evolution.json",
+      "status": "PASS",
+      "details": "Loaded cleanly (316,310 bytes)"
+    },
+    {
+      "category": "Database QA",
+      "check": "Valid JSON: database_index.json",
+      "status": "PASS",
+      "details": "Loaded cleanly (1,826 bytes)"
+    },
+    {
+      "category": "Database QA",
+      "check": "No duplicate species National Dex IDs",
+      "status": "PASS",
+      "details": "1025 species, 0 duplicates"
+    },
+    {
+      "category": "Database QA",
+      "check": "Contiguous National Dex IDs (1..max)",
+      "status": "PASS",
+      "details": "Range 1..1025, missing=[]"
+    },
+    {
+      "category": "Database QA",
+      "check": "No duplicate pokemon_id values",
+      "status": "PASS",
+      "details": "1351 entries, 0 duplicates"
+    },
+    {
+      "category": "Database QA",
+      "check": "No duplicate form_id values",
+      "status": "PASS",
+      "details": "1579 forms, 0 duplicates"
+    },
+    {
+      "category": "Database QA",
+      "check": "All Pokemon link to valid species",
+      "status": "PASS",
+      "details": "Orphans: 0"
+    },
+    {
+      "category": "Database QA",
+      "check": "All Forms link to valid Pokemon",
+      "status": "PASS",
+      "details": "Orphans: 0"
+    },
+    {
+      "category": "Database QA",
+      "check": "All Evolution edges link valid species IDs",
+      "status": "PASS",
+      "details": "Broken links: 0"
+    },
+    {
+      "category": "Database QA",
+      "check": "All 20 proposed prototype varieties present",
+      "status": "PASS",
+      "details": "Missing: []"
+    },
+    {
+      "category": "Reference QA",
+      "check": "All indexed reference files exist on disk",
+      "status": "PASS",
+      "details": "Checked 186 files, missing=0"
+    },
+    {
+      "category": "Reference QA",
+      "check": "All indexed reference images decode cleanly",
+      "status": "PASS",
+      "details": "Checked 186 images, corrupt=0"
+    }
+  ],
+  "pending_stage_b_qa_domains": [
+    "Model QA (mesh topology, silhouette, scale, normals)",
+    "Texture QA (UV mapping, PBR channels, shiny consistency)",
+    "Rig QA (skeleton hierarchy, skin weights, deformation)",
+    "Animation QA (timing, looping, bone tracks)",
+    "Bedrock QA (.geo.json, textures, animations, entity compatibility)"
+  ]
+}

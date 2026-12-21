@@ -1,0 +1,33 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Block 01 Pokemon Prototypes (Stylized Smooth 3D)",
+    "description": "Stage B Prototype Resource Pack: 20 smooth poly_mesh Pokemon varieties + 20 Shiny variants (Charizard, Eevee, Meowth families).",
+    "uuid": "833b535a-5616-42b1-9367-e1f58ccba620",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Smooth poly_mesh Pokemon entity models, 512x512 painted textures, selective MER PBR sets, rigs & animations.",
+      "type": "resources",
+      "uuid": "ccbff001-513c-4773-8f9d-6b7ffd41db82",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

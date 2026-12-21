@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:leafeon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/leafeon",
+        "shiny": "textures/entity/pokemon/leafeon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.leafeon"
+      },
+      "animations": {
+        "idle": "animation.leafeon.idle",
+        "walk": "animation.leafeon.walk",
+        "run": "animation.leafeon.run",
+        "attack": "animation.leafeon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.leafeon"
+      ]
+    }
+  }
+}

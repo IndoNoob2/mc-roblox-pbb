@@ -1,0 +1,306 @@
+{
+  "audited_at": "2026-12-14T22:01:48+08:00",
+  "project_root": "D:\\POKEMON_BEDROCK_PROJECT",
+  "actual_disk_usage": {
+    "total_files": 702,
+    "total_bytes": 95561518,
+    "total_mb": 91.13,
+    "by_category": {
+      "Master models": {
+        "files": 41,
+        "bytes": 9315601,
+        "mb": 8.88
+      },
+      "Game-ready models": {
+        "files": 147,
+        "bytes": 18055283,
+        "mb": 17.22
+      },
+      "Textures": {
+        "files": 0,
+        "bytes": 0,
+        "mb": 0.0
+      },
+      "Animations": {
+        "files": 0,
+        "bytes": 0,
+        "mb": 0.0
+      },
+      "Rigs": {
+        "files": 0,
+        "bytes": 0,
+        "mb": 0.0
+      },
+      "Database": {
+        "files": 5,
+        "bytes": 6892123,
+        "mb": 6.57
+      },
+      "Cache": {
+        "files": 4,
+        "bytes": 1412387,
+        "mb": 1.35
+      },
+      "Temporary files": {
+        "files": 0,
+        "bytes": 0,
+        "mb": 0.0
+      },
+      "Backups": {
+        "files": 0,
+        "bytes": 0,
+        "mb": 0.0
+      },
+      "Runtime package": {
+        "files": 0,
+        "bytes": 0,
+        "mb": 0.0
+      },
+      "References (2D visual)": {
+        "files": 197,
+        "bytes": 13030950,
+        "mb": 12.43
+      },
+      "Reports & QA": {
+        "files": 20,
+        "bytes": 174891,
+        "mb": 0.17
+      },
+      "Config, Scripts & Logs": {
+        "files": 36,
+        "bytes": 653349,
+        "mb": 0.62
+      },
+      "Prototypes": {
+        "files": 102,
+        "bytes": 34746781,
+        "mb": 33.14
+      },
+      "Root Docs & Other": {
+        "files": 150,
+        "bytes": 11280153,
+        "mb": 10.76
+      }
+    }
+  },
+  "duplication_audit": {
+    "duplicate_groups_count": 145,
+    "wasted_bytes": 11207443,
+    "wasted_mb": 10.69,
+    "top_duplicate_groups": [
+      {
+        "sha256": "b8c5f8e05e834f96",
+        "count": 2,
+        "bytes_each": 404552,
+        "wasted_bytes": 404552,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charizard-mega-x.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\charizard-mega-x.geo.json"
+        ]
+      },
+      {
+        "sha256": "6951f44158487ba3",
+        "count": 2,
+        "bytes_each": 370382,
+        "wasted_bytes": 370382,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charmeleon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\charmeleon.geo.json"
+        ]
+      },
+      {
+        "sha256": "68a836eeb0d944e5",
+        "count": 2,
+        "bytes_each": 340650,
+        "wasted_bytes": 340650,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\vaporeon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\vaporeon.geo.json"
+        ]
+      },
+      {
+        "sha256": "db4ad7605f455a9e",
+        "count": 2,
+        "bytes_each": 339784,
+        "wasted_bytes": 339784,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charizard.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\charizard.geo.json"
+        ]
+      },
+      {
+        "sha256": "0b9aca5d64b55174",
+        "count": 2,
+        "bytes_each": 339492,
+        "wasted_bytes": 339492,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charizard-mega-y.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\charizard-mega-y.geo.json"
+        ]
+      },
+      {
+        "sha256": "40ad5cb2606230eb",
+        "count": 2,
+        "bytes_each": 334953,
+        "wasted_bytes": 334953,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\perrserker.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\perrserker.geo.json"
+        ]
+      },
+      {
+        "sha256": "58d507448b4b1513",
+        "count": 2,
+        "bytes_each": 324174,
+        "wasted_bytes": 324174,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\persian.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\persian.geo.json"
+        ]
+      },
+      {
+        "sha256": "b04887c66a653491",
+        "count": 2,
+        "bytes_each": 323018,
+        "wasted_bytes": 323018,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\persian-alola.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\persian-alola.geo.json"
+        ]
+      },
+      {
+        "sha256": "18eeaddacd805e8b",
+        "count": 2,
+        "bytes_each": 318772,
+        "wasted_bytes": 318772,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\sylveon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\sylveon.geo.json"
+        ]
+      },
+      {
+        "sha256": "aa53bfe77ce05457",
+        "count": 2,
+        "bytes_each": 302757,
+        "wasted_bytes": 302757,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charmander.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\charmander.geo.json"
+        ]
+      },
+      {
+        "sha256": "549ce54814d35641",
+        "count": 2,
+        "bytes_each": 299274,
+        "wasted_bytes": 299274,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\jolteon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\jolteon.geo.json"
+        ]
+      },
+      {
+        "sha256": "3208958ab48049ff",
+        "count": 2,
+        "bytes_each": 298019,
+        "wasted_bytes": 298019,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\flareon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\flareon.geo.json"
+        ]
+      },
+      {
+        "sha256": "9548e88054c3b984",
+        "count": 2,
+        "bytes_each": 284424,
+        "wasted_bytes": 284424,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\glaceon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\glaceon.geo.json"
+        ]
+      },
+      {
+        "sha256": "15e8a04f8c0feeff",
+        "count": 2,
+        "bytes_each": 282180,
+        "wasted_bytes": 282180,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\eevee.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\eevee.geo.json"
+        ]
+      },
+      {
+        "sha256": "60eba78f39d16c9e",
+        "count": 2,
+        "bytes_each": 268066,
+        "wasted_bytes": 268066,
+        "paths": [
+          "BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\leafeon.geo.json",
+          "BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity\\leafeon.geo.json"
+        ]
+      }
+    ]
+  },
+  "largest_files_top10": [
+    {
+      "relative_path": "BLOCK_01_POKEMON\\CONVERTED_ASSETS\\pokemon_block01_prototypes_rp.mcpack",
+      "bytes": 6847261,
+      "category": "Game-ready models"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\DATABASE\\pokemon.json",
+      "bytes": 3173550,
+      "category": "Database"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\DATABASE\\forms.json",
+      "bytes": 2709010,
+      "category": "Database"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V001\\PREVIEWS\\meowth-galar_V001_turnaround.png",
+      "bytes": 832775,
+      "category": "Prototypes"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V001\\PREVIEWS\\eevee_V001_turnaround.png",
+      "bytes": 784022,
+      "category": "Prototypes"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V001\\PREVIEWS\\charizard_V001_turnaround.png",
+      "bytes": 774508,
+      "category": "Prototypes"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V001\\PREVIEWS\\charizard-mega-y_V001_turnaround.png",
+      "bytes": 766907,
+      "category": "Prototypes"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V001\\PREVIEWS\\charizard-mega-x_V001_turnaround.png",
+      "bytes": 765805,
+      "category": "Prototypes"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V002\\PREVIEWS\\meowth-galar_V002_turnaround.png",
+      "bytes": 752005,
+      "category": "Prototypes"
+    },
+    {
+      "relative_path": "BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V001\\PREVIEWS\\meowth_V001_turnaround.png",
+      "bytes": 744493,
+      "category": "Prototypes"
+    }
+  ],
+  "database_reuse_profile": {
+    "species": 1025,
+    "varieties": 1351,
+    "evolution_chains": 540,
+    "shiny_variants": 1347,
+    "total_playable_appearances_including_shiny": 2698,
+    "mega_varieties": 97,
+    "regional_varieties": 60,
+    "gigantamax_varieties": 34,
+    "other_alternate_varieties": 135
+  }
+}

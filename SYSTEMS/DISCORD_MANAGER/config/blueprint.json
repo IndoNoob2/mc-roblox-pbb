@@ -1,0 +1,109 @@
+{
+  "categories": {
+    "PROMPT CENTER": {
+      "template": "prompt_channel",
+      "channels": [
+        "general-prompt",
+        "coding-prompt",
+        "asset-prompt",
+        "bugfix-prompt",
+        "review-prompt"
+      ]
+    },
+    "DASHBOARD": {
+      "template": "dashboard_channel",
+      "channels": [
+        "project-overview",
+        "task-board",
+        "agent-status",
+        "qa-dashboard",
+        "git-dashboard"
+      ]
+    },
+    "OUTPUT LOGS": {
+      "template": "log_channel",
+      "channels": [
+        "task-logs",
+        "coding-logs",
+        "agent-logs",
+        "review-logs",
+        "qa-logs",
+        "error-logs"
+      ]
+    }
+  },
+  "permission_templates": {
+    "prompt_channel": {
+      "description": "Prompt submission channels. Denied to @everyone; allowed for authorized users and bot.",
+      "overwrites": [
+        {
+          "type": "role",
+          "id": "@everyone",
+          "allow": 0,
+          "deny": 3072
+        },
+        {
+          "type": "member",
+          "id": "${BOT_ID}",
+          "allow": 309237730304,
+          "deny": 0
+        },
+        {
+          "type": "member",
+          "id": "${AUTHORIZED_USERS}",
+          "allow": 309237713920,
+          "deny": 0
+        }
+      ]
+    },
+    "dashboard_channel": {
+      "description": "Read-only dashboard channels. Bot posts/edits; @everyone can view and read history only.",
+      "overwrites": [
+        {
+          "type": "role",
+          "id": "@everyone",
+          "allow": 66560,
+          "deny": 2048
+        },
+        {
+          "type": "member",
+          "id": "${BOT_ID}",
+          "allow": 84992,
+          "deny": 0
+        }
+      ]
+    },
+    "log_channel": {
+      "description": "Read-only output log channels. Bot posts structured logs; @everyone can view and read history only.",
+      "overwrites": [
+        {
+          "type": "role",
+          "id": "@everyone",
+          "allow": 66560,
+          "deny": 2048
+        },
+        {
+          "type": "member",
+          "id": "${BOT_ID}",
+          "allow": 84992,
+          "deny": 0
+        }
+      ]
+    }
+  },
+  "channel_to_prompt_type": {
+    "general-prompt": "general",
+    "coding-prompt": "coding",
+    "asset-prompt": "asset",
+    "bugfix-prompt": "bugfix",
+    "review-prompt": "review"
+  },
+  "event_type_to_log_channel": {
+    "task": "task-logs",
+    "coding": "coding-logs",
+    "agent": "agent-logs",
+    "review": "review-logs",
+    "qa": "qa-logs",
+    "error": "error-logs"
+  }
+}

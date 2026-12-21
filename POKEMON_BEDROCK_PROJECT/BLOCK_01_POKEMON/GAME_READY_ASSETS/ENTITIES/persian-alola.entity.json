@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:persian-alola",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/persian-alola",
+        "shiny": "textures/entity/pokemon/persian-alola_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.persian-alola"
+      },
+      "animations": {
+        "idle": "animation.persian-alola.idle",
+        "walk": "animation.persian-alola.walk",
+        "run": "animation.persian-alola.run",
+        "attack": "animation.persian-alola.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.persian-alola"
+      ]
+    }
+  }
+}

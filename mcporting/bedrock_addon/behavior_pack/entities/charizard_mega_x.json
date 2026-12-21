@@ -1,0 +1,151 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "roria_rpg:charizard_mega_x",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "properties": {
+        "roria_rpg:is_shiny": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "roria_rpg:anim_state": {
+          "type": "enum",
+          "values": [
+            "auto",
+            "idle",
+            "walk",
+            "run",
+            "attack",
+            "special_attack"
+          ],
+          "default": "auto",
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "roria_rpg:oneshot_reset": {
+        "minecraft:timer": {
+          "looping": false,
+          "time": 0.35,
+          "time_down_event": {
+            "event": "roria_rpg:anim_auto"
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "roria_pokemon",
+          "roria_pilot",
+          "mob"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 2.0,
+        "height": 2.75
+      },
+      "minecraft:health": {
+        "value": 20,
+        "max": 20
+      },
+      "minecraft:movement": {
+        "value": 0.25
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable_by_entity": {},
+      "minecraft:pushable_by_block": {},
+      "minecraft:nameable": {
+        "always_show": true,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:scale": {
+        "value": 1.55
+      }
+    },
+    "events": {
+      "roria_rpg:set_shiny_on": {
+        "set_property": {
+          "roria_rpg:is_shiny": true
+        }
+      },
+      "roria_rpg:set_shiny_off": {
+        "set_property": {
+          "roria_rpg:is_shiny": false
+        }
+      },
+      "roria_rpg:anim_auto": {
+        "set_property": {
+          "roria_rpg:anim_state": "auto"
+        },
+        "remove": {
+          "component_groups": [
+            "roria_rpg:oneshot_reset"
+          ]
+        }
+      },
+      "roria_rpg:anim_idle": {
+        "set_property": {
+          "roria_rpg:anim_state": "idle"
+        },
+        "remove": {
+          "component_groups": [
+            "roria_rpg:oneshot_reset"
+          ]
+        }
+      },
+      "roria_rpg:anim_walk": {
+        "set_property": {
+          "roria_rpg:anim_state": "walk"
+        },
+        "remove": {
+          "component_groups": [
+            "roria_rpg:oneshot_reset"
+          ]
+        }
+      },
+      "roria_rpg:anim_run": {
+        "set_property": {
+          "roria_rpg:anim_state": "run"
+        },
+        "remove": {
+          "component_groups": [
+            "roria_rpg:oneshot_reset"
+          ]
+        }
+      },
+      "roria_rpg:anim_attack": {
+        "set_property": {
+          "roria_rpg:anim_state": "attack"
+        },
+        "add": {
+          "component_groups": [
+            "roria_rpg:oneshot_reset"
+          ]
+        }
+      },
+      "roria_rpg:anim_special_attack": {
+        "set_property": {
+          "roria_rpg:anim_state": "special_attack"
+        },
+        "add": {
+          "component_groups": [
+            "roria_rpg:oneshot_reset"
+          ]
+        }
+      }
+    }
+  }
+}

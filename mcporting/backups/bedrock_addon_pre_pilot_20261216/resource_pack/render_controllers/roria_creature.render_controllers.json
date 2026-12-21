@@ -1,0 +1,60 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.roria_rpg.creature": {
+      "arrays": {
+        "textures": {
+          "Array.normal": [
+            "Texture.type_0_normal",
+            "Texture.type_1_normal",
+            "Texture.type_2_normal",
+            "Texture.type_3_normal",
+            "Texture.type_4_normal",
+            "Texture.type_5_normal",
+            "Texture.type_6_normal",
+            "Texture.type_7_normal",
+            "Texture.type_8_normal",
+            "Texture.type_9_normal",
+            "Texture.type_10_normal",
+            "Texture.type_11_normal",
+            "Texture.type_12_normal",
+            "Texture.type_13_normal",
+            "Texture.type_14_normal",
+            "Texture.type_15_normal",
+            "Texture.type_16_normal",
+            "Texture.type_17_normal"
+          ],
+          "Array.shiny": [
+            "Texture.type_0_shiny",
+            "Texture.type_1_shiny",
+            "Texture.type_2_shiny",
+            "Texture.type_3_shiny",
+            "Texture.type_4_shiny",
+            "Texture.type_5_shiny",
+            "Texture.type_6_shiny",
+            "Texture.type_7_shiny",
+            "Texture.type_8_shiny",
+            "Texture.type_9_shiny",
+            "Texture.type_10_shiny",
+            "Texture.type_11_shiny",
+            "Texture.type_12_shiny",
+            "Texture.type_13_shiny",
+            "Texture.type_14_shiny",
+            "Texture.type_15_shiny",
+            "Texture.type_16_shiny",
+            "Texture.type_17_shiny"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "query.property('roria_rpg:is_shiny') ? Array.shiny[query.property('roria_rpg:type_index')] : Array.normal[query.property('roria_rpg:type_index')]"
+      ]
+    }
+  }
+}

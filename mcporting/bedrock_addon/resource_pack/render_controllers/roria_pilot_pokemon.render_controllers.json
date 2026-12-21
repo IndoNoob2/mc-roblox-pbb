@@ -1,0 +1,16 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.roria_rpg.pilot_pokemon": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "query.property('roria_rpg:is_shiny') ? Texture.shiny : Texture.default"
+      ]
+    }
+  }
+}

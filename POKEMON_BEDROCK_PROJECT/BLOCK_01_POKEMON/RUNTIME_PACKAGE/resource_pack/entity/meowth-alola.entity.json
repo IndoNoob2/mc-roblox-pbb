@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:meowth-alola",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/meowth-alola",
+        "shiny": "textures/entity/pokemon/meowth-alola_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.meowth-alola"
+      },
+      "animations": {
+        "idle": "animation.meowth-alola.idle",
+        "walk": "animation.meowth-alola.walk",
+        "run": "animation.meowth-alola.run",
+        "attack": "animation.meowth-alola.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.meowth-alola"
+      ]
+    }
+  }
+}

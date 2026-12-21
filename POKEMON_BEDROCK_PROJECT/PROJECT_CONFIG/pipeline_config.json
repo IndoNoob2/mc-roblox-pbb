@@ -1,0 +1,42 @@
+{
+  "pipeline_version": "1.0.0",
+  "primary_modeling_tool": "blender",
+  "bedrock_inspection_tool": "blockbench",
+  "texture_editing_tool": "gimp",
+  "metadata_sources": {
+    "primary": {
+      "name": "PokeAPI",
+      "graphql_url": "https://graphql.pokeapi.co/v1beta2",
+      "rest_url": "https://pokeapi.co/api/v2",
+      "cache_dir": "D:\\POKEMON_BEDROCK_PROJECT\\CACHE\\pokeapi"
+    }
+  },
+  "reference_collection": {
+    "initial_scope": "prototype_fast_minimal",
+    "cache_dir": "D:\\POKEMON_BEDROCK_PROJECT\\CACHE\\references",
+    "output_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\REFERENCES",
+    "supported_formats": ["png", "webp", "jpg"]
+  },
+  "versioning": {
+    "prototype_versions": ["V001", "V002", "V003", "APPROVED"],
+    "model_stage_dirs": ["ORIGINAL", "WORKING", "REVISED", "APPROVED", "FINAL"],
+    "never_overwrite_approved": true
+  },
+  "asset_statuses": [
+    "FOUND_LOCAL",
+    "EXTERNAL_REFERENCE",
+    "LICENSE_CONFIRMED",
+    "CONVERTIBLE",
+    "RECREATE",
+    "REPLACE",
+    "BLOCKED",
+    "UNKNOWN",
+    "READY_FOR_BEDROCK"
+  ],
+  "environment_overrides": {
+    "PIP_CACHE_DIR": "D:\\POKEMON_BEDROCK_PROJECT\\CACHE\\python\\pip",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "TMP": "D:\\POKEMON_BEDROCK_PROJECT\\TEMP",
+    "TEMP": "D:\\POKEMON_BEDROCK_PROJECT\\TEMP"
+  }
+}

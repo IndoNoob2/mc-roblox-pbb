@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:sylveon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/sylveon",
+        "shiny": "textures/entity/pokemon/sylveon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.sylveon"
+      },
+      "animations": {
+        "idle": "animation.sylveon.idle",
+        "walk": "animation.sylveon.walk",
+        "run": "animation.sylveon.run",
+        "attack": "animation.sylveon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.sylveon"
+      ]
+    }
+  }
+}

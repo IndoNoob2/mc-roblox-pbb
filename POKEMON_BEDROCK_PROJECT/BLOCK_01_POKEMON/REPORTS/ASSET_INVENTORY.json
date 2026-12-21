@@ -1,0 +1,390 @@
+{
+  "generated_at": "2026-12-14T20:22:07+08:00",
+  "scanned_directories": [
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\SOURCE_ASSETS",
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MODELS",
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\TEXTURES",
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\RIGS",
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\ANIMATIONS",
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\CONVERTED_ASSETS",
+    "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES"
+  ],
+  "roblox_excluded": true,
+  "local_production_asset_files_count": 0,
+  "local_production_asset_files": [],
+  "duplicate_file_groups": {},
+  "status_summary": {
+    "FOUND_LOCAL": 0,
+    "EXTERNAL_REFERENCE": 1328,
+    "LICENSE_CONFIRMED": 0,
+    "CONVERTIBLE": 0,
+    "RECREATE": 20,
+    "REPLACE": 0,
+    "BLOCKED": 0,
+    "UNKNOWN": 1331,
+    "READY_FOR_BEDROCK": 0
+  },
+  "prototype_targets_audit": [
+    {
+      "prototype_slot": "POKEMON_01",
+      "pokemon_id": 4,
+      "national_dex_id": 4,
+      "name": "charmander",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_01",
+      "pokemon_id": 5,
+      "national_dex_id": 5,
+      "name": "charmeleon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_01",
+      "pokemon_id": 6,
+      "national_dex_id": 6,
+      "name": "charizard",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_01",
+      "pokemon_id": 10034,
+      "national_dex_id": 6,
+      "name": "charizard-mega-x",
+      "category": "mega_evolution",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_01",
+      "pokemon_id": 10035,
+      "national_dex_id": 6,
+      "name": "charizard-mega-y",
+      "category": "mega_evolution",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 133,
+      "national_dex_id": 133,
+      "name": "eevee",
+      "category": "standard",
+      "visual_references_local": 10,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 134,
+      "national_dex_id": 134,
+      "name": "vaporeon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 135,
+      "national_dex_id": 135,
+      "name": "jolteon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 136,
+      "national_dex_id": 136,
+      "name": "flareon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 196,
+      "national_dex_id": 196,
+      "name": "espeon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 197,
+      "national_dex_id": 197,
+      "name": "umbreon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 470,
+      "national_dex_id": 470,
+      "name": "leafeon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 471,
+      "national_dex_id": 471,
+      "name": "glaceon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_02",
+      "pokemon_id": 700,
+      "national_dex_id": 700,
+      "name": "sylveon",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_03",
+      "pokemon_id": 52,
+      "national_dex_id": 52,
+      "name": "meowth",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_03",
+      "pokemon_id": 53,
+      "national_dex_id": 53,
+      "name": "persian",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_03",
+      "pokemon_id": 863,
+      "national_dex_id": 863,
+      "name": "perrserker",
+      "category": "standard",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_03",
+      "pokemon_id": 10107,
+      "national_dex_id": 52,
+      "name": "meowth-alola",
+      "category": "regional_form",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_03",
+      "pokemon_id": 10161,
+      "national_dex_id": 52,
+      "name": "meowth-galar",
+      "category": "regional_form",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    },
+    {
+      "prototype_slot": "POKEMON_03",
+      "pokemon_id": 10108,
+      "national_dex_id": 53,
+      "name": "persian-alola",
+      "category": "regional_form",
+      "visual_references_local": 8,
+      "visual_reference_status": "FOUND_LOCAL",
+      "assets": {
+        "model_3d": "RECREATE",
+        "textures_pbr": "RECREATE",
+        "materials": "RECREATE",
+        "rig_skeleton": "RECREATE",
+        "animations": "RECREATE",
+        "bedrock_export": "RECREATE"
+      },
+      "evidence_note": "No third-party 3D mesh/rig/animation pack exists locally; original smooth Blender 3D asset to be modeled, textured, rigged, and animated in Stage B."
+    }
+  ],
+  "external_3d_sources_policy": "No ripped game models or unverified/copyrighted 3D rips are permitted. All Stage B prototype 3D models, textures, rigs, and animations will be authored cleanly in Blender using our collected visual references."
+}

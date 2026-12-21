@@ -1,0 +1,54 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "roria_rpg:creature",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "properties": {
+        "roria_rpg:type_index": {
+          "type": "int",
+          "range": [0, 17],
+          "default": 0,
+          "client_sync": true
+        },
+        "roria_rpg:is_shiny": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["roria_creature", "mob"]
+      },
+      "minecraft:collision_box": {
+        "width": 0.8,
+        "height": 1.0
+      },
+      "minecraft:health": {
+        "value": 20,
+        "max": 20
+      },
+      "minecraft:movement": {
+        "value": 0.25
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable_by_entity": {},
+      "minecraft:pushable_by_block": {},
+      "minecraft:nameable": {
+        "always_show": true,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      }
+    }
+  }
+}

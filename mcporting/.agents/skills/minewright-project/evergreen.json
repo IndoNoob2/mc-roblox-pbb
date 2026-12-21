@@ -1,0 +1,109 @@
+{
+  "evergreen": "1.0",
+  "name": "minewright-project",
+  "kind": "skill",
+  "main": "SKILL.md",
+  "files": {
+    "research": "RESEARCH.md",
+    "changelog": "CHANGELOG.md",
+    "learnings": "LEARNINGS.md",
+    "tests": "TESTS.md"
+  },
+  "protocol": "plugin",
+  "source": null,
+  "topic": "Bedrock add-on project layout: BP and RP manifests, UUIDs, module dependencies, TypeScript build with esbuild, .mcaddon packaging, install per platform",
+  "tier": "fast",
+  "interval_days": 3,
+  "last_checked": "2026-11-20",
+  "next_due": "2026-11-23",
+  "verify_at_use": false,
+  "volatile_claims": [
+    "@minecraft/server stable 2.11.0",
+    "@minecraft/server-ui stable 2.3.0",
+    "min_engine_version [1, 26, 60] in bedrock-samples (skill uses 1.26.50)",
+    "@minecraft/core-build-tasks 5.7.1",
+    "eslint-plugin-minecraft-linting 2.0.13",
+    "Windows GDK com.mojang path",
+    "MCPE-227874 import fails while the game runs",
+    "consoles install only through a Realm"
+  ],
+  "contradiction": null,
+  "events": [],
+  "streak": {
+    "quiet": 0,
+    "pinned_min": 0,
+    "pinned_max": 0,
+    "vau_quiet": 0
+  },
+  "history": [
+    {
+      "date": "2026-10-27",
+      "m": null,
+      "interval_after": 14,
+      "note": "created"
+    },
+    {
+      "date": "2026-10-27",
+      "m": 0.4,
+      "interval_after": 3,
+      "note": "given.jar findings folded in; contradiction fixed in C-20261027-2, cleared"
+    },
+    {
+      "date": "2026-10-30",
+      "m": 0.15,
+      "interval_after": 3,
+      "note": "quiet 2026-10-30: samples min_engine [1,26,60], npm versions unchanged, MCPE-227874 Confirmed; decoy-2 still failing (untouched); cost: searches 1 · fetches 0 · tool calls 6"
+    },
+    {
+      "date": "2026-11-03",
+      "m": 0.2,
+      "interval_after": 3,
+      "note": "quiet: pins hold, 1.26.70 rc line, failing decoy is listing budget; cost: searches 1 · fetches 3 · tool calls 6"
+    },
+    {
+      "date": "2026-11-06",
+      "m": 0.15,
+      "interval_after": 3,
+      "note": "quiet, pins hold; cost shared with hud"
+    },
+    {
+      "date": "2026-11-08",
+      "m": 0.1,
+      "interval_after": 3,
+      "note": "quiet: pins hold, creator-tools 0.21.0, MCPE-227874 Open; decoy-2 still failing (listing budget), not re-run; cost: searches 0 · fetches 3 · tool calls 8 (shared)"
+    },
+    {
+      "date": "2026-11-15",
+      "m": 0.1,
+      "interval_after": 3,
+      "note": "quiet; cost: searches 1 · fetches 0 · tool calls 2 (shared)"
+    },
+    {
+      "date": "2026-11-20",
+      "m": 0.1,
+      "interval_after": 3,
+      "note": "pins hold, preview 1.26.70.26; cost: searches 1 · fetches 2 · tool calls 4 (shared)"
+    }
+  ],
+  "counts": {
+    "learnings": 9,
+    "changes": 3,
+    "research": 13,
+    "tests": 3
+  },
+  "consolidate_every": 25,
+  "tests": {
+    "last_run": "2026-10-27T20:24",
+    "harness": "claude -p headless (Claude Code 2.1.281), one run per case",
+    "env": "Windows dev machine",
+    "cases": 6,
+    "passed": 5,
+    "failed": 1,
+    "failing": [],
+    "last_failure": {
+      "date": "2026-10-27",
+      "note": "re-run after C-20261027-3: decoy-2 fails with the default listing (name-only), passes with the listing budget raised"
+    },
+    "research_after_days": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:umbreon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/umbreon",
+        "shiny": "textures/entity/pokemon/umbreon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.umbreon"
+      },
+      "animations": {
+        "idle": "animation.umbreon.idle",
+        "walk": "animation.umbreon.walk",
+        "run": "animation.umbreon.run",
+        "attack": "animation.umbreon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.umbreon"
+      ]
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "prototype_slot": "POKEMON_01",
+  "version": "V004",
+  "creature_id": "charizard-mega-y",
+  "display_title": "Mega Charizard Y (#0006)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\_raw_charizard-mega-y_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\_raw_charizard-mega-y_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\_raw_charizard-mega-y_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\_raw_charizard-mega-y_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\_raw_charizard-mega-y_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\_raw_charizard-mega-y_pose.png"
+  },
+  "pose_action": "mega_evolution",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\charizard-mega-y_V004.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\charizard-mega-y.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\charizard-mega-y_shiny.png",
+  "mer_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\charizard-mega-y_mer.png",
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charizard-mega-y.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\charizard-mega-y.animation.json",
+  "texture_resolution": "1024x1024",
+  "vertices": 2241,
+  "polygons": 3768,
+  "triangles": 4390,
+  "bones": 22,
+  "materials": 1,
+  "dimensions_m": [
+    2.708,
+    1.832,
+    1.965
+  ],
+  "floating_islands": [
+    "wing_frame#island1(gap=0.028m)",
+    "wing_frame#island2(gap=0.027m)",
+    "wing_frame#island3(gap=0.522m)",
+    "wing_frame#island4(gap=0.522m)",
+    "wing_mem#island5(gap=0.023m)",
+    "wing_mem#island6(gap=0.023m)"
+  ],
+  "resolution": "1024x1024",
+  "base_color_bytes": 333848,
+  "shiny_color_bytes": 316106,
+  "mer_saved": true,
+  "mer_bytes": 136537,
+  "estimated_vram_mb": 10.66,
+  "clip_count": 14,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 7
+    },
+    {
+      "name": "walk",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 5
+    },
+    {
+      "name": "fly",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 9
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 5
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.3,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 7
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.6,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 2
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.4,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.7,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.5,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "mega_evolution",
+      "duration_sec": 1.5,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 5
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 4
+    }
+  ],
+  "bedrock_animation_bytes": 7925,
+  "geo_bytes": 371038,
+  "exported_bones": 22,
+  "exported_triangles": 4390,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 262058,
+  "runtime_files": 9,
+  "turnaround_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\charizard-mega-y_V004_turnaround.png",
+  "showcase_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\V004\\PREVIEWS\\charizard-mega-y_V004_showcase.png"
+}

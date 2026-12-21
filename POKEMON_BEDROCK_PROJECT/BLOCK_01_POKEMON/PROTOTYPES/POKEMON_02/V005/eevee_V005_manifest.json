@@ -1,0 +1,142 @@
+{
+  "prototype_slot": "POKEMON_02",
+  "version": "V005",
+  "creature_id": "eevee",
+  "display_title": "Eevee (#0133)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS\\_raw_eevee_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS\\_raw_eevee_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS\\_raw_eevee_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS\\_raw_eevee_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS\\_raw_eevee_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\V005\\PREVIEWS\\_raw_eevee_pose.png"
+  },
+  "pose_action": "victory",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\eevee_V005.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\eevee.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\eevee_shiny.png",
+  "mer_tex_path": null,
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\eevee.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\eevee.animation.json",
+  "texture_resolution": "512x512",
+  "vertices": 1950,
+  "polygons": 3792,
+  "triangles": 3852,
+  "bones": 18,
+  "materials": 1,
+  "dimensions_m": [
+    0.635,
+    1.016,
+    0.988
+  ],
+  "floating_islands": [],
+  "resolution": "512x512",
+  "base_color_bytes": 143429,
+  "shiny_color_bytes": 155156,
+  "mer_saved": false,
+  "mer_bytes": 0,
+  "estimated_vram_mb": 1.33,
+  "clip_count": 13,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 5
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 8
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "evolution",
+      "duration_sec": 1.4,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 3
+    }
+  ],
+  "bedrock_animation_bytes": 5823,
+  "geo_bytes": 299639,
+  "exported_bones": 18,
+  "exported_triangles": 3852,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 229879,
+  "runtime_files": 6
+}

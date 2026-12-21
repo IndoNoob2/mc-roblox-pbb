@@ -1,0 +1,67 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "roria_rpg:creature",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "type_0_normal": "textures/entity/creature/type_0_normal",
+        "type_0_shiny": "textures/entity/creature/type_0_shiny",
+        "type_1_normal": "textures/entity/creature/type_1_normal",
+        "type_1_shiny": "textures/entity/creature/type_1_shiny",
+        "type_2_normal": "textures/entity/creature/type_2_normal",
+        "type_2_shiny": "textures/entity/creature/type_2_shiny",
+        "type_3_normal": "textures/entity/creature/type_3_normal",
+        "type_3_shiny": "textures/entity/creature/type_3_shiny",
+        "type_4_normal": "textures/entity/creature/type_4_normal",
+        "type_4_shiny": "textures/entity/creature/type_4_shiny",
+        "type_5_normal": "textures/entity/creature/type_5_normal",
+        "type_5_shiny": "textures/entity/creature/type_5_shiny",
+        "type_6_normal": "textures/entity/creature/type_6_normal",
+        "type_6_shiny": "textures/entity/creature/type_6_shiny",
+        "type_7_normal": "textures/entity/creature/type_7_normal",
+        "type_7_shiny": "textures/entity/creature/type_7_shiny",
+        "type_8_normal": "textures/entity/creature/type_8_normal",
+        "type_8_shiny": "textures/entity/creature/type_8_shiny",
+        "type_9_normal": "textures/entity/creature/type_9_normal",
+        "type_9_shiny": "textures/entity/creature/type_9_shiny",
+        "type_10_normal": "textures/entity/creature/type_10_normal",
+        "type_10_shiny": "textures/entity/creature/type_10_shiny",
+        "type_11_normal": "textures/entity/creature/type_11_normal",
+        "type_11_shiny": "textures/entity/creature/type_11_shiny",
+        "type_12_normal": "textures/entity/creature/type_12_normal",
+        "type_12_shiny": "textures/entity/creature/type_12_shiny",
+        "type_13_normal": "textures/entity/creature/type_13_normal",
+        "type_13_shiny": "textures/entity/creature/type_13_shiny",
+        "type_14_normal": "textures/entity/creature/type_14_normal",
+        "type_14_shiny": "textures/entity/creature/type_14_shiny",
+        "type_15_normal": "textures/entity/creature/type_15_normal",
+        "type_15_shiny": "textures/entity/creature/type_15_shiny",
+        "type_16_normal": "textures/entity/creature/type_16_normal",
+        "type_16_shiny": "textures/entity/creature/type_16_shiny",
+        "type_17_normal": "textures/entity/creature/type_17_normal",
+        "type_17_shiny": "textures/entity/creature/type_17_shiny"
+      },
+      "geometry": {
+        "default": "geometry.roria_rpg.creature"
+      },
+      "animations": {
+        "idle": "animation.roria_rpg.creature.idle",
+        "walk": "animation.roria_rpg.creature.walk"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "query.modified_move_speed"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.roria_rpg.creature"
+      ]
+    }
+  }
+}

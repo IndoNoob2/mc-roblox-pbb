@@ -1,0 +1,54 @@
+{
+  "gate": "STAGE_B_COMPLETION_GATE",
+  "status": "APPROVED_BY_OWNER",
+  "approved_at": "2026-12-16",
+  "scope": "All 20 V005 models + 20 Shinies + 20 animation sets + Micro-Expressions V002 + Bedrock RP .mcpack",
+  "version": "V005",
+  "mcpack": {
+    "path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\CONVERTED_ASSETS\\pokemon_block01_prototypes_rp.mcpack",
+    "size_mb": 8.40,
+    "file_count": 147,
+    "sha256_prefix": "816cd95c1178cb3f"
+  },
+  "directories": {
+    "masters_v005": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS",
+    "models": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\models\\entity",
+    "animations": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\animations",
+    "textures": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\RUNTIME_PACKAGE\\resource_pack\\textures\\entity\\pokemon",
+    "micro_expressions_v002": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\BEDROCK"
+  },
+  "summary": {
+    "species_count": 20,
+    "shiny_count": 20,
+    "v005_blend_count": 20,
+    "avg_tris": 4152,
+    "min_tris": 3448,
+    "max_tris": 5926,
+    "micro_expression_prototypes": ["charmander", "eevee"]
+  },
+  "species": [
+    {"id": "charmander", "tris": 3642, "bones": 17, "anims": 13, "mer": true, "texture_set": false},
+    {"id": "charmeleon", "tris": 4466, "bones": 17, "anims": 13, "mer": true, "texture_set": false},
+    {"id": "charizard", "tris": 4814, "bones": 22, "anims": 14, "mer": true, "texture_set": true},
+    {"id": "charizard-mega-x", "tris": 5544, "bones": 22, "anims": 14, "mer": true, "texture_set": true},
+    {"id": "charizard-mega-y", "tris": 4790, "bones": 22, "anims": 14, "mer": true, "texture_set": true},
+    {"id": "eevee", "tris": 3852, "bones": 18, "anims": 13, "mer": false, "texture_set": false},
+    {"id": "vaporeon", "tris": 3612, "bones": 19, "anims": 13, "mer": false, "texture_set": false},
+    {"id": "jolteon", "tris": 3894, "bones": 18, "anims": 12, "mer": false, "texture_set": false},
+    {"id": "flareon", "tris": 3952, "bones": 18, "anims": 12, "mer": false, "texture_set": false},
+    {"id": "espeon", "tris": 3448, "bones": 17, "anims": 12, "mer": true, "texture_set": false},
+    {"id": "umbreon", "tris": 3792, "bones": 17, "anims": 12, "mer": true, "texture_set": false},
+    {"id": "leafeon", "tris": 3552, "bones": 17, "anims": 12, "mer": false, "texture_set": false},
+    {"id": "glaceon", "tris": 3750, "bones": 17, "anims": 12, "mer": false, "texture_set": false},
+    {"id": "sylveon", "tris": 5926, "bones": 19, "anims": 12, "mer": false, "texture_set": false},
+    {"id": "meowth", "tris": 3792, "bones": 16, "anims": 13, "mer": true, "texture_set": true},
+    {"id": "meowth-alola", "tris": 3792, "bones": 16, "anims": 13, "mer": true, "texture_set": true},
+    {"id": "meowth-galar", "tris": 3672, "bones": 16, "anims": 13, "mer": true, "texture_set": true},
+    {"id": "persian", "tris": 4088, "bones": 17, "anims": 12, "mer": true, "texture_set": false},
+    {"id": "persian-alola", "tris": 4100, "bones": 17, "anims": 12, "mer": true, "texture_set": false},
+    {"id": "perrserker", "tris": 4562, "bones": 20, "anims": 12, "mer": true, "texture_set": false}
+  ],
+  "stage_c_notes": [
+    "Add matching .texture_set.json for 7 B2 species with _mer.png (charmander, charmeleon, espeon, perrserker, persian, persian-alola, umbreon) during Bedrock PBR packaging."
+  ]
+}

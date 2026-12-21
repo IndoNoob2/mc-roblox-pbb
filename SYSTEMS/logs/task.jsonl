@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-15T17:08:58.008Z", "event_type": "task", "task_id": "ATLAS-DISC-20261215-001", "actor": "12345", "status": "pending", "summary": "Prompt received from general-prompt", "details": {"route_type": "general", "prompt_preview": "Test prompt"}}
+{"timestamp": "2026-12-15T17:09:08.029Z", "event_type": "task", "task_id": "ATLAS-DISC-20261215-001", "actor": "12345", "status": "pending", "summary": "Prompt received from coding-prompt", "details": {"route_type": "coding", "prompt_preview": "Test"}}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:perrserker",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/perrserker",
+        "shiny": "textures/entity/pokemon/perrserker_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.perrserker"
+      },
+      "animations": {
+        "idle": "animation.perrserker.idle",
+        "walk": "animation.perrserker.walk",
+        "run": "animation.perrserker.run",
+        "attack": "animation.perrserker.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.perrserker"
+      ]
+    }
+  }
+}

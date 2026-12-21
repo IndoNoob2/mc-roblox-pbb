@@ -1,0 +1,3 @@
+pack.name=Roria RPG (Behavior Pack)
+pack.description=Creature-collector RPG reconstructed for Minecraft Bedrock Edition (Stable Script API, zero Beta APIs).
+entity.roria_rpg:creature.name=Roria Creature

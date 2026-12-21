@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:charmeleon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/charmeleon",
+        "shiny": "textures/entity/pokemon/charmeleon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.charmeleon"
+      },
+      "animations": {
+        "idle": "animation.charmeleon.idle",
+        "walk": "animation.charmeleon.walk",
+        "run": "animation.charmeleon.run",
+        "attack": "animation.charmeleon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.charmeleon"
+      ]
+    }
+  }
+}

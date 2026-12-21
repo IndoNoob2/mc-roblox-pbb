@@ -1,0 +1,138 @@
+{
+  "prototype_slot": "POKEMON_02",
+  "milestone": "B2_EVOLUTIONS",
+  "version": "V004",
+  "creature_id": "jolteon",
+  "display_title": "Jolteon (#0135)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\_raw_jolteon_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\_raw_jolteon_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\_raw_jolteon_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\_raw_jolteon_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\_raw_jolteon_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\_raw_jolteon_pose.png"
+  },
+  "pose_action": "victory",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\jolteon_V004.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\jolteon.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\jolteon_shiny.png",
+  "mer_tex_path": null,
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\jolteon.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\jolteon.animation.json",
+  "texture_resolution": "1024x1024",
+  "vertices": 1858,
+  "polygons": 3640,
+  "triangles": 3700,
+  "bones": 18,
+  "materials": 1,
+  "dimensions_m": [
+    0.602,
+    0.986,
+    1.089
+  ],
+  "floating_islands": [],
+  "resolution": "1024x1024",
+  "base_color_bytes": 356748,
+  "shiny_color_bytes": 358882,
+  "mer_saved": false,
+  "mer_bytes": 0,
+  "estimated_vram_mb": 5.33,
+  "clip_count": 12,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 8
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 3
+    }
+  ],
+  "bedrock_animation_bytes": 5455,
+  "geo_bytes": 312245,
+  "exported_bones": 18,
+  "exported_triangles": 3700,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 245671,
+  "runtime_files": 6,
+  "turnaround_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\jolteon_V004_turnaround.png",
+  "showcase_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V004\\PREVIEWS\\jolteon_V004_showcase.png"
+}

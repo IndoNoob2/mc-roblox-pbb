@@ -1,0 +1,66 @@
+{
+  "version": "V002",
+  "tex_size": 1024,
+  "prototypes": [
+    {
+      "creature_id": "charmander",
+      "triangles": 3650,
+      "bones": 17,
+      "expression_states": [
+        "neutral",
+        "blink_sleep",
+        "happy",
+        "angry_attack",
+        "hurt_faint"
+      ],
+      "raw_5_std_kb": 1698.7,
+      "raw_10_std_shiny_kb": 3502.8,
+      "zip_10_std_shiny_kb": 3467.1,
+      "extra_vram_mb": 0.0,
+      "shots": {
+        "std_neutral": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_std_neutral.png",
+        "shiny_neutral": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_shiny_neutral.png",
+        "std_blink_sleep": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_std_blink_sleep.png",
+        "shiny_blink_sleep": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_shiny_blink_sleep.png",
+        "std_happy": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_std_happy.png",
+        "shiny_happy": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_shiny_happy.png",
+        "std_angry_attack": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_std_angry_attack.png",
+        "shiny_angry_attack": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_shiny_angry_attack.png",
+        "std_hurt_faint": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_std_hurt_faint.png",
+        "shiny_hurt_faint": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_charmander_shiny_hurt_faint.png"
+      },
+      "entity_json": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\BEDROCK\\charmander\\charmander.entity.json",
+      "render_controller_json": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\BEDROCK\\charmander\\charmander.render_controllers.json"
+    },
+    {
+      "creature_id": "eevee",
+      "triangles": 3560,
+      "bones": 18,
+      "expression_states": [
+        "neutral",
+        "blink_sleep",
+        "happy",
+        "angry_attack",
+        "hurt_faint"
+      ],
+      "raw_5_std_kb": 1788.1,
+      "raw_10_std_shiny_kb": 3763.2,
+      "zip_10_std_shiny_kb": 3730.2,
+      "extra_vram_mb": 0.0,
+      "shots": {
+        "std_neutral": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_std_neutral.png",
+        "shiny_neutral": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_shiny_neutral.png",
+        "std_blink_sleep": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_std_blink_sleep.png",
+        "shiny_blink_sleep": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_shiny_blink_sleep.png",
+        "std_happy": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_std_happy.png",
+        "shiny_happy": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_shiny_happy.png",
+        "std_angry_attack": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_std_angry_attack.png",
+        "shiny_angry_attack": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_shiny_angry_attack.png",
+        "std_hurt_faint": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_std_hurt_faint.png",
+        "shiny_hurt_faint": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\PREVIEWS\\_raw_eevee_shiny_hurt_faint.png"
+      },
+      "entity_json": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\BEDROCK\\eevee\\eevee.entity.json",
+      "render_controller_json": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\MICRO_EXPRESSIONS\\V002\\BEDROCK\\eevee\\eevee.render_controllers.json"
+    }
+  ]
+}

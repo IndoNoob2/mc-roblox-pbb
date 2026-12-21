@@ -1,0 +1,77 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "roria_rpg.ui.click": {
+      "category": "ui",
+      "sounds": [
+        "sounds/random/click"
+      ]
+    },
+    "roria_rpg.battle.start": {
+      "category": "music",
+      "sounds": [
+        "sounds/mob/evocation_illager/prepare_summon"
+      ]
+    },
+    "roria_rpg.battle.hit": {
+      "category": "player",
+      "sounds": [
+        "sounds/damage/hit1"
+      ]
+    },
+    "roria_rpg.battle.super_hit": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/anvil_land"
+      ]
+    },
+    "roria_rpg.battle.faint": {
+      "category": "player",
+      "sounds": [
+        "sounds/mob/iron_golem/death"
+      ]
+    },
+    "roria_rpg.capture.throw": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/bow"
+      ]
+    },
+    "roria_rpg.capture.shake": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/pop"
+      ]
+    },
+    "roria_rpg.capture.success": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/levelup"
+      ]
+    },
+    "roria_rpg.capture.fail": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/break"
+      ]
+    },
+    "roria_rpg.shiny.sparkle": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/orb"
+      ]
+    },
+    "roria_rpg.level_up": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/levelup"
+      ]
+    },
+    "roria_rpg.heal": {
+      "category": "player",
+      "sounds": [
+        "sounds/random/orb"
+      ]
+    }
+  }
+}

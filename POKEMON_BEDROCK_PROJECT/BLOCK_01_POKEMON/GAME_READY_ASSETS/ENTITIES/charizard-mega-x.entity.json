@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:charizard-mega-x",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/charizard-mega-x",
+        "shiny": "textures/entity/pokemon/charizard-mega-x_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.charizard-mega-x"
+      },
+      "animations": {
+        "idle": "animation.charizard-mega-x.idle",
+        "walk": "animation.charizard-mega-x.walk",
+        "run": "animation.charizard-mega-x.run",
+        "attack": "animation.charizard-mega-x.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.charizard-mega-x"
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "prototype_slot": "POKEMON_01",
+  "milestone": "B2_EVOLUTIONS",
+  "version": "V003",
+  "creature_id": "charmeleon",
+  "display_title": "Charmeleon (#0005)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_charmeleon_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_charmeleon_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_charmeleon_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_charmeleon_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_charmeleon_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_01\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_charmeleon_pose.png"
+  },
+  "pose_action": "special_attack",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\charmeleon_V003.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\charmeleon.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\charmeleon_shiny.png",
+  "mer_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\charmeleon_mer.png",
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\charmeleon.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\charmeleon.animation.json",
+  "texture_resolution": "512x512",
+  "vertices": 2263,
+  "polygons": 4110,
+  "triangles": 4470,
+  "bones": 17,
+  "materials": 1,
+  "dimensions_m": [
+    0.876,
+    1.207,
+    1.16
+  ],
+  "floating_islands": [],
+  "resolution": "512x512",
+  "base_color_bytes": 122334,
+  "shiny_color_bytes": 129900,
+  "mer_saved": true,
+  "mer_bytes": 50677,
+  "estimated_vram_mb": 2.66,
+  "clip_count": 13,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 7
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.95,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.6,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 5
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.8,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.15,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 2
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 2
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.8,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 2
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "evolution",
+      "duration_sec": 1.5,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 2.4,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 3
+    }
+  ],
+  "bedrock_animation_bytes": 5834,
+  "geo_bytes": 369779,
+  "exported_bones": 17,
+  "exported_triangles": 4470,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 267024,
+  "runtime_files": 7
+}

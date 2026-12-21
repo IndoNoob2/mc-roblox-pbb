@@ -1,0 +1,77 @@
+{
+  "evergreen": "1.0",
+  "name": "minewright-workflow",
+  "kind": "skill",
+  "main": "SKILL.md",
+  "files": {
+    "research": "RESEARCH.md",
+    "changelog": "CHANGELOG.md",
+    "learnings": "LEARNINGS.md",
+    "tests": "TESTS.md"
+  },
+  "protocol": "plugin",
+  "source": null,
+  "topic": "Designing and writing Minecraft Bedrock add-ons with an AI agent: design before code, stable Script API patterns, kid-fair rules, playtest checklist",
+  "tier": "moderate",
+  "interval_days": 14,
+  "last_checked": "2026-11-15",
+  "next_due": "2026-11-28",
+  "verify_at_use": false,
+  "volatile_claims": [
+    "@minecraft/server stable 2.11.0",
+    "@minecraft/server-ui stable 2.3.0",
+    "@minecraft/server-gametest has no stable release",
+    "custom add-ons earn no achievements",
+    "experiments are permanent on a world",
+    "Creator Tools ships an MCP server and six skills"
+  ],
+  "contradiction": null,
+  "events": [],
+  "streak": {
+    "quiet": 0,
+    "pinned_min": 0,
+    "pinned_max": 0,
+    "vau_quiet": 0
+  },
+  "history": [
+    {
+      "date": "2026-10-27",
+      "m": null,
+      "interval_after": 30,
+      "note": "created"
+    },
+    {
+      "date": "2026-10-27",
+      "m": 0.4,
+      "interval_after": 14,
+      "note": "given.jar findings folded in; contradiction fixed in C-20261027-2, cleared"
+    },
+    {
+      "date": "2026-11-15",
+      "m": 0.1,
+      "interval_after": 14,
+      "note": "quiet; cost: searches 1 · fetches 0 · tool calls 2 (shared)"
+    }
+  ],
+  "counts": {
+    "learnings": 13,
+    "changes": 3,
+    "research": 8,
+    "tests": 4
+  },
+  "consolidate_every": 25,
+  "tests": {
+    "last_run": "2026-10-30T08:00",
+    "harness": "evergreen.py worth --ab",
+    "env": "windows",
+    "cases": 1,
+    "passed": 1,
+    "failed": 0,
+    "failing": [],
+    "last_failure": {
+      "date": "2026-10-27",
+      "note": "re-run after C-20261027-3: trigger-2 and decoy-1 still fail with the default listing (name-only), both pass with SLASH_COMMAND_TOOL_CHAR_BUDGET raised; action-1 not re-run"
+    },
+    "research_after_days": null
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "prototype_slot": "POKEMON_02",
+  "milestone": "B2_EVOLUTIONS",
+  "version": "V003",
+  "creature_id": "vaporeon",
+  "display_title": "Vaporeon (#0134)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_vaporeon_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_vaporeon_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_vaporeon_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_vaporeon_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_vaporeon_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\_raw_vaporeon_pose.png"
+  },
+  "pose_action": "swim",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\vaporeon_V003.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\vaporeon.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\vaporeon_shiny.png",
+  "mer_tex_path": null,
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\vaporeon.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\vaporeon.animation.json",
+  "texture_resolution": "512x512",
+  "vertices": 2058,
+  "polygons": 3800,
+  "triangles": 4060,
+  "bones": 19,
+  "materials": 1,
+  "dimensions_m": [
+    0.78,
+    1.556,
+    0.996
+  ],
+  "floating_islands": [],
+  "resolution": "512x512",
+  "base_color_bytes": 102924,
+  "shiny_color_bytes": 101653,
+  "mer_saved": false,
+  "mer_bytes": 0,
+  "estimated_vram_mb": 1.33,
+  "clip_count": 13,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 8
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 3
+    },
+    {
+      "name": "swim",
+      "duration_sec": 1.1,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 8
+    }
+  ],
+  "bedrock_animation_bytes": 6391,
+  "geo_bytes": 340040,
+  "exported_bones": 19,
+  "exported_triangles": 4060,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 251994,
+  "runtime_files": 6,
+  "turnaround_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\vaporeon_V003_turnaround.png",
+  "showcase_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V003\\PREVIEWS\\vaporeon_V003_showcase.png",
+  "total_mesh_islands": 14,
+  "attached_mesh_islands": 14
+}

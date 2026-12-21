@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:eevee",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/eevee",
+        "shiny": "textures/entity/pokemon/eevee_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.eevee"
+      },
+      "animations": {
+        "idle": "animation.eevee.idle",
+        "walk": "animation.eevee.walk",
+        "run": "animation.eevee.run",
+        "attack": "animation.eevee.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.eevee"
+      ]
+    }
+  }
+}

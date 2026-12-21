@@ -1,0 +1,140 @@
+{
+  "prototype_slot": "POKEMON_02",
+  "milestone": "B2_EVOLUTIONS",
+  "version": "V002",
+  "creature_id": "flareon",
+  "display_title": "Flareon (#0136)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_flareon_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_flareon_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_flareon_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_flareon_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_flareon_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_flareon_pose.png"
+  },
+  "pose_action": "victory",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\flareon_V002.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\flareon.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\flareon_shiny.png",
+  "mer_tex_path": null,
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\flareon.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\flareon.animation.json",
+  "texture_resolution": "512x512",
+  "vertices": 1803,
+  "polygons": 3598,
+  "triangles": 3598,
+  "bones": 18,
+  "materials": 1,
+  "dimensions_m": [
+    0.615,
+    1.222,
+    1.078
+  ],
+  "floating_islands": [],
+  "resolution": "512x512",
+  "base_color_bytes": 103179,
+  "shiny_color_bytes": 107691,
+  "mer_saved": false,
+  "mer_bytes": 0,
+  "estimated_vram_mb": 1.33,
+  "clip_count": 12,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 8
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 3
+    }
+  ],
+  "bedrock_animation_bytes": 5455,
+  "geo_bytes": 297681,
+  "exported_bones": 18,
+  "exported_triangles": 3598,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 239679,
+  "runtime_files": 6,
+  "turnaround_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\flareon_V002_turnaround.png",
+  "showcase_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V002\\PREVIEWS\\flareon_V002_showcase.png",
+  "total_mesh_islands": 2,
+  "attached_mesh_islands": 2
+}

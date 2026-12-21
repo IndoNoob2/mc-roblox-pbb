@@ -1,0 +1,7 @@
+pack.name=Roria RPG (Behavior Pack)
+pack.description=Creature-collector RPG reconstructed for Minecraft Bedrock Edition (Stable Script API, zero Beta APIs).
+entity.roria_rpg:creature.name=Roria Creature
+entity.roria_rpg:charizard_mega_x.name=Charizard Mega X
+entity.roria_rpg:eevee.name=Eevee
+entity.roria_rpg:umbreon.name=Umbreon
+entity.roria_rpg:perrserker.name=Perrserker

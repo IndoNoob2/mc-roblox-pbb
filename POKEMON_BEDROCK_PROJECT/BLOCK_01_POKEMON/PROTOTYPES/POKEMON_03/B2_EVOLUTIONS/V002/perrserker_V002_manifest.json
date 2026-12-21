@@ -1,0 +1,140 @@
+{
+  "prototype_slot": "POKEMON_03",
+  "milestone": "B2_EVOLUTIONS",
+  "version": "V002",
+  "creature_id": "perrserker",
+  "display_title": "Perrserker (#0863)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_perrserker_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_perrserker_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_perrserker_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_perrserker_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_perrserker_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\_raw_perrserker_pose.png"
+  },
+  "pose_action": "attack",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\perrserker_V002.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\perrserker.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\perrserker_shiny.png",
+  "mer_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\perrserker_mer.png",
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\perrserker.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\perrserker.animation.json",
+  "texture_resolution": "512x512",
+  "vertices": 1961,
+  "polygons": 3666,
+  "triangles": 3906,
+  "bones": 16,
+  "materials": 1,
+  "dimensions_m": [
+    1.407,
+    0.727,
+    1.023
+  ],
+  "floating_islands": [],
+  "resolution": "512x512",
+  "base_color_bytes": 101275,
+  "shiny_color_bytes": 104737,
+  "mer_saved": true,
+  "mer_bytes": 14547,
+  "estimated_vram_mb": 2.66,
+  "clip_count": 12,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 5
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 2
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 2
+    }
+  ],
+  "bedrock_animation_bytes": 4642,
+  "geo_bytes": 334630,
+  "exported_bones": 16,
+  "exported_triangles": 3906,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 249739,
+  "runtime_files": 7,
+  "turnaround_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\perrserker_V002_turnaround.png",
+  "showcase_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\B2_EVOLUTIONS\\V002\\PREVIEWS\\perrserker_V002_showcase.png",
+  "total_mesh_islands": 4,
+  "attached_mesh_islands": 4
+}

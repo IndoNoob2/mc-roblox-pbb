@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:eevee",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "std_neutral": "textures/entity/pokemon/eevee/eevee_neutral",
+        "std_blink_sleep": "textures/entity/pokemon/eevee/eevee_blink_sleep",
+        "std_happy": "textures/entity/pokemon/eevee/eevee_happy",
+        "std_angry_attack": "textures/entity/pokemon/eevee/eevee_angry_attack",
+        "std_hurt_faint": "textures/entity/pokemon/eevee/eevee_hurt_faint",
+        "shiny_neutral": "textures/entity/pokemon/eevee/eevee_shiny_neutral",
+        "shiny_blink_sleep": "textures/entity/pokemon/eevee/eevee_shiny_blink_sleep",
+        "shiny_happy": "textures/entity/pokemon/eevee/eevee_shiny_happy",
+        "shiny_angry_attack": "textures/entity/pokemon/eevee/eevee_shiny_angry_attack",
+        "shiny_hurt_faint": "textures/entity/pokemon/eevee/eevee_shiny_hurt_faint"
+      },
+      "geometry": {
+        "default": "geometry.eevee"
+      },
+      "animations": {
+        "idle": "animation.eevee.idle",
+        "walk": "animation.eevee.walk",
+        "run": "animation.eevee.run",
+        "attack": "animation.eevee.attack",
+        "sleep": "animation.eevee.sleep",
+        "victory": "animation.eevee.victory",
+        "faint": "animation.eevee.faint"
+      },
+      "render_controllers": [
+        "controller.render.eevee_expr"
+      ]
+    }
+  }
+}

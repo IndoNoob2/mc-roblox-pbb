@@ -1,0 +1,857 @@
+UI_ID,fullPath,className,parent,visible_or_enabled,size,position,anchor,zindex,text,font,image,bgColor,bgTrans,active
+UI_0001,Workspace.AdminPanel.AdminPanel,ScreenGui,AdminPanel,true,,,,,,,,,,
+UI_0002,Workspace.AdminPanel.AdminPanel.AdminPanel,ImageLabel,AdminPanel,true,"{0.5, 0}, {0.560000002, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",4,,,rbxassetid://3570695787,"0.129412, 0.129412, 0.129412",1,
+UI_0003,Workspace.AdminPanel.AdminPanel.AdminPanel.DropShadow,ImageLabel,AdminPanel,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",1,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0004,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu,Frame,AdminPanel,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0005,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.Ban,ImageLabel,BanMenu,true,"{0.326684147, 0}, {0.218004435, 0}","{0.772483289, 0}, {0.794682801, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0006,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.Ban.BanPlayer,TextButton,Ban,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Ban,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0007,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.Ban.DropShadow,ImageLabel,Ban,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0008,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.Title,TextLabel,BanMenu,true,"{0.666453838, 0}, {0.235756353, 0}","{0.166220188, 0}, {0.0474508367, 0}","0, 0",10,Admin Panel,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0009,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer,ImageLabel,BanMenu,true,"{0.426338941, 0}, {0.642873883, 0}","{0.304872394, 0}, {0.603281081, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0010,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer.DropShadow,ImageLabel,BanPlayer,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0011,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer.PlayerName,TextBox,BanPlayer,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.477980375, 0}","0.5, 0.5",10,Ban,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0012,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer.PlayerName.Roundify,ImageLabel,PlayerName,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0013,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer.PlayerNameTitle,TextLabel,BanPlayer,true,"{0, 237}, {0, 61}","{0.498501599, 0}, {0.170536965, 0}","0.5, 0.5",10,Playername,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0014,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer.Reason,TextBox,BanPlayer,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.738757193, 0}","0.5, 0.5",10,Reason,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0015,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BanPlayer.Reason.Roundify,ImageLabel,Reason,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0016,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.ServerbanLabel,TextLabel,BanMenu,true,"{0.307999998, 0}, {0, 50}","{0.675806344, 0}, {0.358621001, 0}","0, 0",5,Serverban,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0017,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.GamebanLabel,TextLabel,BanMenu,true,"{0.307999998, 0}, {0, 50}","{0.676184595, 0}, {0.51724118, 0}","0, 0",5,Gameban,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0018,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.BackButton,TextButton,BanMenu,true,"{0.200000003, 0}, {0.200000003, 0}","{0.800000012, 0}, {-0.00200000009, 0}","0, 0",222,<,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0019,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.Switcher.Gameban,TextButton,Switcher,true,"{0.0642264858, 0}, {0.10584721, 0}","{0.608149648, 0}, {0.50689882, 0}","0, 0",5,X,Enum.Font.SourceSans,,"0.290196, 0.290196, 0.290196",0,true
+UI_0020,Workspace.AdminPanel.AdminPanel.AdminPanel.BanMenu.Switcher.Serverban,TextButton,Switcher,true,"{0.0642264858, 0}, {0.10584721, 0}","{0.608149648, 0}, {0.347046912, 0}","0, 0",5,,Enum.Font.SourceSans,,"0.290196, 0.290196, 0.290196",0,true
+UI_0021,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu,Frame,AdminPanel,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0022,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.Unban,ImageLabel,UnbanMenu,true,"{0.326684147, 0}, {0.218004435, 0}","{0.772483289, 0}, {0.794682801, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0023,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.Unban.Unban,TextButton,Unban,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Unban,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0024,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.Unban.DropShadow,ImageLabel,Unban,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0025,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.Title,TextLabel,UnbanMenu,true,"{0.666453838, 0}, {0.235756353, 0}","{0.166220188, 0}, {0.0474508367, 0}","0, 0",10,Admin Panel,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0026,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.UnbanPlayer,ImageLabel,UnbanMenu,true,"{0.426339, 0}, {0.454438239, 0}","{0.304872453, 0}, {0.509063244, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0027,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.UnbanPlayer.DropShadow,ImageLabel,UnbanPlayer,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0028,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.UnbanPlayer.PlayerName,TextBox,UnbanPlayer,true,"{0.649999976, 0}, {0.351000011, 0}","{0.497517258, 0}, {0.629676342, 0}","0.5, 0.5",10,Playername,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0029,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.UnbanPlayer.PlayerName.Roundify,ImageLabel,PlayerName,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.491898507, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0030,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.UnbanPlayer.PlayerNameTitle,TextLabel,UnbanPlayer,true,"{0, 237}, {0, 61}","{0.498501599, 0}, {0.170536965, 0}","0.5, 0.5",10,Playername,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0031,Workspace.AdminPanel.AdminPanel.AdminPanel.UnbanMenu.BackButton,TextButton,UnbanMenu,true,"{0.200000003, 0}, {0.200000003, 0}","{0.800000012, 0}, {-0.00165343913, 0}","0, 0",222,<,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0032,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu,Frame,AdminPanel,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0033,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.Kick,ImageLabel,KickMenu,true,"{0.326684147, 0}, {0.218004435, 0}","{0.772483289, 0}, {0.794682801, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0034,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.Kick.KickPlayer,TextButton,Kick,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Kick,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0035,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.Kick.DropShadow,ImageLabel,Kick,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0036,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.Title,TextLabel,KickMenu,true,"{0.666453838, 0}, {0.235756353, 0}","{0.166220188, 0}, {0.0474508367, 0}","0, 0",10,Admin Panel,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0037,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer,ImageLabel,KickMenu,true,"{0.426338941, 0}, {0.642873883, 0}","{0.304872394, 0}, {0.603281081, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0038,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer.DropShadow,ImageLabel,KickPlayer,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0039,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer.PlayerName,TextBox,KickPlayer,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.477980375, 0}","0.5, 0.5",10,Kick,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0040,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer.PlayerName.Roundify,ImageLabel,PlayerName,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0041,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer.PlayerNameTitle,TextLabel,KickPlayer,true,"{0, 237}, {0, 61}","{0.498501599, 0}, {0.170536965, 0}","0.5, 0.5",10,Playername,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0042,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer.Reason,TextBox,KickPlayer,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.738757193, 0}","0.5, 0.5",10,Reason,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0043,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.KickPlayer.Reason.Roundify,ImageLabel,Reason,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0044,Workspace.AdminPanel.AdminPanel.AdminPanel.KickMenu.BackButton,TextButton,KickMenu,true,"{0.200000003, 0}, {0.200000003, 0}","{0.800000012, 0}, {-0.00200000009, 0}","0, 0",222,<,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0045,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu,Frame,AdminPanel,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0046,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.ShutdownServer,ImageLabel,ShutdownMenu,true,"{0.326684147, 0}, {0.218004435, 0}","{0.772483289, 0}, {0.794682801, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0047,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.ShutdownServer.ShutdownServer,TextButton,ShutdownServer,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Shutdown,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0048,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.ShutdownServer.DropShadow,ImageLabel,ShutdownServer,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0049,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Title,TextLabel,ShutdownMenu,true,"{0.666453838, 0}, {0.235756353, 0}","{0.166220188, 0}, {0.0474508367, 0}","0, 0",10,Admin Panel,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0050,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Shutdown,ImageLabel,ShutdownMenu,true,"{0.426339, 0}, {0.471502662, 0}","{0.304872453, 0}, {0.51759547, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0051,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Shutdown.DropShadow,ImageLabel,Shutdown,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0052,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Shutdown.PlayerNameTitle,TextLabel,Shutdown,true,"{0, 237}, {0, 61}","{0.498501599, 0}, {0.170536965, 0}","0.5, 0.5",10,Shutdown,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0053,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Shutdown.Reason,TextBox,Shutdown,true,"{0.649999976, 0}, {0.351000011, 0}","{0.498501539, 0}, {0.644075096, 0}","0.5, 0.5",10,Reason,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0054,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Shutdown.Reason.Roundify,ImageLabel,Reason,true,"{1.20000005, 0}, {1.5, 0}","{0.496108949, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0055,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Server shutdown,TextLabel,ShutdownMenu,true,"{0.307527095, 0}, {0, 50}","{0.692472935, 0}, {0.347046882, 0}","0, 0",5,Server shutdown,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0056,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Game shutdown,TextLabel,ShutdownMenu,true,"{0.307999998, 0}, {0, 50}","{0.692472994, 0}, {0.50689882, 0}","0, 0",5,Game shutdown,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0057,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.BackButton,TextButton,ShutdownMenu,true,"{0.200000003, 0}, {0.200000003, 0}","{0.800000012, 0}, {-0.00200000009, 0}","0, 0",222,<,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0058,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Switcher.Gameshutdown,TextButton,Switcher,true,"{0.0642264858, 0}, {0.10584721, 0}","{0.608149648, 0}, {0.50689882, 0}","0, 0",5,X,Enum.Font.SourceSans,,"0.290196, 0.290196, 0.290196",0,true
+UI_0059,Workspace.AdminPanel.AdminPanel.AdminPanel.ShutdownMenu.Switcher.Servershutdown,TextButton,Switcher,true,"{0.0642264858, 0}, {0.10584721, 0}","{0.608149648, 0}, {0.347046912, 0}","0, 0",5,,Enum.Font.SourceSans,,"0.290196, 0.290196, 0.290196",0,true
+UI_0060,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame,ScrollingFrame,AdminPanel,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",10,,,,"1, 1, 1",1,
+UI_0061,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Ban,ImageLabel,MainMenuFrame,true,"{0.326999992, 0}, {0, 132}","{0.271875024, 0}, {0.340542316, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0062,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Ban.BanMenu,TextButton,Ban,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Ban,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0063,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Ban.DropShadow,ImageLabel,Ban,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0064,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Unban,ImageLabel,MainMenuFrame,true,"{0.326999992, 0}, {0, 132}","{0.729291677, 0}, {0.339346558, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0065,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Unban.UnbanMenu,TextButton,Unban,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Unban,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0066,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Unban.DropShadow,ImageLabel,Unban,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0067,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Kick,ImageLabel,MainMenuFrame,true,"{0.326999992, 0}, {0, 132}","{0.729291677, 0}, {0.612163961, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0068,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Kick.KickMenu,TextButton,Kick,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Kick,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0069,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Kick.DropShadow,ImageLabel,Kick,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0070,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Shutdown,ImageLabel,MainMenuFrame,true,"{0.326999992, 0}, {0, 132}","{0.281375021, 0}, {0.617124319, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0071,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Shutdown.ShutdownMenu,TextButton,Shutdown,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Shutdown,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0072,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Shutdown.DropShadow,ImageLabel,Shutdown,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0073,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Title,TextLabel,MainMenuFrame,true,"{0.666000009, 0}, {0.140000001, 0}","{0.177083343, 0}, {0.021494709, 39}","0, 0",10,Admin Panel,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0074,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Datastores,ImageLabel,MainMenuFrame,true,"{0.600000024, 0}, {0, 132}","{0.5, 0}, {0.882936478, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0075,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Datastores.DatastoreMenu,TextButton,Datastores,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Datastores,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0076,Workspace.AdminPanel.AdminPanel.AdminPanel.MainMenuFrame.Datastores.DropShadow,ImageLabel,Datastores,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0077,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu,Frame,AdminPanel,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0078,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Change,ImageLabel,DatastoreMenu,,"{0.326684147, 0}, {0.218004435, 0}","{0.772483289, 0}, {0.794682801, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0079,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Change.ChangeDatastore,TextButton,Change,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Change,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0080,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Change.DropShadow,ImageLabel,Change,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0081,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Title,TextLabel,DatastoreMenu,true,"{0.666453838, 0}, {0.235756353, 0}","{0.166220188, 0}, {0.0474508367, 0}","0, 0",10,Admin Panel,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0082,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation,ImageLabel,DatastoreMenu,true,"{0.426338941, 0}, {0.642873883, 0}","{0.292372376, 0}, {0.580132902, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0083,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation.DropShadow,ImageLabel,GetDatastoreInformation,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0084,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation.Datastore,TextBox,GetDatastoreInformation,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.477980375, 0}","0.5, 0.5",10,Datastore,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0085,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation.Datastore.Roundify,ImageLabel,Datastore,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0086,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation.InformationTitle,TextLabel,GetDatastoreInformation,true,"{0, 237}, {0, 61}","{0.498501599, 0}, {0.170536965, 0}","0.5, 0.5",10,Information,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0087,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation.Key,TextBox,GetDatastoreInformation,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.738757193, 0}","0.5, 0.5",10,Key,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0088,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.GetDatastoreInformation.Key.Roundify,ImageLabel,Key,true,"{1.20000005, 0}, {1.5, 0}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0089,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.BackButton,TextButton,DatastoreMenu,true,"{0.200000003, 0}, {0.200000003, 0}","{0.800000012, 0}, {-0.00200000009, 0}","0, 0",222,<,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0090,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Datas,ScrollingFrame,DatastoreMenu,,"{0.302072406, 0}, {0.351261526, 0}","{0.616666675, 0}, {0.281084597, 0}","0, 0",8,,,,"0.231373, 0.231373, 0.231373",0,true
+UI_0091,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Datas.UIListLayout,UIListLayout,Datas,,,,,,,,,,,
+UI_0092,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Vorlage,TextButton,DatastoreMenu,,"{0, 299}, {0, 79}","{0, 0}, {0, 0}","0, 0",25,"Index = 0,Value = 0",Enum.Font.SourceSans,,"0.184314, 0.184314, 0.184314",0.800000011920929,true
+UI_0093,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Vorlage.Delete,ImageButton,Vorlage,true,"{0, 23}, {0, 20}","{-0.00139135658, 0}, {0.724152744, 0}","0, 0",1000,,,rbxassetid://3090651711,"1, 1, 1",1,
+UI_0094,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.EditDatastore,ImageLabel,DatastoreMenu,,"{0.426338941, 0}, {0.642873883, 0}","{0.304872394, 0}, {0.603281081, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0095,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.EditDatastore.DropShadow,ImageLabel,EditDatastore,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0096,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.EditDatastore.Value,TextBox,EditDatastore,true,"{0.625, 0}, {0.250999987, 0}","{0.498501539, 0}, {0.555138886, 0}","0.5, 0.5",10,Value,Enum.Font.SourceSans,,"0.247059, 0.247059, 0.247059",0,
+UI_0097,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.EditDatastore.Value.Roundify,ImageLabel,Value,true,"{1, 50}, {1, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"1, 1, 1",1,
+UI_0098,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.EditDatastore.InformationTitle,TextLabel,EditDatastore,true,"{0, 237}, {0, 61}","{0.498501599, 0}, {0.170536965, 0}","0.5, 0.5",10,Change,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0099,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.EditDatastore.BackToDatastoreInformation,TextButton,EditDatastore,true,"{0.200000003, 0}, {0.200000003, 0}","{0, 10}, {0, 0}","0, 0",222,<,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0100,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Edit,ImageLabel,DatastoreMenu,true,"{0.326999992, 0}, {0.217999995, 0}","{0.771875024, 0}, {0.793220222, 0}","0.5, 0.5",5,,,rbxassetid://3570695787,"0.231373, 0.231373, 0.231373",1,true
+UI_0101,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Edit.EditDatastore,TextButton,Edit,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.5, 0}","0.5, 0.5",10,Edit,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0102,Workspace.AdminPanel.AdminPanel.AdminPanel.DatastoreMenu.Edit.DropShadow,ImageLabel,Edit,true,"{1, 0}, {1, 0}","{0, 10}, {0, 10}","0, 0",4,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0103,Workspace.AdminPanel.AdminPanel.OpenAdminPanel,ImageButton,AdminPanel,true,"{0.200000003, 0}, {0.0890000015, 0}","{0.126006573, 0}, {0.917546809, 0}","0.5, 0.5",6,Text,,rbxassetid://3570695787,"0.129412, 0.129412, 0.129412",1,
+UI_0104,Workspace.AdminPanel.AdminPanel.OpenAdminPanel.Text,TextLabel,OpenAdminPanel,true,"{0, 200}, {0, 50}","{0.5, 0}, {0.566277802, 0}","0.5, 0.5",10,Open,Enum.Font.GothamBold,,"1, 1, 1",1,
+UI_0105,Workspace.AdminPanel.AdminPanel.OpenAdminPanel.DropShadow,ImageLabel,OpenAdminPanel,true,"{1, 0}, {1, 0}","{0, 5}, {0, 5}","0, 0",1,,,rbxassetid://3570695787,"0.0591435, 0.0574861, 0.06536",1,
+UI_0106,Lighting.ImageLabel,ImageLabel,Lighting,true,"{0, 100}, {0, 100}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2934230660,"1, 1, 1",0,
+UI_0107,ReplicatedStorage.Models.BlackPlate.SurfaceGui,SurfaceGui,BlackPlate,true,,,,,,,,,,true
+UI_0108,ReplicatedStorage.Models.BlackPlate.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0109,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0110,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0111,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442194665,"1, 1, 1",0,
+UI_0112,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0113,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{0, 800}, {0, 600}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://438111216,"1, 1, 1",1,
+UI_0114,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0115,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0116,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442254230,"1, 1, 1",0,
+UI_0117,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0118,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0119,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442256168,"1, 1, 1",0,
+UI_0120,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0121,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0122,ServerStorage.MapChunks.Mobile.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442299839,"1, 1, 1",0,
+UI_0123,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0124,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0125,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://458630314,"1, 1, 1",1,
+UI_0126,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0127,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0128,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442194665,"1, 1, 1",0,
+UI_0129,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0130,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0131,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://458619742,"1, 1, 1",1,
+UI_0132,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0133,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0134,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,http://www.roblox.com/asset/?id=458660498,"1, 1, 1",1,
+UI_0135,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0136,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0137,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442194665,"1, 1, 1",0,
+UI_0138,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0139,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0140,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442254230,"1, 1, 1",0,
+UI_0141,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0142,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0143,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442254230,"1, 1, 1",0,
+UI_0144,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0145,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0146,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://457290589,"1, 1, 1",1,
+UI_0147,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0148,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0149,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://458617323,"1, 1, 1",1,
+UI_0150,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0151,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2897922004,"1, 1, 1",1,
+UI_0152,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0153,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2897922004,"1, 1, 1",1,
+UI_0154,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0155,ServerStorage.MapChunks.Mobile.chunk20.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2897922004,"1, 1, 1",1,
+UI_0156,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0157,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0158,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://458630314,"1, 1, 1",1,
+UI_0159,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0160,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0161,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442194665,"1, 1, 1",0,
+UI_0162,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0163,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0164,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://458619742,"1, 1, 1",1,
+UI_0165,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0166,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0167,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,http://www.roblox.com/asset/?id=458660498,"1, 1, 1",1,
+UI_0168,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0169,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0170,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442194665,"1, 1, 1",0,
+UI_0171,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0172,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0173,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442254230,"1, 1, 1",0,
+UI_0174,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0175,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0176,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442254230,"1, 1, 1",0,
+UI_0177,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0178,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0179,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://457290589,"1, 1, 1",1,
+UI_0180,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0181,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0182,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://458617323,"1, 1, 1",1,
+UI_0183,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0184,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2897922004,"1, 1, 1",1,
+UI_0185,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0186,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2897922004,"1, 1, 1",1,
+UI_0187,ServerStorage.MapChunks.chunk20.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0188,ServerStorage.MapChunks.chunk20.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://2897922004,"1, 1, 1",1,
+UI_0189,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui,BillboardGui,Head,true,"{0, 400}, {0, 500}",,,,,,,,,
+UI_0190,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame,Frame,ChatGui,,"{1, 0}, {1, 0}","{0, 0}, {-0.5, 0}","0, 0",1,,,,"0.639216, 0.635294, 0.647059",1,
+UI_0191,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.SmallTalkBubble,ImageLabel,BillboardFrame,,"{1, 0}, {1, 0}","{0, 0}, {1, -40}","0, 0",1,,,rbxasset://textures/ui/dialog_white.png,"0.639216, 0.635294, 0.647059",1,
+UI_0192,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.SmallTalkBubble.ChatBubbleTailFrame,Frame,SmallTalkBubble,true,"{0.5, 0}, {0.5, 0}","{0.5, 0}, {1, 0}","0, 0",1,,,,"0.639216, 0.635294, 0.647059",1,
+UI_0193,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.SmallTalkBubble.ChatBubbleTailFrame.ChatBubbleTail,ImageLabel,ChatBubbleTailFrame,true,"{1, 0}, {0.5, 0}","{-0.5, 0}, {0, 0}","0, 0",1,,,rbxasset://textures/ui/dialog_tail.png,"0.639216, 0.635294, 0.647059",1,
+UI_0194,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.SmallTalkBubble.BubbleText,TextLabel,SmallTalkBubble,true,"{1, -30}, {1, 0}","{0, 15}, {0, 0}","0, 0",1,...,Enum.Font.SourceSans,,"0.639216, 0.635294, 0.647059",1,
+UI_0195,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.ChatBubble,ImageLabel,BillboardFrame,true,"{0.287499994, 0}, {0, 34}","{0.356249988, 0}, {1, -34}","0, 0",1,,,rbxasset://textures/ui/dialog_white.png,"0.639216, 0.635294, 0.647059",1,
+UI_0196,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.ChatBubble.ChatBubbleTail,ImageLabel,ChatBubble,true,"{0, 30}, {0, 14}","{0.5, -14}, {1, 0}","0, 0",1,,,rbxasset://textures/ui/dialog_tail.png,"0.639216, 0.635294, 0.647059",1,
+UI_0197,ServerStorage.MapChunks.chunk4.Wsly.Head.ChatGui.BillboardFrame.ChatBubble.BubbleText,TextLabel,ChatBubble,true,"{1, -30}, {1, 0}","{0, 15}, {0, 0}","0, 0",1,not again!,Enum.Font.SourceSans,,"0.639216, 0.635294, 0.647059",1,
+UI_0198,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0199,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{0, 800}, {0, 600}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://438111216,"1, 1, 1",1,
+UI_0200,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0201,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0202,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442299839,"1, 1, 1",0,
+UI_0203,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0204,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0205,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442299839,"1, 1, 1",0,
+UI_0206,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0207,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0208,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442256168,"1, 1, 1",0,
+UI_0209,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0210,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0211,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442254230,"1, 1, 1",0,
+UI_0212,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0213,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0214,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442194665,"1, 1, 1",0,
+UI_0215,ServerStorage.MapChunks.chunk19.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0216,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0217,ServerStorage.MapChunks.chunk19.Part.SurfaceGui.Frame.ImageLabel,ImageLabel,Frame,true,"{0, 1280}, {0, 720}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://442299839,"1, 1, 1",0,
+UI_0218,ServerStorage.Models.BattleScenes.Gym2._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0219,ServerStorage.Models.BattleScenes.Gym2._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0220,ServerStorage.Models.BattleScenes.CliffsDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0221,ServerStorage.Models.BattleScenes.CliffsDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0222,ServerStorage.Models.BattleScenes.EclipseParkDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0223,ServerStorage.Models.BattleScenes.EclipseParkDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0224,ServerStorage.Models.BattleScenes.FishingNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0225,ServerStorage.Models.BattleScenes.FishingNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0226,ServerStorage.Models.BattleScenes.FishingNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0227,ServerStorage.Models.BattleScenes.FishingNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0228,ServerStorage.Models.BattleScenes.HauntedMansion._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0229,ServerStorage.Models.BattleScenes.HauntedMansion._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0230,ServerStorage.Models.BattleScenes.BeachDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0231,ServerStorage.Models.BattleScenes.BeachDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0232,ServerStorage.Models.BattleScenes.DesertNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0233,ServerStorage.Models.BattleScenes.DesertNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0234,ServerStorage.Models.BattleScenes.Graveyard._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0235,ServerStorage.Models.BattleScenes.Graveyard._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0236,ServerStorage.Models.BattleScenes.SewerDouble._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0237,ServerStorage.Models.BattleScenes.SewerDouble._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0238,ServerStorage.Models.BattleScenes.SewerDouble._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0239,ServerStorage.Models.BattleScenes.SewerDouble.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0240,ServerStorage.Models.BattleScenes.SewerDouble.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0241,ServerStorage.Models.BattleScenes.SewerDouble.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0242,ServerStorage.Models.BattleScenes.SewerDouble.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0243,ServerStorage.Models.BattleScenes.SewerDouble.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0244,ServerStorage.Models.BattleScenes.SewerDouble.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0245,ServerStorage.Models.BattleScenes.SewerDouble.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0246,ServerStorage.Models.BattleScenes.SewerDouble.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0247,ServerStorage.Models.BattleScenes.SewerDouble._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0248,ServerStorage.Models.BattleScenes.Porygon._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0249,ServerStorage.Models.BattleScenes.Porygon._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0250,ServerStorage.Models.BattleScenes.FishingDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0251,ServerStorage.Models.BattleScenes.FishingDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0252,ServerStorage.Models.BattleScenes.FishingDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0253,ServerStorage.Models.BattleScenes.FishingDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0254,ServerStorage.Models.BattleScenes.DoubleNight.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0255,ServerStorage.Models.BattleScenes.DoubleNight.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0256,ServerStorage.Models.BattleScenes.DoubleNight.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0257,ServerStorage.Models.BattleScenes.DoubleNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0258,ServerStorage.Models.BattleScenes.DoubleNight.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0259,ServerStorage.Models.BattleScenes.DoubleNight.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0260,ServerStorage.Models.BattleScenes.DoubleNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0261,ServerStorage.Models.BattleScenes.DoubleNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0262,ServerStorage.Models.BattleScenes.DoubleNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0263,ServerStorage.Models.BattleScenes.DoubleNight.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0264,ServerStorage.Models.BattleScenes.DoubleNight.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0265,ServerStorage.Models.BattleScenes.DoubleNight.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0266,ServerStorage.Models.BattleScenes.NatureDen._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0267,ServerStorage.Models.BattleScenes.NatureDen._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0268,ServerStorage.Models.BattleScenes.SawMill._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0269,ServerStorage.Models.BattleScenes.SawMill._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0270,ServerStorage.Models.BattleScenes.LavaCave._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0271,ServerStorage.Models.BattleScenes.LavaCave._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0272,ServerStorage.Models.BattleScenes.SafariDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0273,ServerStorage.Models.BattleScenes.SafariDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0274,ServerStorage.Models.BattleScenes.SpiritombWell._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0275,ServerStorage.Models.BattleScenes.SpiritombWell._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0276,ServerStorage.Models.BattleScenes.DoubleTest.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0277,ServerStorage.Models.BattleScenes.DoubleTest._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0278,ServerStorage.Models.BattleScenes.DoubleTest.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0279,ServerStorage.Models.BattleScenes.DoubleTest.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0280,ServerStorage.Models.BattleScenes.DoubleTest.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0281,ServerStorage.Models.BattleScenes.DoubleTest._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0282,ServerStorage.Models.BattleScenes.FlowersNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0283,ServerStorage.Models.BattleScenes.FlowersNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0284,ServerStorage.Models.BattleScenes.CoreRoom._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0285,ServerStorage.Models.BattleScenes.CoreRoom._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0286,ServerStorage.Models.BattleScenes.EclipseParkNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0287,ServerStorage.Models.BattleScenes.EclipseParkNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0288,ServerStorage.Models.BattleScenes.Forest1._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0289,ServerStorage.Models.BattleScenes.Forest1._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0290,ServerStorage.Models.BattleScenes.Gym3._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0291,ServerStorage.Models.BattleScenes.Gym3._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0292,ServerStorage.Models.BattleScenes.Rt14Ice._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0293,ServerStorage.Models.BattleScenes.Rt14Ice._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0294,ServerStorage.Models.BattleScenes.WorkDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0295,ServerStorage.Models.BattleScenes.WorkDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0296,ServerStorage.Models.BattleScenes.DrifWindmill._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0297,ServerStorage.Models.BattleScenes.DrifWindmill._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0298,ServerStorage.Models.BattleScenes.FlowersDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0299,ServerStorage.Models.BattleScenes.FlowersDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0300,ServerStorage.Models.BattleScenes.TrashNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0301,ServerStorage.Models.BattleScenes.TrashNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0302,ServerStorage.Models.BattleScenes.TrashDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0303,ServerStorage.Models.BattleScenes.TrashDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0304,ServerStorage.Models.BattleScenes.CragonosMines._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0305,ServerStorage.Models.BattleScenes.CragonosMines._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0306,ServerStorage.Models.BattleScenes.Lab._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0307,ServerStorage.Models.BattleScenes.Lab._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0308,ServerStorage.Models.BattleScenes.Gym4._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0309,ServerStorage.Models.BattleScenes.Gym4._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0310,ServerStorage.Models.BattleScenes.Sewer._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0311,ServerStorage.Models.BattleScenes.Sewer._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0312,ServerStorage.Models.BattleScenes.SwampNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0313,ServerStorage.Models.BattleScenes.SwampNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0314,ServerStorage.Models.BattleScenes.RouteNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0315,ServerStorage.Models.BattleScenes.RouteNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0316,ServerStorage.Models.BattleScenes.SwampDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0317,ServerStorage.Models.BattleScenes.SwampDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0318,ServerStorage.Models.BattleScenes.Rt14Ruins._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0319,ServerStorage.Models.BattleScenes.Rt14Ruins._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0320,ServerStorage.Models.BattleScenes.SnowDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0321,ServerStorage.Models.BattleScenes.SnowDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0322,ServerStorage.Models.BattleScenes.CliffsNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0323,ServerStorage.Models.BattleScenes.CliffsNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0324,ServerStorage.Models.BattleScenes.VicBattle._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0325,ServerStorage.Models.BattleScenes.VicBattle._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0326,ServerStorage.Models.BattleScenes.DesertCastleRuins._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0327,ServerStorage.Models.BattleScenes.DesertCastleRuins._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0328,ServerStorage.Models.BattleScenes.Gym5._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0329,ServerStorage.Models.BattleScenes.Gym5._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0330,ServerStorage.Models.BattleScenes.BeachNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0331,ServerStorage.Models.BattleScenes.BeachNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0332,ServerStorage.Models.BattleScenes.ArediaDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0333,ServerStorage.Models.BattleScenes.ArediaDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0334,ServerStorage.Models.BattleScenes.ArediaNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0335,ServerStorage.Models.BattleScenes.ArediaNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0336,ServerStorage.Models.BattleScenes.UnownRuins._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0337,ServerStorage.Models.BattleScenes.UnownRuins._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0338,ServerStorage.Models.BattleScenes.DoubleDay.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0339,ServerStorage.Models.BattleScenes.DoubleDay.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0340,ServerStorage.Models.BattleScenes.DoubleDay.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0341,ServerStorage.Models.BattleScenes.DoubleDay.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0342,ServerStorage.Models.BattleScenes.DoubleDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0343,ServerStorage.Models.BattleScenes.DoubleDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0344,ServerStorage.Models.BattleScenes.DoubleDay.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0345,ServerStorage.Models.BattleScenes.DoubleDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0346,ServerStorage.Models.BattleScenes.DoubleDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0347,ServerStorage.Models.BattleScenes.DoubleDay.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0348,ServerStorage.Models.BattleScenes.DoubleDay.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0349,ServerStorage.Models.BattleScenes.DoubleDay.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0350,ServerStorage.Models.BattleScenes.BioCave._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0351,ServerStorage.Models.BattleScenes.BioCave._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0352,ServerStorage.Models.BattleScenes.SafariNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0353,ServerStorage.Models.BattleScenes.SafariNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0354,ServerStorage.Models.BattleScenes.CrystalCave._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0355,ServerStorage.Models.BattleScenes.CrystalCave._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0356,ServerStorage.Models.BattleScenes.WorkNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0357,ServerStorage.Models.BattleScenes.WorkNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0358,ServerStorage.Models.BattleScenes.RouteDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0359,ServerStorage.Models.BattleScenes.RouteDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0360,ServerStorage.Models.BattleScenes.Jirachi._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0361,ServerStorage.Models.BattleScenes.Jirachi._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0362,ServerStorage.Models.BattleScenes.SnowNight._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0363,ServerStorage.Models.BattleScenes.SnowNight._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0364,ServerStorage.Models.BattleScenes.Gym6._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0365,ServerStorage.Models.BattleScenes.Gym6._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0366,ServerStorage.Models.BattleScenes.Gym7._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0367,ServerStorage.Models.BattleScenes.Gym7._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0368,ServerStorage.Models.BattleScenes.TECave._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0369,ServerStorage.Models.BattleScenes.TECave._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0370,ServerStorage.Models.BattleScenes.DesertDay._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0371,ServerStorage.Models.BattleScenes.DesertDay._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0372,ServerStorage.Models.BattleScenes.Bridge._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0373,ServerStorage.Models.BattleScenes.Bridge._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0374,ServerStorage.Models.BattleScenes.Gym8._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0375,ServerStorage.Models.BattleScenes.Gym8._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0376,ServerStorage.Models.BattleScenes.SecretLab._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0377,ServerStorage.Models.BattleScenes.SecretLab._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0378,ServerStorage.Models.BattleScenes.Gym1._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0379,ServerStorage.Models.BattleScenes.Gym1._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0380,ServerStorage.Stuff.VoltorbFlip,ScreenGui,Stuff,true,,,,,,,,,,
+UI_0381,ServerStorage.Stuff.VoltorbFlip.Game,Frame,VoltorbFlip,true,"{0, 376}, {0, 376}","{0.5, 24}, {0.5, -188}","0, 0",1,,,,"0, 0, 0",1,
+UI_0382,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1,Frame,RowIndicators,true,"{0, 56}, {0, 52}","{0, 320}, {0, 2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0383,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1.Frame,Frame,1,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0384,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1.Points,Frame,1,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.878431, 0.439216, 0.313726",0,
+UI_0385,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0386,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1.Voltorb,Frame,1,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.878431, 0.439216, 0.313726",0,
+UI_0387,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0388,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.1.ImageLabel,ImageLabel,1,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0389,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2,Frame,RowIndicators,true,"{0, 56}, {0, 52}","{0, 320}, {0, 66}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0390,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2.Frame,Frame,2,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0391,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2.Points,Frame,2,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.25098, 0.658824, 0.25098",0,
+UI_0392,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0393,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2.Voltorb,Frame,2,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.25098, 0.658824, 0.25098",0,
+UI_0394,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0395,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.2.ImageLabel,ImageLabel,2,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0396,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3,Frame,RowIndicators,true,"{0, 56}, {0, 52}","{0, 320}, {0, 130}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0397,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3.Frame,Frame,3,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0398,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3.Points,Frame,3,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.909804, 0.627451, 0.219608",0,
+UI_0399,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0400,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3.Voltorb,Frame,3,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.909804, 0.627451, 0.219608",0,
+UI_0401,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0402,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.3.ImageLabel,ImageLabel,3,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0403,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4,Frame,RowIndicators,true,"{0, 56}, {0, 52}","{0, 320}, {0, 194}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0404,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4.Frame,Frame,4,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0405,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4.Points,Frame,4,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.188235, 0.564706, 0.972549",0,
+UI_0406,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0407,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4.Voltorb,Frame,4,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.188235, 0.564706, 0.972549",0,
+UI_0408,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0409,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.4.ImageLabel,ImageLabel,4,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0410,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5,Frame,RowIndicators,true,"{0, 56}, {0, 52}","{0, 320}, {0, 258}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0411,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5.Frame,Frame,5,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0412,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5.Points,Frame,5,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.752941, 0.376471, 0.878431",0,
+UI_0413,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0414,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5.Voltorb,Frame,5,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.752941, 0.376471, 0.878431",0,
+UI_0415,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0416,ServerStorage.Stuff.VoltorbFlip.Game.RowIndicators.5.ImageLabel,ImageLabel,5,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0417,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 0}, {0, 2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0418,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0419,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 256}, {0, 2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0420,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0421,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 256}, {0, 130}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0422,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0423,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 256}, {0, 194}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0424,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0425,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 256}, {0, 66}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0426,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0427,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 192}, {0, 2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0428,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0429,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 128}, {0, 130}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0430,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0431,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 128}, {0, 2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0432,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0433,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 192}, {0, 258}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0434,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0435,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 192}, {0, 194}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0436,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0437,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 64}, {0, 258}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0438,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0439,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 192}, {0, 66}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0440,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0441,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 128}, {0, 194}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0442,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0443,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 128}, {0, 66}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0444,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0445,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 192}, {0, 130}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0446,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0447,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 128}, {0, 258}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0448,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0449,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 64}, {0, 194}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0450,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0451,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 64}, {0, 66}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0452,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0453,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 0}, {0, 258}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0454,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0455,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 256}, {0, 258}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0456,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0457,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 64}, {0, 130}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0458,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0459,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 64}, {0, 2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0460,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0461,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 0}, {0, 194}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0462,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0463,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 0}, {0, 66}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0464,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0465,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box,Frame,Background,true,"{0, 56}, {0, 52}","{0, 0}, {0, 130}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0466,ServerStorage.Stuff.VoltorbFlip.Game.Background.Box.Frame,Frame,Box,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0467,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 132}, {0, 196}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0468,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 260}, {0, 132}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0469,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 4}, {0, 260}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0470,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 68}, {0, 196}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0471,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 132}, {0, 132}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0472,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 196}, {0, 4}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0473,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 68}, {0, 4}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0474,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 260}, {0, 4}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0475,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 260}, {0, 260}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0476,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 4}, {0, 132}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0477,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 4}, {0, 68}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0478,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 68}, {0, 260}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0479,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 68}, {0, 132}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0480,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 196}, {0, 132}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0481,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 132}, {0, 68}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0482,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 196}, {0, 196}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0483,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 260}, {0, 196}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0484,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 196}, {0, 68}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0485,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 132}, {0, 260}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0486,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 4}, {0, 196}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0487,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 196}, {0, 260}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0488,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 68}, {0, 68}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0489,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 132}, {0, 4}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0490,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 260}, {0, 68}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0491,ServerStorage.Stuff.VoltorbFlip.Game.Background.Frame,Frame,Background,true,"{0, 48}, {0, 48}","{0, 4}, {0, 4}","0, 0",2,,,,"0.156863, 0.156863, 0.156863",0,
+UI_0492,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 294}, {0, 16}","{0, 28}, {0, 20}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0493,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{1, 0}, {0, 8}","{0, 0}, {0, 4}","0, 0",1,,,,"0.878431, 0.439216, 0.313726",0,
+UI_0494,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 16}, {0, 294}","{0, 20}, {0, 28}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0495,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{0, 8}, {1, 0}","{0, 4}, {0, 0}","0, 0",1,,,,"0.878431, 0.439216, 0.313726",0,
+UI_0496,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 16}, {0, 294}","{0, 148}, {0, 28}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0497,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{0, 8}, {1, 0}","{0, 4}, {0, 0}","0, 0",1,,,,"0.909804, 0.627451, 0.219608",0,
+UI_0498,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 294}, {0, 16}","{0, 28}, {0, 148}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0499,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{1, 0}, {0, 8}","{0, 0}, {0, 4}","0, 0",1,,,,"0.909804, 0.627451, 0.219608",0,
+UI_0500,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 294}, {0, 16}","{0, 28}, {0, 84}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0501,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{1, 0}, {0, 8}","{0, 0}, {0, 4}","0, 0",1,,,,"0.25098, 0.658824, 0.25098",0,
+UI_0502,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 294}, {0, 16}","{0, 28}, {0, 276}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0503,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{1, 0}, {0, 8}","{0, 0}, {0, 4}","0, 0",1,,,,"0.752941, 0.376471, 0.878431",0,
+UI_0504,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 294}, {0, 16}","{0, 28}, {0, 212}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0505,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{1, 0}, {0, 8}","{0, 0}, {0, 4}","0, 0",1,,,,"0.188235, 0.564706, 0.972549",0,
+UI_0506,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 16}, {0, 294}","{0, 84}, {0, 28}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0507,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{0, 8}, {1, 0}","{0, 4}, {0, 0}","0, 0",1,,,,"0.25098, 0.658824, 0.25098",0,
+UI_0508,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 16}, {0, 294}","{0, 212}, {0, 28}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0509,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{0, 8}, {1, 0}","{0, 4}, {0, 0}","0, 0",1,,,,"0.188235, 0.564706, 0.972549",0,
+UI_0510,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line,Frame,Background,true,"{0, 16}, {0, 294}","{0, 276}, {0, 28}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0511,ServerStorage.Stuff.VoltorbFlip.Game.Background.Line.Line,Frame,Line,true,"{0, 8}, {1, 0}","{0, 4}, {0, 0}","0, 0",1,,,,"0.752941, 0.376471, 0.878431",0,
+UI_0512,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1,Frame,ColumnIndicators,true,"{0, 56}, {0, 52}","{0, 0}, {0, 322}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0513,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1.Frame,Frame,1,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0514,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1.Points,Frame,1,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.878431, 0.439216, 0.313726",0,
+UI_0515,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0516,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1.Voltorb,Frame,1,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.878431, 0.439216, 0.313726",0,
+UI_0517,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0518,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.1.ImageLabel,ImageLabel,1,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0519,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2,Frame,ColumnIndicators,true,"{0, 56}, {0, 52}","{0, 64}, {0, 322}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0520,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2.Frame,Frame,2,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0521,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2.Points,Frame,2,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.25098, 0.658824, 0.25098",0,
+UI_0522,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0523,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2.Voltorb,Frame,2,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.25098, 0.658824, 0.25098",0,
+UI_0524,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0525,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.2.ImageLabel,ImageLabel,2,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0526,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3,Frame,ColumnIndicators,true,"{0, 56}, {0, 52}","{0, 128}, {0, 322}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0527,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3.Frame,Frame,3,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0528,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3.Points,Frame,3,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.909804, 0.627451, 0.219608",0,
+UI_0529,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0530,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3.Voltorb,Frame,3,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.909804, 0.627451, 0.219608",0,
+UI_0531,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0532,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.3.ImageLabel,ImageLabel,3,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0533,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4,Frame,ColumnIndicators,true,"{0, 56}, {0, 52}","{0, 192}, {0, 322}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0534,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4.Frame,Frame,4,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0535,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4.Points,Frame,4,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.188235, 0.564706, 0.972549",0,
+UI_0536,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0537,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4.Voltorb,Frame,4,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.188235, 0.564706, 0.972549",0,
+UI_0538,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0539,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.4.ImageLabel,ImageLabel,4,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0540,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5,Frame,ColumnIndicators,true,"{0, 56}, {0, 52}","{0, 256}, {0, 322}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0541,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5.Frame,Frame,5,true,"{0, 52}, {0, 56}","{0, 2}, {0, -2}","0, 0",1,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0542,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5.Points,Frame,5,true,"{0, 48}, {0, 16}","{0, 4}, {0, 2}","0, 0",1,Text,,,"0.752941, 0.376471, 0.878431",0,
+UI_0543,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5.Points.Text,TextLabel,Points,true,"{0, 0}, {0, 0}","{1, -16}, {0.5, -1}","0, 0",1,00,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0544,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5.Voltorb,Frame,5,true,"{0, 48}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,Text,,,"0.752941, 0.376471, 0.878431",0,
+UI_0545,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5.Voltorb.Text,TextLabel,Voltorb,true,"{0, 0}, {0, 0}","{1, -10}, {0.5, -1}","0, 0",1,0,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0546,ServerStorage.Stuff.VoltorbFlip.Game.ColumnIndicators.5.ImageLabel,ImageLabel,5,true,"{0, 28}, {0, 28}","{0, 4}, {0, 22}","0, 0",1,,,http://www.roblox.com/asset?id=66230292,"0, 0, 0",1,
+UI_0547,ServerStorage.Stuff.VoltorbFlip.Game.Containers.11,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 4}, {0, 4}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0548,ServerStorage.Stuff.VoltorbFlip.Game.Containers.12,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 4}, {0, 68}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0549,ServerStorage.Stuff.VoltorbFlip.Game.Containers.13,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 4}, {0, 132}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0550,ServerStorage.Stuff.VoltorbFlip.Game.Containers.14,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 4}, {0, 196}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0551,ServerStorage.Stuff.VoltorbFlip.Game.Containers.15,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 4}, {0, 260}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0552,ServerStorage.Stuff.VoltorbFlip.Game.Containers.21,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 68}, {0, 4}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0553,ServerStorage.Stuff.VoltorbFlip.Game.Containers.22,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 68}, {0, 68}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0554,ServerStorage.Stuff.VoltorbFlip.Game.Containers.23,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 68}, {0, 132}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0555,ServerStorage.Stuff.VoltorbFlip.Game.Containers.24,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 68}, {0, 196}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0556,ServerStorage.Stuff.VoltorbFlip.Game.Containers.25,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 68}, {0, 260}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0557,ServerStorage.Stuff.VoltorbFlip.Game.Containers.31,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 132}, {0, 4}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0558,ServerStorage.Stuff.VoltorbFlip.Game.Containers.32,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 132}, {0, 68}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0559,ServerStorage.Stuff.VoltorbFlip.Game.Containers.33,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 132}, {0, 132}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0560,ServerStorage.Stuff.VoltorbFlip.Game.Containers.34,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 132}, {0, 196}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0561,ServerStorage.Stuff.VoltorbFlip.Game.Containers.35,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 132}, {0, 260}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0562,ServerStorage.Stuff.VoltorbFlip.Game.Containers.41,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 196}, {0, 4}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0563,ServerStorage.Stuff.VoltorbFlip.Game.Containers.42,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 196}, {0, 68}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0564,ServerStorage.Stuff.VoltorbFlip.Game.Containers.43,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 196}, {0, 132}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0565,ServerStorage.Stuff.VoltorbFlip.Game.Containers.44,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 196}, {0, 196}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0566,ServerStorage.Stuff.VoltorbFlip.Game.Containers.45,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 196}, {0, 260}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0567,ServerStorage.Stuff.VoltorbFlip.Game.Containers.51,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 260}, {0, 4}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0568,ServerStorage.Stuff.VoltorbFlip.Game.Containers.52,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 260}, {0, 68}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0569,ServerStorage.Stuff.VoltorbFlip.Game.Containers.53,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 260}, {0, 132}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0570,ServerStorage.Stuff.VoltorbFlip.Game.Containers.54,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 260}, {0, 196}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0571,ServerStorage.Stuff.VoltorbFlip.Game.Containers.55,ImageButton,Containers,true,"{0, 48}, {0, 48}","{0, 260}, {0, 260}","0, 0",2,,,http://www.roblox.com/asset?id=66231444,"0.156863, 0.156863, 0.156863",0,true
+UI_0572,ServerStorage.Stuff.VoltorbFlip.Quit,Frame,VoltorbFlip,true,"{0, 120}, {0, 40}","{0.5, -144}, {0.5, 147}","0, 0",1,,,,"0.25098, 0.25098, 0.25098",0,
+UI_0573,ServerStorage.Stuff.VoltorbFlip.Quit.Frame,Frame,Quit,true,"{1, -4}, {1, 4}","{0, 2}, {0, -2}","0, 0",1,,,,"0.25098, 0.25098, 0.25098",0,
+UI_0574,ServerStorage.Stuff.VoltorbFlip.Quit.Frame,Frame,Quit,true,"{1, -8}, {1, -4}","{0, 4}, {0, 2}","0, 0",1,,,,"0.188235, 0.407843, 0.878431",0,
+UI_0575,ServerStorage.Stuff.VoltorbFlip.Quit.Frame.Frame,Frame,Frame,true,"{1, -4}, {0.5, -4}","{0, 2}, {0, 2}","0, 0",1,,,,"0.407843, 0.658824, 0.972549",0,
+UI_0576,ServerStorage.Stuff.VoltorbFlip.Quit.Frame.Frame.Frame,Frame,Frame,true,"{1, 0}, {0.25, 0}","{0, 0}, {1, 0}","0, 0",1,,,,"0.282353, 0.533333, 0.941176",0,
+UI_0577,ServerStorage.Stuff.VoltorbFlip.Quit.Button,TextButton,Quit,true,"{1, 0}, {1, 4}","{0, 0}, {0, -2}","0, 0",1,Quit,Enum.Font.Legacy,,"0.639216, 0.635294, 0.647059",1,true
+UI_0578,ServerStorage.Stuff.VoltorbFlip.Score,Frame,VoltorbFlip,true,"{0, 376}, {0, 50}","{0.5, -400}, {0.5, -122}","0, 0",4,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0579,ServerStorage.Stuff.VoltorbFlip.Score.Frame,Frame,Score,true,"{1, -4}, {1, 4}","{0, 2}, {0, -2}","0, 0",4,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0580,ServerStorage.Stuff.VoltorbFlip.Score.Frame,Frame,Score,true,"{1, -8}, {1, -4}","{0, 4}, {0, 2}","0, 0",4,,,,"0, 0, 0",0,
+UI_0581,ServerStorage.Stuff.VoltorbFlip.Score.Frame.Frame,Frame,Frame,true,"{1, -4}, {1, -4}","{0, 2}, {0, 2}","0, 0",4,,,,"0.698039, 0.698039, 0.698039",0,
+UI_0582,ServerStorage.Stuff.VoltorbFlip.Score.TextLabel,TextLabel,Score,true,"{0, 0}, {0, 0}","{0, 30}, {0.5, -1}","0, 0",4,Current Game,Enum.Font.SourceSans,,"0.639216, 0.635294, 0.647059",0,
+UI_0583,ServerStorage.Stuff.VoltorbFlip.Score.Score,TextLabel,Score,true,"{0, 0}, {0, 0}","{1, -92}, {0.5, -2}","0, 0",4,00000,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0584,ServerStorage.Stuff.VoltorbFlip.TotalScore,Frame,VoltorbFlip,true,"{0, 376}, {0, 50}","{0.5, -400}, {0.5, -186}","0, 0",4,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0585,ServerStorage.Stuff.VoltorbFlip.TotalScore.Frame,Frame,TotalScore,true,"{1, -4}, {1, 4}","{0, 2}, {0, -2}","0, 0",4,,,,"0.815686, 0.909804, 0.878431",0,
+UI_0586,ServerStorage.Stuff.VoltorbFlip.TotalScore.Frame,Frame,TotalScore,true,"{1, -8}, {1, -4}","{0, 4}, {0, 2}","0, 0",4,,,,"0, 0, 0",0,
+UI_0587,ServerStorage.Stuff.VoltorbFlip.TotalScore.Frame.Frame,Frame,Frame,true,"{1, -4}, {1, -4}","{0, 2}, {0, 2}","0, 0",4,,,,"0.698039, 0.698039, 0.698039",0,
+UI_0588,ServerStorage.Stuff.VoltorbFlip.TotalScore.TextLabel,TextLabel,TotalScore,true,"{0, 0}, {0, 0}","{0, 30}, {0.5, -1}","0, 0",4,Collected Coins,Enum.Font.SourceSans,,"0.639216, 0.635294, 0.647059",0,
+UI_0589,ServerStorage.Stuff.VoltorbFlip.TotalScore.Score,TextLabel,TotalScore,true,"{0, 0}, {0, 0}","{1, -92}, {0.5, -2}","0, 0",4,00000,Enum.Font.SourceSansBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0590,ServerStorage.Stuff.VoltorbFlip.TextBox,Frame,VoltorbFlip,,"{0, 376}, {0, 80}","{0.5, -400}, {0.5, 120}","0, 0",4,,,,"0.321569, 0.321569, 0.321569",0,
+UI_0591,ServerStorage.Stuff.VoltorbFlip.TextBox.Frame,Frame,TextBox,true,"{1, 0}, {1, -8}","{0, 0}, {0, 4}","0, 0",4,,,,"0.776471, 0.776471, 0.776471",0,
+UI_0592,ServerStorage.Stuff.VoltorbFlip.TextBox.Frame,Frame,TextBox,true,"{1, -4}, {1, -12}","{0, 2}, {0, 6}","0, 0",4,,,,"1, 1, 1",0,
+UI_0593,ServerStorage.Stuff.VoltorbFlip.TextBox.Line1,TextLabel,TextBox,true,"{1, -40}, {0, 24}","{0, 20}, {0, 12}","0, 0",4,,Enum.Font.ArialBold,,"0, 0, 0",1,
+UI_0594,ServerStorage.Stuff.VoltorbFlip.TextBox.Line2,TextLabel,TextBox,true,"{1, -40}, {0, 24}","{0, 20}, {0, 42}","0, 0",4,,Enum.Font.ArialBold,,"0, 0, 0",1,
+UI_0595,ServerStorage.Stuff.VoltorbFlip.TextBox.Button,TextButton,TextBox,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",4,,Enum.Font.Legacy,,"0, 0, 0",1,true
+UI_0596,ServerStorage.Stuff.VoltorbFlip.TextBox.Dot,TextLabel,TextBox,,"{0, 0}, {0, 0}","{1, -14}, {1, -18}","0, 0",4,>,Enum.Font.ArialBold,,"0.639216, 0.635294, 0.647059",0,
+UI_0597,ServerStorage.Stuff.VoltorbFlip.Shader,Frame,VoltorbFlip,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",3,,,,"0, 0, 0",0.5,
+UI_0598,ServerStorage.SubContexts.Colosseum.DoubleFields.Swamp._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0599,ServerStorage.SubContexts.Colosseum.DoubleFields.Swamp._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0600,ServerStorage.SubContexts.Colosseum.DoubleFields.Swamp.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0601,ServerStorage.SubContexts.Colosseum.DoubleFields.Swamp.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0602,ServerStorage.SubContexts.Colosseum.DoubleFields.Swamp.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0603,ServerStorage.SubContexts.Colosseum.DoubleFields.Swamp.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0604,ServerStorage.SubContexts.Colosseum.DoubleFields.Volcano.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0605,ServerStorage.SubContexts.Colosseum.DoubleFields.Volcano._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0606,ServerStorage.SubContexts.Colosseum.DoubleFields.Volcano._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0607,ServerStorage.SubContexts.Colosseum.DoubleFields.Volcano.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0608,ServerStorage.SubContexts.Colosseum.DoubleFields.Volcano.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0609,ServerStorage.SubContexts.Colosseum.DoubleFields.Volcano.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0610,ServerStorage.SubContexts.Colosseum.DoubleFields.Ballroom.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0611,ServerStorage.SubContexts.Colosseum.DoubleFields.Ballroom._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0612,ServerStorage.SubContexts.Colosseum.DoubleFields.Ballroom._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0613,ServerStorage.SubContexts.Colosseum.DoubleFields.Ballroom.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0614,ServerStorage.SubContexts.Colosseum.DoubleFields.Ballroom.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0615,ServerStorage.SubContexts.Colosseum.DoubleFields.Ballroom.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0616,ServerStorage.SubContexts.Colosseum.DoubleFields.Gold Mine.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0617,ServerStorage.SubContexts.Colosseum.DoubleFields.Gold Mine._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0618,ServerStorage.SubContexts.Colosseum.DoubleFields.Gold Mine._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0619,ServerStorage.SubContexts.Colosseum.DoubleFields.Gold Mine.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0620,ServerStorage.SubContexts.Colosseum.DoubleFields.Gold Mine.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0621,ServerStorage.SubContexts.Colosseum.DoubleFields.Gold Mine.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0622,ServerStorage.SubContexts.Colosseum.DoubleFields.Satellite.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0623,ServerStorage.SubContexts.Colosseum.DoubleFields.Satellite._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0624,ServerStorage.SubContexts.Colosseum.DoubleFields.Satellite._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0625,ServerStorage.SubContexts.Colosseum.DoubleFields.Satellite.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0626,ServerStorage.SubContexts.Colosseum.DoubleFields.Satellite.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0627,ServerStorage.SubContexts.Colosseum.DoubleFields.Satellite.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0628,ServerStorage.SubContexts.Colosseum.DoubleFields.Cavern.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0629,ServerStorage.SubContexts.Colosseum.DoubleFields.Cavern._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0630,ServerStorage.SubContexts.Colosseum.DoubleFields.Cavern._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0631,ServerStorage.SubContexts.Colosseum.DoubleFields.Cavern.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0632,ServerStorage.SubContexts.Colosseum.DoubleFields.Cavern.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0633,ServerStorage.SubContexts.Colosseum.DoubleFields.Cavern.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0634,ServerStorage.SubContexts.Colosseum.DoubleFields.Ruins.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0635,ServerStorage.SubContexts.Colosseum.DoubleFields.Ruins._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0636,ServerStorage.SubContexts.Colosseum.DoubleFields.Ruins._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0637,ServerStorage.SubContexts.Colosseum.DoubleFields.Ruins.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0638,ServerStorage.SubContexts.Colosseum.DoubleFields.Ruins.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0639,ServerStorage.SubContexts.Colosseum.DoubleFields.Ruins.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0640,ServerStorage.SubContexts.Colosseum.DoubleFields.Default._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0641,ServerStorage.SubContexts.Colosseum.DoubleFields.Default._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0642,ServerStorage.SubContexts.Colosseum.DoubleFields.Default.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0643,ServerStorage.SubContexts.Colosseum.DoubleFields.Default.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0644,ServerStorage.SubContexts.Colosseum.DoubleFields.Default.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0645,ServerStorage.SubContexts.Colosseum.DoubleFields.Default.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0646,ServerStorage.SubContexts.Colosseum.DoubleFields.Snowland._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0647,ServerStorage.SubContexts.Colosseum.DoubleFields.Snowland.pos22.Gui,SurfaceGui,pos22,true,,,,,,,,,,true
+UI_0648,ServerStorage.SubContexts.Colosseum.DoubleFields.Snowland.pos21.Gui,SurfaceGui,pos21,true,,,,,,,,,,true
+UI_0649,ServerStorage.SubContexts.Colosseum.DoubleFields.Snowland.pos12.Gui,SurfaceGui,pos12,true,,,,,,,,,,true
+UI_0650,ServerStorage.SubContexts.Colosseum.DoubleFields.Snowland.pos11.Gui,SurfaceGui,pos11,true,,,,,,,,,,true
+UI_0651,ServerStorage.SubContexts.Colosseum.DoubleFields.Snowland._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0652,ServerStorage.SubContexts.Colosseum.SingleFields.Default._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0653,ServerStorage.SubContexts.Colosseum.SingleFields.Default._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0654,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.counter screen.SurfaceGui,SurfaceGui,counter screen,true,,,,,,,,,,true
+UI_0655,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.counter screen.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {0.5, 0}","{0, 0}, {0, 0}","0, 0",1,PRIZE COUNTER,Enum.Font.SciFi,,"1, 1, 1",1,
+UI_0656,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0657,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.Part.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1.10000002, 0}, {0.5, 0}","{-0.0500000007, 0}, {0.100000001, 0}","0, 0",1,REDEEM TICKETS,Enum.Font.ArialBold,,"1, 1, 1",1,
+UI_0658,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui,SurfaceGui,LineSegment,true,,,,,,,,,,true
+UI_0659,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,A,Enum.Font.Highway,,"1, 1, 1",1,
+UI_0660,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui,SurfaceGui,LineSegment,true,,,,,,,,,,true
+UI_0661,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,A,Enum.Font.Highway,,"1, 1, 1",1,
+UI_0662,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui,SurfaceGui,LineSegment,true,,,,,,,,,,true
+UI_0663,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,D,Enum.Font.Highway,,"1, 1, 1",1,
+UI_0664,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui,SurfaceGui,LineSegment,true,,,,,,,,,,true
+UI_0665,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,E,Enum.Font.Highway,,"1, 1, 1",1,
+UI_0666,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui,SurfaceGui,LineSegment,true,,,,,,,,,,true
+UI_0667,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,C,Enum.Font.Highway,,"1, 1, 1",1,
+UI_0668,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui,SurfaceGui,LineSegment,true,,,,,,,,,,true
+UI_0669,ServerStorage.SubContexts.Colosseum.SingleFields.Arcade.LineSegment.SurfaceGui.TextLabel,TextLabel,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,R,Enum.Font.Highway,,"1, 1, 1",1,
+UI_0670,ServerStorage.SubContexts.Colosseum.SingleFields.Warehouse._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0671,ServerStorage.SubContexts.Colosseum.SingleFields.Warehouse._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0672,ServerStorage.SubContexts.Colosseum.Old2v2Board.Screen.SurfaceGui,SurfaceGui,Screen,true,,,,,,,,,,true
+UI_0673,ServerStorage.SubContexts.Colosseum.Old2v2Board.Screen.SurfaceGui.Container,Frame,SurfaceGui,true,"{0.949999988, 0}, {0.949999988, 0}","{0.0250000004, 0}, {0.0250000004, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0674,ServerStorage.SubContexts.Colosseum.WorldModel.SpectateBoard.Screen.SurfaceGui,SurfaceGui,Screen,true,,,,,,,,,,true
+UI_0675,ServerStorage.SubContexts.Colosseum.WorldModel.SpectateBoard.Screen.SurfaceGui.Container,Frame,SurfaceGui,true,"{0.949999988, 0}, {0.949999988, 0}","{0.0250000004, 0}, {0.0250000004, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0676,ServerStorage.SubContexts.Colosseum.WorldModel.LeaderboardStand.Screen.SurfaceGui,SurfaceGui,Screen,true,,,,,,,,,,true
+UI_0677,ServerStorage.SubContexts.Colosseum.WorldModel.2v2Board.Screen.SurfaceGui,SurfaceGui,Screen,true,,,,,,,,,,true
+UI_0678,ServerStorage.SubContexts.Colosseum.WorldModel.2v2Board.Screen.SurfaceGui.Container,Frame,SurfaceGui,true,"{0.949999988, 0}, {0.949999988, 0}","{0.0250000004, 0}, {0.0250000004, 0}","0, 0",1,,,,"1, 1, 1",1,
+UI_0679,ServerStorage.SubContexts.Resort.WorldModel.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0680,ServerStorage.SubContexts.Resort.WorldModel.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{0, 750}, {0, 600}","{0.5, -375}, {0, 0}","0, 0",1,,,rbxassetid://576324973,"1, 1, 1",1,
+UI_0681,ServerStorage.SubContexts.Resort.WorldModel.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0682,ServerStorage.SubContexts.Resort.WorldModel.Part.SurfaceGui.ImageLabel,ImageLabel,SurfaceGui,true,"{0, 750}, {0, 600}","{0.5, -375}, {0, 0}","0, 0",1,,,rbxassetid://576324973,"1, 1, 1",1,
+UI_0683,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary,ScreenGui,RBModule,true,,,,,,,,,,
+UI_0684,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Blank,ImageLabel,RorianBraviary,,"{0, 97}, {0, 127}","{0, 10}, {0, 10}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0685,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Blank.Display,ImageButton,Blank,true,"{0, 97}, {0, 97}","{0, 0}, {0, 15}","0, 0",3,,,http://www.roblox.com/Thumbs/Asset.ashx?format=png&width=420&height=420&assetId=367023003,"1, 1, 1",1,true
+UI_0686,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Blank.Title,TextButton,Blank,true,"{0, 97}, {0, 15}","{0, 0}, {0, 0}","0, 0",6,Name,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0687,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Blank.Info,TextButton,Blank,true,"{0, 97}, {0, 15}","{0, 0}, {0, 112}","0, 0",6,More Info,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0688,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog,ImageLabel,RorianBraviary,true,"{0.75, 0}, {0.75, 0}","{0.125, 0}, {0.125, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0689,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Area,ScrollingFrame,Catalog,true,"{0.99000001, 0}, {0.800000012, 0}","{0.00499999989, 0}, {0.125, 0}","0, 0",2,,,,"1, 1, 1",1,
+UI_0690,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Area.Background,ImageLabel,Area,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0691,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Search,TextBox,Catalog,true,"{0.233104795, 0}, {0.0622317605, 0}","{0.382999986, 0}, {0.0309999995, 0}","0, 0",2,Type here to Search,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0692,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Search.Background,ImageLabel,Search,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0693,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Go,ImageButton,Catalog,true,"{0.0309999995, 0}, {0.061999999, 0}","{0.615999997, 0}, {0.0321888402, 0}","0, 0",2,,,rbxassetid://67517663,"1, 1, 1",1,true
+UI_0694,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Go.Background,ImageLabel,Go,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0695,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Loading,ImageLabel,Catalog,true,"{0, 100}, {0, 100}","{0.5, -50}, {0.5, -50}","0, 0",10,,,rbxassetid://368278393,"1, 1, 1",1,
+UI_0696,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.ClickBlock,TextButton,Catalog,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",10,,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,
+UI_0697,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Page,TextLabel,Catalog,true,"{0.0599999987, 0}, {0.0599999987, 0}","{0.470127314, 0}, {0.933476388, 0}","0, 0",3,1,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0698,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Page.Background,ImageLabel,Page,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0699,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Backward,TextButton,Catalog,true,"{0.0299999993, 0}, {0.0599999987, 0}","{0.439999998, 0}, {0.933476388, 0}","0, 0",3,<,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,
+UI_0700,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Backward.Background,ImageLabel,Backward,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0701,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Forward,TextButton,Catalog,true,"{0.0299999993, 0}, {0.0599999987, 0}","{0.529999971, 0}, {0.933476388, 0}","0, 0",3,>,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,
+UI_0702,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Forward.Background,ImageLabel,Forward,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0703,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.PerPage,TextBox,Catalog,true,"{0.0509304591, 0}, {0.0600858368, 0}","{0.883447587, 0}, {0.0628803223, 0}","0, 0",2,42,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0704,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.PerPage.Background,ImageLabel,PerPage,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0705,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.PerPageLab,TextLabel,Catalog,true,"{0.0509304591, 0}, {0.0600858368, 0}","{0.936336935, 0}, {0.0628803223, 0}","0, 0",2,Per Page,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0706,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.PerPageLab.Background,ImageLabel,PerPageLab,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0707,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList,Frame,Catalog,,"{0.111655243, 0}, {0, 0}","{0.0340000018, 0}, {0.0299999993, 0}","0, 0",8,,,,"0.972549, 0.972549, 0.972549",1,true
+UI_0708,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.Background,ImageLabel,TypeList,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",7,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0709,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.0,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0, 0}","0, 0",9,All,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0710,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.0.Background,ImageLabel,0,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0711,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.11,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0.5, 0}","0, 0",9,Shirt,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0712,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.11.Background,ImageLabel,11,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0713,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.12,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0.75, 0}","0, 0",9,Pants,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0714,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.12.Background,ImageLabel,12,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0715,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.2,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0.25, 0}","0, 0",9,T-Shirt,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0716,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.TypeList.2.Background,ImageLabel,2,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0717,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.LoadingTxt,TextLabel,Catalog,,"{0, 100}, {0, 100}","{0.5, -50}, {0.5, -50}","0, 0",10,,Enum.Font.ArialBold,,"1, 1, 1",1,
+UI_0718,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Type,TextButton,Catalog,true,"{0.111655243, 0}, {0.061999999, 0}","{0.0342801176, 0}, {0.0309999995, 0}","0, 0",2,All,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0719,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Type.Background,ImageLabel,Type,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0720,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Noone,ImageLabel,Catalog,,"{0.0989119709, 0}, {0.268096507, 0}","{0.45004946, 0}, {0.364611268, 0}","0, 0",10,,,rbxassetid://67771698,"1, 1, 1",1,
+UI_0721,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Noone.TextLabel,TextLabel,Noone,true,"{0, 200}, {0, 50}","{-0.5, 0}, {-0.600000024, 0}","0, 0",2,"I say, I say there ain't no body here but us chickens!",Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0722,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Noone.TextLabel,TextLabel,Noone,true,"{2.00999999, 0}, {0.75, 0}","{-0.5, 0}, {1, 0}","0, 0",2,"That's a song reference, a joke, I say. You're built too low. The fast ones go over your head. Ya got a hole in your glo",Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0723,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Logo,ImageLabel,Catalog,true,"{0.0498007983, 0}, {0.0993914828, 0}","{0.719123483, 0}, {0.0121703856, 0}","0, 0",1,,,rbxassetid://388137748,"1, 1, 1",1,
+UI_0724,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Close,TextButton,Catalog,true,"{0.100000001, 0}, {0.0590000004, 0}","{0.899999976, 0}, {0, 0}","0, 0",10,X,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0725,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.Catalog.Close.Background,ImageLabel,Close,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0726,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo,ImageLabel,RorianBraviary,,"{0.335047752, 0}, {0.801011801, 0}","{0.330639243, 0}, {0.102866776, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0727,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Display,ImageLabel,MoreInfo,true,"{0.379385978, 0}, {0.347368419, 0}","{0.0241228063, 0}, {0.101052634, 0}","0, 0",10,,,rbxassetid://133293265,"1, 1, 1",1,
+UI_0728,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Title,TextLabel,MoreInfo,true,"{0.899999976, 0}, {0.0589473695, 0}","{0, 0}, {0, 0}","0, 0",10,Name,Enum.Font.Arial,,"0.972549, 0.972549, 0.972549",1,true
+UI_0729,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Title.Background,ImageLabel,Title,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0730,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Info,TextLabel,MoreInfo,true,"{0.959999979, 0}, {0.353684217, 0}","{0.0199999996, 0}, {0.507368445, 0}","0, 0",10,More Info,Enum.Font.Arial,,"0.972549, 0.972549, 0.972549",1,true
+UI_0731,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Info.Background,ImageLabel,Info,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0732,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Robux,TextButton,MoreInfo,true,"{0.439999998, 0}, {0.105263159, 0}","{0.0199999996, 0}, {0.879999995, 0}","0, 0",10,Robux,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0733,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Robux.Background,ImageLabel,Robux,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0734,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Tickets,TextButton,MoreInfo,true,"{0.439999998, 0}, {0.105263159, 0}","{0.540000021, 0}, {0.879999995, 0}","0, 0",10,Tix,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0735,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Tickets.Background,ImageLabel,Tickets,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0736,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Take,TextButton,MoreInfo,,"{0.959999979, 0}, {0.105263159, 0}","{0.0199999996, 0}, {0.879999995, 0}","0, 0",10,Button,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0737,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Take.Background,ImageLabel,Take,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0738,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Close,TextButton,MoreInfo,true,"{0.100000001, 0}, {0.0590000004, 0}","{0.899999976, 0}, {0, 0}","0, 0",10,X,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0739,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Close.Background,ImageLabel,Close,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0740,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Sales,TextLabel,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.101000004, 0}","0, 0",10,Label,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0741,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Sales.Background,ImageLabel,Sales,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0742,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Type,TextLabel,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.273000002, 0}","0, 0",10,Label,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0743,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Type.Background,ImageLabel,Type,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0744,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Favorited,TextLabel,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.187000006, 0}","0, 0",10,Label,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0745,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Favorited.Background,ImageLabel,Favorited,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0746,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Wear,TextButton,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.358999997, 0}","0, 0",10,Try On,Enum.Font.Arial,,"0.972549, 0.972549, 0.972549",1,
+UI_0747,ServerStorage.ThirdParty.RorianBraviary.RBModule.RorianBraviary.MoreInfo.Wear.Background,ImageLabel,Wear,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0748,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary,SurfaceGui,RBModule,true,,,,,,,,,,true
+UI_0749,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Blank,ImageLabel,SRorianBraviary,,"{0, 97}, {0, 127}","{0, 10}, {0, 10}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0750,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Blank.Display,ImageButton,Blank,true,"{0, 97}, {0, 97}","{0, 0}, {0, 15}","0, 0",3,,,http://www.roblox.com/Thumbs/Asset.ashx?format=png&width=420&height=420&assetId=367023003,"1, 1, 1",1,true
+UI_0751,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Blank.Title,TextButton,Blank,true,"{0, 97}, {0, 15}","{0, 0}, {0, 0}","0, 0",6,Name,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0752,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Blank.Info,TextButton,Blank,true,"{0, 97}, {0, 15}","{0, 0}, {0, 112}","0, 0",6,More Info,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0753,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog,ImageLabel,SRorianBraviary,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0754,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Area,ScrollingFrame,Catalog,true,"{0.99000001, 0}, {0.800000012, 0}","{0.00499999989, 0}, {0.125, 0}","0, 0",2,,,,"1, 1, 1",1,
+UI_0755,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Area.Background,ImageLabel,Area,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0756,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Search,TextBox,Catalog,true,"{0.233104795, 0}, {0.0622317605, 0}","{0.382999986, 0}, {0.0309999995, 0}","0, 0",1,Type here to Search,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0757,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Search.Background,ImageLabel,Search,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0758,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Go,ImageButton,Catalog,true,"{0.0309999995, 0}, {0.061999999, 0}","{0.615999997, 0}, {0.0321888402, 0}","0, 0",2,,,rbxassetid://67517663,"1, 1, 1",1,true
+UI_0759,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Go.Background,ImageLabel,Go,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0760,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Loading,ImageLabel,Catalog,true,"{0, 100}, {0, 100}","{0.5, -50}, {0.5, -50}","0, 0",10,,,rbxassetid://368278393,"1, 1, 1",1,
+UI_0761,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.ClickBlock,TextButton,Catalog,,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",10,,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,
+UI_0762,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Page,TextLabel,Catalog,true,"{0.0599999987, 0}, {0.0599999987, 0}","{0.470127314, 0}, {0.933476388, 0}","0, 0",3,1,Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0763,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Page.Background,ImageLabel,Page,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0764,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Backward,TextButton,Catalog,true,"{0.0299999993, 0}, {0.0599999987, 0}","{0.439999998, 0}, {0.933476388, 0}","0, 0",3,<,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,
+UI_0765,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Backward.Background,ImageLabel,Backward,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0766,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Forward,TextButton,Catalog,true,"{0.0299999993, 0}, {0.0599999987, 0}","{0.529999971, 0}, {0.933476388, 0}","0, 0",3,>,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,
+UI_0767,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Forward.Background,ImageLabel,Forward,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",2,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0768,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.PerPage,TextBox,Catalog,true,"{0.0509304591, 0}, {0.0600858368, 0}","{0.883447587, 0}, {0.0309999995, 0}","0, 0",1,42,Enum.Font.SourceSans,,"1, 1, 1",1,true
+UI_0769,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.PerPage.Background,ImageLabel,PerPage,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0770,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.PerPageLab,TextLabel,Catalog,true,"{0.0509304591, 0}, {0.0600858368, 0}","{0.936336935, 0}, {0.0309999995, 0}","0, 0",1,Per Page,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0771,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.PerPageLab.Background,ImageLabel,PerPageLab,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0772,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList,Frame,Catalog,,"{0.111655243, 0}, {0, 0}","{0.0340000018, 0}, {0.0299999993, 0}","0, 0",8,,,,"0.972549, 0.972549, 0.972549",1,true
+UI_0773,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.Background,ImageLabel,TypeList,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",7,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0774,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.0,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0, 0}","0, 0",9,All,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0775,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.0.Background,ImageLabel,0,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0776,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.11,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0.5, 0}","0, 0",9,Shirt,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0777,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.11.Background,ImageLabel,11,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0778,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.12,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0.75, 0}","0, 0",9,Pants,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0779,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.12.Background,ImageLabel,12,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0780,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.2,TextButton,TypeList,true,"{0.899999976, 0}, {0.230000004, 0}","{0.0500000007, 0}, {0.25, 0}","0, 0",9,T-Shirt,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0781,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.TypeList.2.Background,ImageLabel,2,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",8,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0782,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.LoadingTxt,TextLabel,Catalog,,"{0, 100}, {0, 100}","{0.5, -50}, {0.5, -50}","0, 0",10,,Enum.Font.ArialBold,,"1, 1, 1",1,
+UI_0783,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Type,TextButton,Catalog,true,"{0.111655243, 0}, {0.061999999, 0}","{0.0342801176, 0}, {0.0309999995, 0}","0, 0",2,All,Enum.Font.SourceSans,,"0.972549, 0.972549, 0.972549",1,true
+UI_0784,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Type.Background,ImageLabel,Type,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0785,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Noone,ImageLabel,Catalog,,"{0.0989119709, 0}, {0.268096507, 0}","{0.45004946, 0}, {0.364611268, 0}","0, 0",10,,,rbxassetid://67771698,"1, 1, 1",1,
+UI_0786,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Noone.TextLabel,TextLabel,Noone,true,"{0, 200}, {0, 50}","{-0.5, 0}, {-0.600000024, 0}","0, 0",2,"I say, I say there ain't no body here but us chickens!",Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0787,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Noone.TextLabel,TextLabel,Noone,true,"{2.00999999, 0}, {0.75, 0}","{-0.5, 0}, {1, 0}","0, 0",2,"That's a song reference, a joke, I say. You're built too low. The fast ones go over your head. Ya got a hole in your glo",Enum.Font.SourceSans,,"1, 1, 1",1,
+UI_0788,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.Catalog.Logo,ImageLabel,Catalog,true,"{0.0498007983, 0}, {0.0993914828, 0}","{0.719123483, 0}, {0.0121703856, 0}","0, 0",1,,,rbxassetid://388137748,"1, 1, 1",1,
+UI_0789,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo,ImageLabel,SRorianBraviary,,"{0.400000006, 0}, {1, 0}","{0.600000024, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0790,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Display,ImageLabel,MoreInfo,true,"{0.379385978, 0}, {0.347368419, 0}","{0.0241228063, 0}, {0.101052634, 0}","0, 0",10,,,rbxassetid://133293265,"1, 1, 1",1,
+UI_0791,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Title,TextLabel,MoreInfo,true,"{0.899999976, 0}, {0.0589473695, 0}","{0, 0}, {0, 0}","0, 0",10,Name,Enum.Font.Arial,,"0.972549, 0.972549, 0.972549",1,true
+UI_0792,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Title.Background,ImageLabel,Title,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0793,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Info,TextLabel,MoreInfo,true,"{0.959999979, 0}, {0.353684217, 0}","{0.0199999996, 0}, {0.507368445, 0}","0, 0",10,More Info,Enum.Font.Arial,,"0.972549, 0.972549, 0.972549",1,true
+UI_0794,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Info.Background,ImageLabel,Info,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0795,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Robux,TextButton,MoreInfo,true,"{0.439999998, 0}, {0.105263159, 0}","{0.0199999996, 0}, {0.879999995, 0}","0, 0",10,Robux,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0796,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Robux.Background,ImageLabel,Robux,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0797,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Tickets,TextButton,MoreInfo,true,"{0.439999998, 0}, {0.105263159, 0}","{0.540000021, 0}, {0.879999995, 0}","0, 0",10,Tix,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0798,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Tickets.Background,ImageLabel,Tickets,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0799,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Take,TextButton,MoreInfo,,"{0.959999979, 0}, {0.105263159, 0}","{0.0199999996, 0}, {0.879999995, 0}","0, 0",10,Button,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0800,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Take.Background,ImageLabel,Take,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0801,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Close,TextButton,MoreInfo,true,"{0.100000001, 0}, {0.0590000004, 0}","{0.899999976, 0}, {0, 0}","0, 0",10,X,Enum.Font.Arial,,"1, 1, 1",1,true
+UI_0802,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Close.Background,ImageLabel,Close,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0803,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Sales,TextLabel,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.101000004, 0}","0, 0",10,Label,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0804,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Sales.Background,ImageLabel,Sales,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0805,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Type,TextLabel,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.273000002, 0}","0, 0",10,Label,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0806,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Type.Background,ImageLabel,Type,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0807,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Favorited,TextLabel,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.187000006, 0}","0, 0",10,Label,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0808,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Favorited.Background,ImageLabel,Favorited,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0809,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Wear,TextButton,MoreInfo,true,"{0.438596487, 0}, {0.0839999989, 0}","{0.440789461, 0}, {0.358999997, 0}","0, 0",10,Try On,Enum.Font.Arial,,"0.972549, 0.972549, 0.972549",1,
+UI_0810,ServerStorage.ThirdParty.RorianBraviary.RBModule.SRorianBraviary.MoreInfo.Wear.Background,ImageLabel,Wear,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",9,,,rbxassetid://367998621,"1, 1, 1",1,
+UI_0811,ServerStorage.Indoors.world.PokeCenter.BlackBack.SurfaceGui,SurfaceGui,BlackBack,true,,,,,,,,,,true
+UI_0812,ServerStorage.Indoors.world.PokeCenter.BlackBack.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0813,ServerStorage.Indoors.chunk39.PBStampShop.bmap._Foe.Gui,SurfaceGui,_Foe,true,,,,,,,,,,true
+UI_0814,ServerStorage.Indoors.chunk39.PBStampShop.bmap._User.Gui,SurfaceGui,_User,true,,,,,,,,,,true
+UI_0815,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0816,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0817,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0818,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0819,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0820,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0821,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0822,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0823,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0824,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0825,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0826,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0827,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui,SurfaceGui,Part,true,,,,,,,,,,true
+UI_0828,ServerStorage.Indoors.chunk3.House2.Part.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0829,ServerStorage.Indoors.chunk15.CableCars.Blackout.SurfaceGui,SurfaceGui,Blackout,true,,,,,,,,,,true
+UI_0830,ServerStorage.Indoors.chunk15.CableCars.Blackout.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0831,ServerStorage.Indoors.chunk20.ZombiesHardware.SelectionGui.SurfaceGui,SurfaceGui,SelectionGui,true,,,,,,,,,,true
+UI_0832,ServerStorage.Indoors.chunk20.ZombiesHardware.SelectionGui.SurfaceGui.TextLabel,TextLabel,SurfaceGui,,"{0, 800}, {0, 200}","{0, 0}, {0, 0}","0, 0",1,Current Selection:,Enum.Font.Arial,,"1, 1, 1",1,
+UI_0833,ServerStorage.Indoors.chunk19.Museum.BlackWalls.SurfaceGui,SurfaceGui,BlackWalls,true,,,,,,,,,,true
+UI_0834,ServerStorage.Indoors.chunk19.Museum.BlackWalls.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0835,ServerStorage.Indoors.chunk19.Museum.BlackWalls.SurfaceGui,SurfaceGui,BlackWalls,true,,,,,,,,,,true
+UI_0836,ServerStorage.Indoors.chunk19.Museum.BlackWalls.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0837,ServerStorage.Indoors.chunk23.EnergyCore.BlackBack.SurfaceGui,SurfaceGui,BlackBack,true,,,,,,,,,,true
+UI_0838,ServerStorage.Indoors.chunk23.EnergyCore.BlackBack.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0839,ServerStorage.Indoors.chunk18.CableCarPeak.Blackout.SurfaceGui,SurfaceGui,Blackout,true,,,,,,,,,,true
+UI_0840,ServerStorage.Indoors.chunk18.CableCarPeak.Blackout.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0841,ServerStorage.Indoors.chunk24.CableCars.Blackout.SurfaceGui,SurfaceGui,Blackout,true,,,,,,,,,,true
+UI_0842,ServerStorage.Indoors.chunk24.CableCars.Blackout.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0843,ServerStorage.Indoors.chunk21.Gym4.BlackPlate.SurfaceGui,SurfaceGui,BlackPlate,true,,,,,,,,,,true
+UI_0844,ServerStorage.Indoors.chunk21.Gym4.BlackPlate.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0845,ServerStorage.Indoors.chunk21.Gym4.BlackPlate.SurfaceGui,SurfaceGui,BlackPlate,true,,,,,,,,,,true
+UI_0846,ServerStorage.Indoors.chunk21.Gym4.BlackPlate.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0847,ServerStorage.Indoors.chunk21.Gym4.BlackPlate.SurfaceGui,SurfaceGui,BlackPlate,true,,,,,,,,,,true
+UI_0848,ServerStorage.Indoors.chunk21.Gym4.BlackPlate.SurfaceGui.Frame,Frame,SurfaceGui,true,"{1, 0}, {1, 0}","{0, 0}, {0, 0}","0, 0",1,,,,"0, 0, 0",0,
+UI_0849,StarterGui.ScreenGui,ScreenGui,StarterGui,true,,,,,,,,,,
+UI_0850,StarterGui.ScreenGui.Frame,Frame,ScreenGui,,"{0, 350}, {0, 220}","{1, -350}, {1, -220}","0, 0",90000,,,,"1, 1, 1",1,
+UI_0851,StarterGui.ScreenGui.Frame.TextLabel1,TextLabel,Frame,true,"{1, 0}, {0, 50}","{0, 0}, {0, 0}","0, 0",1,GAME IS UPDATING!,Enum.Font.SourceSansLight,,"1, 1, 1",1,
+UI_0852,StarterGui.ScreenGui.Frame.TextLabel2,TextLabel,Frame,true,"{1, 0}, {0, 25}","{0, 0}, {0, 100}","0, 0",1,SAVE AS SOON AS POSSIBLE!,Enum.Font.SourceSansLight,,"1, 1, 1",1,
+UI_0853,StarterGui.ScreenGui.Frame.TextLabel3,TextLabel,Frame,true,"{1, 0}, {0, 55}","{0, 0}, {0, 120}","0, 0",1,0:30,Enum.Font.SourceSansLight,,"1, 1, 1",1,
+UI_0854,StarterGui.ScreenGui.Frame.Reason,TextLabel,Frame,true,"{1, 0}, {0, 40}","{0, 0}, {0.230000004, 0}","0, 0",1,BUG FIXES,Enum.Font.SourceSansLight,,"1, 1, 1",1,
+UI_0855,StarterGui.ScreenGui,ScreenGui,StarterGui,true,,,,,,,,,,
+UI_0856,StarterGui.ScreenGui.TextLabel,TextLabel,ScreenGui,true,"{0.389000028, 0}, {0.0649999976, 0}","{0.0250000041, 0}, {0.899999976, 0}","0, 0",1,Join our community server!,Enum.Font.GothamBlack,,"1, 1, 1",1,

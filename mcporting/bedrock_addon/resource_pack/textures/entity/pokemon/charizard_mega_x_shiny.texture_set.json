@@ -1,0 +1,7 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "charizard_mega_x_shiny",
+    "metalness_emissive_roughness": "charizard_mega_x_mer"
+  }
+}

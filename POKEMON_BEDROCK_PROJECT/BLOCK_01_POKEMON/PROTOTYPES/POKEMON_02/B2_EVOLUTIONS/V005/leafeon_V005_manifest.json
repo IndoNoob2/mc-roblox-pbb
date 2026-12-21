@@ -1,0 +1,138 @@
+{
+  "prototype_slot": "POKEMON_02",
+  "milestone": "B2_EVOLUTIONS",
+  "version": "V005",
+  "creature_id": "leafeon",
+  "display_title": "Leafeon (#0470)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS\\_raw_leafeon_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS\\_raw_leafeon_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS\\_raw_leafeon_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS\\_raw_leafeon_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS\\_raw_leafeon_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_02\\B2_EVOLUTIONS\\V005\\PREVIEWS\\_raw_leafeon_pose.png"
+  },
+  "pose_action": "victory",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\leafeon_V005.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\leafeon.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\leafeon_shiny.png",
+  "mer_tex_path": null,
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\leafeon.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\leafeon.animation.json",
+  "texture_resolution": "512x512",
+  "vertices": 1810,
+  "polygons": 3302,
+  "triangles": 3552,
+  "bones": 17,
+  "materials": 1,
+  "dimensions_m": [
+    0.625,
+    1.125,
+    1.115
+  ],
+  "floating_islands": [
+    "leaves#island3(gap=0.015m)"
+  ],
+  "resolution": "512x512",
+  "base_color_bytes": 149297,
+  "shiny_color_bytes": 146575,
+  "mer_saved": false,
+  "mer_bytes": 0,
+  "estimated_vram_mb": 1.33,
+  "clip_count": 12,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 5
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 8
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 4
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 3
+    }
+  ],
+  "bedrock_animation_bytes": 5360,
+  "geo_bytes": 279252,
+  "exported_bones": 17,
+  "exported_triangles": 3552,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 215746,
+  "runtime_files": 6
+}

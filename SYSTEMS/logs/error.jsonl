@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-15T16:54:40.077Z", "event_type": "error", "task_id": "UNAUTH", "actor": "system", "status": "failed", "summary": "Unauthorized prompt from 999 in coding-prompt", "details": {"prompt_preview": "Test prompt", "channel": "coding-prompt"}}
+{"timestamp": "2026-12-15T16:55:52.350Z", "event_type": "error", "task_id": "UNAUTH", "actor": "system", "status": "failed", "summary": "Unauthorized prompt from 999 in coding-prompt", "details": {"prompt_preview": "Test prompt", "channel": "coding-prompt"}}
+{"timestamp": "2026-12-15T16:55:59.196Z", "event_type": "error", "task_id": "UNAUTH", "actor": "system", "status": "failed", "summary": "Unauthorized prompt from 999 in coding-prompt", "details": {"prompt_preview": "Test prompt", "channel": "coding-prompt"}}

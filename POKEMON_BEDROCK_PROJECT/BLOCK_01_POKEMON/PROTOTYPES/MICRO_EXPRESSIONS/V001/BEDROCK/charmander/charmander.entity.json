@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:charmander",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "std_neutral": "textures/entity/pokemon/charmander/charmander_neutral",
+        "std_blink_sleep": "textures/entity/pokemon/charmander/charmander_blink_sleep",
+        "std_happy": "textures/entity/pokemon/charmander/charmander_happy",
+        "std_angry_attack": "textures/entity/pokemon/charmander/charmander_angry_attack",
+        "std_hurt_faint": "textures/entity/pokemon/charmander/charmander_hurt_faint",
+        "shiny_neutral": "textures/entity/pokemon/charmander/charmander_shiny_neutral",
+        "shiny_blink_sleep": "textures/entity/pokemon/charmander/charmander_shiny_blink_sleep",
+        "shiny_happy": "textures/entity/pokemon/charmander/charmander_shiny_happy",
+        "shiny_angry_attack": "textures/entity/pokemon/charmander/charmander_shiny_angry_attack",
+        "shiny_hurt_faint": "textures/entity/pokemon/charmander/charmander_shiny_hurt_faint"
+      },
+      "geometry": {
+        "default": "geometry.charmander"
+      },
+      "animations": {
+        "idle": "animation.charmander.idle",
+        "walk": "animation.charmander.walk",
+        "run": "animation.charmander.run",
+        "attack": "animation.charmander.attack",
+        "sleep": "animation.charmander.sleep",
+        "victory": "animation.charmander.victory",
+        "faint": "animation.charmander.faint"
+      },
+      "render_controllers": [
+        "controller.render.charmander_expr"
+      ]
+    }
+  }
+}

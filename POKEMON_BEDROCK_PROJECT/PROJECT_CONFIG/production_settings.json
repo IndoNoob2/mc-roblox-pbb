@@ -1,0 +1,91 @@
+{
+  "visual_standard": {
+    "style": "welded_smooth_anime_3d",
+    "inspiration": "Official 3DS/Switch in-game Pokemon 3D presentation (continuous voxel-welded single-surface topology, flush hand-painted anime eyes/mouths/markings on 512x512 UV maps, vibrant matte anime diffuse shading, zero floating parts)",
+    "forbid_minecraft_cuboid_models": true,
+    "forbid_angular_ultra_low_poly": true,
+    "forbid_photorealistic_or_excessive_pbr": true,
+    "forbid_floating_detached_parts": true,
+    "preserve_silhouette_and_proportions": true,
+    "preserve_facial_structure_and_anatomy": true,
+    "initial_technical_targets": {
+      "triangle_budget_standard_min": 2000,
+      "triangle_budget_standard_max": 8000,
+      "default_texture_resolution": "512x512",
+      "high_complexity_texture_resolution": "1024x1024",
+      "shiny_reuses_geometry_rig_animations": true,
+      "avoid_oversized_intermediate_exports": true
+    },
+    "quality_priority_order": [
+      "1. Recognizable Pokemon identity",
+      "2. Smooth and attractive silhouette",
+      "3. Good proportions and anatomy",
+      "4. Animation quality",
+      "5. Performance and memory efficiency",
+      "6. Texture resolution and unnecessary surface details"
+    ]
+  },
+  "prototype_selection": {
+    "status": "PROPOSED_PENDING_USER_APPROVAL",
+    "candidates": [
+      {
+        "slot": "POKEMON_01",
+        "species_id": 6,
+        "name": "charizard",
+        "evolution_chain_species": ["charmander", "charmeleon", "charizard"],
+        "forms": ["charizard", "charizard-mega-x", "charizard-mega-y"],
+        "shiny_variants": true,
+        "focus_tests": ["flying_anatomy", "wings_and_tail_flame_emissive", "mega_evolution", "linear_evolution_chain"]
+      },
+      {
+        "slot": "POKEMON_02",
+        "species_id": 133,
+        "name": "eevee",
+        "evolution_chain_species": [
+          "eevee",
+          "vaporeon",
+          "jolteon",
+          "flareon",
+          "espeon",
+          "umbreon",
+          "leafeon",
+          "glaceon",
+          "sylveon"
+        ],
+        "forms": ["eevee"],
+        "shiny_variants": true,
+        "focus_tests": ["quadruped_rig", "fur_collar_and_ears", "branching_evolution_family"]
+      },
+      {
+        "slot": "POKEMON_03",
+        "species_id": 52,
+        "name": "meowth",
+        "evolution_chain_species": ["meowth", "persian", "perrserker"],
+        "forms": ["meowth", "meowth-alola", "meowth-galar", "persian", "persian-alola", "perrserker"],
+        "shiny_variants": true,
+        "focus_tests": ["regional_forms", "form_specific_evolutions", "biped_to_quadruped_transition", "metallic_coin_material"]
+      }
+    ]
+  },
+  "texture_channels": [
+    "BASE_COLOR",
+    "NORMAL",
+    "ROUGHNESS",
+    "METALLIC",
+    "EMISSIVE",
+    "TRANSPARENCY"
+  ],
+  "animation_categories": {
+    "movement": ["idle", "walk", "run", "jump", "fly", "swim"],
+    "battle": ["attack", "special_attack", "damage", "faint", "victory"],
+    "interaction": ["summon", "return"],
+    "transformation": ["evolution", "mega_evolution"],
+    "status": ["sleep", "poison", "paralysis", "burn", "freeze"]
+  },
+  "mass_production": {
+    "enabled": false,
+    "batch_size_default": 5,
+    "require_blueprint_approval": true,
+    "require_qa_pass": true
+  }
+}

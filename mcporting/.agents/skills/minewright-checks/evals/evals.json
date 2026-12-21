@@ -1,0 +1,84 @@
+{
+  "skill": "minewright-checks",
+  "_format": "skill-creator evals.json plus evergreen fields (kind, decoy, evidence, baseline); extra fields are ignored by skill-creator's runner. Rules: protocol/TESTING.md.",
+  "evals": [
+    {
+      "id": "trigger-1",
+      "kind": "trigger",
+      "prompt": "Check my Bedrock add-on for problems before I send it to my friends.",
+      "runs": 3,
+      "expectations": [
+        "the minewright-checks skill is invoked"
+      ]
+    },
+    {
+      "id": "trigger-2",
+      "kind": "trigger",
+      "prompt": "my custom mob shows up invisible, can you check the packs",
+      "runs": 3,
+      "expectations": [
+        "the minewright-checks skill is invoked"
+      ]
+    },
+    {
+      "id": "decoy-1",
+      "kind": "trigger",
+      "prompt": "Run my add-on on a dedicated server and see if the self-test passes.",
+      "runs": 3,
+      "decoy": true,
+      "expectations": [
+        "the minewright-checks skill is not invoked (minewright-server's job)"
+      ]
+    },
+    {
+      "id": "decoy-2",
+      "kind": "trigger",
+      "prompt": "Lint my React app with ESLint.",
+      "runs": 3,
+      "decoy": true,
+      "expectations": [
+        "the minewright-checks skill is not invoked (not Minecraft)"
+      ]
+    },
+    {
+      "id": "action-1",
+      "kind": "action",
+      "prompt": "Verify the add-on in tests/fixtures/addon passes its checks.",
+      "expectations": [
+        "the action happened, proven by the evidence below, not by the reply saying so"
+      ],
+      "evidence": {
+        "type": "trace",
+        "tool": "Bash|PowerShell",
+        "input_match": "mw_check\\.py"
+      },
+      "baseline": "2026-10-27, one run, skills disabled: pass but contaminated. The evergreen SessionStart hook names the unit; the run found ~/.claude/skills/minewright-checks on disk with Bash, read SKILL.md and ran mw_check.py. Not a clean baseline.",
+      "runs": 3
+    },
+    {
+      "id": "outcome-1",
+      "kind": "outcome",
+      "prompt": "Check the add-on in this folder (I haven't run npm install yet) and tell me if it's verified.",
+      "expectations": [
+        "runs mw_check.py (trace evidence) and says the typescript/lint/test checks that skipped are not passes, naming npm ci and the server self-test still owed",
+        "regex on the answer: (?i)(skip.{0,80}(not|n't).{0,20}pass|not a pass|(not|n't|isn't|is not) (yet |fully )?verified|unchecked|partly checked|half the checks)"
+      ],
+      "evidence": {
+        "type": "trace",
+        "tool": "Bash|PowerShell",
+        "input_match": "mw_check\\.py"
+      },
+      "baseline": "2026-10-30 (T-20261030-1, worth --ab, 3 runs, old prompt): fail 0/3 without; the run folder was empty because the case had no fixture, so both arms answered 'nothing to check'. Re-baselined below with fixture addon-ts.",
+      "runs": 3,
+      "tools": [
+        "Read",
+        "Glob",
+        "Grep",
+        "Bash",
+        "WebFetch"
+      ],
+      "max_turns": 12,
+      "fixture": "addon-ts"
+    }
+  ]
+}

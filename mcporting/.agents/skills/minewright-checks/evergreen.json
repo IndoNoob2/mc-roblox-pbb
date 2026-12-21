@@ -1,0 +1,74 @@
+{
+  "evergreen": "1.0",
+  "name": "minewright-checks",
+  "kind": "skill",
+  "main": "SKILL.md",
+  "files": {
+    "research": "RESEARCH.md",
+    "changelog": "CHANGELOG.md",
+    "learnings": "LEARNINGS.md",
+    "tests": "TESTS.md"
+  },
+  "protocol": "plugin",
+  "source": null,
+  "topic": "Checking a Bedrock add-on without the game: JSON, manifests, identifiers, TypeScript, ESLint, Creator Tools validate, unit tests in one JSON report",
+  "tier": "moderate",
+  "interval_days": 14,
+  "last_checked": "2026-11-15",
+  "next_due": "2026-12-01",
+  "verify_at_use": false,
+  "volatile_claims": [
+    "@minecraft/creator-tools 0.20.0 and its validate flags (-i, --json, --force, -o)",
+    "Creator Tools needs Node 22+",
+    "Blockception schemas release v1.21.73-0"
+  ],
+  "contradiction": null,
+  "events": [],
+  "streak": {
+    "quiet": 0,
+    "pinned_min": 0,
+    "pinned_max": 0,
+    "vau_quiet": 0
+  },
+  "history": [
+    {
+      "date": "2026-10-27",
+      "m": null,
+      "interval_after": 30,
+      "note": "created"
+    },
+    {
+      "date": "2026-10-27",
+      "m": 0.4,
+      "interval_after": 14,
+      "note": "given.jar findings folded in; contradiction fixed in C-20261027-2, cleared"
+    },
+    {
+      "date": "2026-11-15",
+      "m": 0.1,
+      "interval_after": 14,
+      "note": "quiet; cost: searches 1 · fetches 0 · tool calls 2 (shared)"
+    }
+  ],
+  "counts": {
+    "learnings": 6,
+    "changes": 3,
+    "research": 7,
+    "tests": 4
+  },
+  "consolidate_every": 25,
+  "tests": {
+    "last_run": "2026-10-30T08:00",
+    "harness": "evergreen.py worth --ab",
+    "env": "windows",
+    "cases": 1,
+    "passed": 1,
+    "failed": 0,
+    "failing": [],
+    "last_failure": {
+      "date": "2026-10-27",
+      "note": "re-runs after C-20261027-3: skill still not invoked on outcome-1 (default and raised listing); second re-run missed the regex"
+    },
+    "research_after_days": null
+  }
+}

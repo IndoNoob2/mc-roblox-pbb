@@ -1,0 +1,149 @@
+{
+  "prototype_slot": "POKEMON_03",
+  "version": "V004",
+  "creature_id": "meowth-alola",
+  "display_title": "Alolan Meowth (#0052)",
+  "preview_dir": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS",
+  "raw_views": {
+    "front": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\_raw_meowth-alola_front.png",
+    "hero": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\_raw_meowth-alola_hero.png",
+    "side": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\_raw_meowth-alola_side.png",
+    "back": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\_raw_meowth-alola_back.png",
+    "shiny": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\_raw_meowth-alola_shiny.png",
+    "pose": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\_raw_meowth-alola_pose.png"
+  },
+  "pose_action": "victory",
+  "master_blend_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\MASTER_ASSETS\\MODELS\\meowth-alola_V004.blend",
+  "base_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\meowth-alola.png",
+  "shiny_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\meowth-alola_shiny.png",
+  "mer_tex_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\TEXTURES\\meowth-alola_mer.png",
+  "geo_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\MODELS\\meowth-alola.geo.json",
+  "anim_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\GAME_READY_ASSETS\\ANIMATIONS\\meowth-alola.animation.json",
+  "texture_resolution": "1024x1024",
+  "vertices": 1716,
+  "polygons": 2996,
+  "triangles": 3396,
+  "bones": 16,
+  "materials": 1,
+  "dimensions_m": [
+    0.607,
+    0.507,
+    0.888
+  ],
+  "floating_islands": [
+    "whiskers#island6(gap=0.021m)",
+    "whiskers#island7(gap=0.021m)",
+    "whiskers#island8(gap=0.013m)",
+    "whiskers#island9(gap=0.012m)"
+  ],
+  "resolution": "1024x1024",
+  "base_color_bytes": 354250,
+  "shiny_color_bytes": 321919,
+  "mer_saved": true,
+  "mer_bytes": 128229,
+  "estimated_vram_mb": 10.66,
+  "clip_count": 13,
+  "clips": [
+    {
+      "name": "idle",
+      "duration_sec": 2.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "walk",
+      "duration_sec": 0.9,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 6
+    },
+    {
+      "name": "run",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 5
+    },
+    {
+      "name": "jump",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "attack",
+      "duration_sec": 0.75,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "special_attack",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "damage",
+      "duration_sec": 0.55,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 2
+    },
+    {
+      "name": "faint",
+      "duration_sec": 1.0,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "victory",
+      "duration_sec": 1.2,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "summon",
+      "duration_sec": 0.65,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "return",
+      "duration_sec": 0.45,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 1
+    },
+    {
+      "name": "evolution",
+      "duration_sec": 1.4,
+      "fps": 24,
+      "loop": false,
+      "bone_tracks": 3
+    },
+    {
+      "name": "sleep",
+      "duration_sec": 3.0,
+      "fps": 24,
+      "loop": true,
+      "bone_tracks": 2
+    }
+  ],
+  "bedrock_animation_bytes": 5043,
+  "geo_bytes": 285812,
+  "exported_bones": 16,
+  "exported_triangles": 3396,
+  "uses_cuboids": false,
+  "uses_poly_mesh": true,
+  "blend_bytes": 223194,
+  "runtime_files": 9,
+  "turnaround_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\meowth-alola_V004_turnaround.png",
+  "showcase_sheet": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\PROTOTYPES\\POKEMON_03\\V004\\PREVIEWS\\meowth-alola_V004_showcase.png"
+}

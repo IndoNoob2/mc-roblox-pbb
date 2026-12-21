@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-14T20:22:06+08:00",
+  "source": {
+    "name": "PokeAPI",
+    "endpoint": "https://graphql.pokeapi.co/v1beta2",
+    "cached_raw_dir": "D:\\POKEMON_BEDROCK_PROJECT\\CACHE\\pokeapi"
+  },
+  "files": {
+    "species": "DATABASE/species.json",
+    "pokemon": "DATABASE/pokemon.json",
+    "forms": "DATABASE/forms.json",
+    "evolution": "DATABASE/evolution.json"
+  },
+  "counts": {
+    "species": 1025,
+    "pokemon_entries": 1351,
+    "forms": 1579,
+    "evolution_chains": 540,
+    "evolution_edges": 484,
+    "branching_evolution_chains": 19,
+    "species_with_gender_differences": 102,
+    "pokemon_with_shiny_reference": 1347,
+    "mega_pokemon_entries": 97,
+    "regional_pokemon_entries": 60,
+    "gigantamax_pokemon_entries": 34
+  },
+  "form_categories": {
+    "standard": 1139,
+    "alternate_form": 236,
+    "mega_evolution": 97,
+    "primal": 2,
+    "regional_form": 60,
+    "totem": 11,
+    "gigantamax": 34
+  },
+  "species_by_generation": {
+    "generation-i": 151,
+    "generation-ii": 100,
+    "generation-iii": 135,
+    "generation-iv": 107,
+    "generation-v": 156,
+    "generation-vi": 72,
+    "generation-vii": 88,
+    "generation-viii": 96,
+    "generation-ix": 120
+  },
+  "known_api_limitations": [
+    "PokeAPI provides 2D sprites and official artwork/Home renders, NOT 3D meshes, rigs, or animations.",
+    "Some newer Scarlet/Violet DLC or battle-only forms may have null official-artwork shiny URLs or missing back sprites.",
+    "Evolution requirements for certain regional evolutions or multi-condition triggers may omit in-game flavor nuances; recorded directly from API fields without fabrication.",
+    "PokeAPI does not provide 3D turnaround sheets (side/back orthographic blueprints) or PBR surface material maps."
+  ]
+}

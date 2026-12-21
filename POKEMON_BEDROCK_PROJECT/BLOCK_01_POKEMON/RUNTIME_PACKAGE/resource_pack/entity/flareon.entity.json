@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:flareon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/flareon",
+        "shiny": "textures/entity/pokemon/flareon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.flareon"
+      },
+      "animations": {
+        "idle": "animation.flareon.idle",
+        "walk": "animation.flareon.walk",
+        "run": "animation.flareon.run",
+        "attack": "animation.flareon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.flareon"
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.roria_rpg.pilot_pokemon": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": [
+            {
+              "attack": "query.property('roria_rpg:anim_state') == 'attack'"
+            },
+            {
+              "special_attack": "query.property('roria_rpg:anim_state') == 'special_attack'"
+            },
+            {
+              "run": "query.property('roria_rpg:anim_state') == 'run' || (query.property('roria_rpg:anim_state') == 'auto' && query.modified_move_speed > 0.65)"
+            },
+            {
+              "walk": "query.property('roria_rpg:anim_state') == 'walk' || (query.property('roria_rpg:anim_state') == 'auto' && query.modified_move_speed > 0.05)"
+            }
+          ]
+        },
+        "walk": {
+          "animations": [
+            "walk"
+          ],
+          "transitions": [
+            {
+              "attack": "query.property('roria_rpg:anim_state') == 'attack'"
+            },
+            {
+              "special_attack": "query.property('roria_rpg:anim_state') == 'special_attack'"
+            },
+            {
+              "run": "query.property('roria_rpg:anim_state') == 'run' || (query.property('roria_rpg:anim_state') == 'auto' && query.modified_move_speed > 0.65)"
+            },
+            {
+              "idle": "query.property('roria_rpg:anim_state') == 'idle' || (query.property('roria_rpg:anim_state') == 'auto' && query.modified_move_speed <= 0.05)"
+            }
+          ]
+        },
+        "run": {
+          "animations": [
+            "run"
+          ],
+          "transitions": [
+            {
+              "attack": "query.property('roria_rpg:anim_state') == 'attack'"
+            },
+            {
+              "special_attack": "query.property('roria_rpg:anim_state') == 'special_attack'"
+            },
+            {
+              "walk": "query.property('roria_rpg:anim_state') == 'walk' || (query.property('roria_rpg:anim_state') == 'auto' && query.modified_move_speed > 0.05 && query.modified_move_speed <= 0.65)"
+            },
+            {
+              "idle": "query.property('roria_rpg:anim_state') == 'idle' || (query.property('roria_rpg:anim_state') == 'auto' && query.modified_move_speed <= 0.05)"
+            }
+          ]
+        },
+        "attack": {
+          "animations": [
+            "attack"
+          ],
+          "transitions": [
+            {
+              "idle": "query.property('roria_rpg:anim_state') == 'idle'"
+            },
+            {
+              "idle": "query.all_animations_finished && query.property('roria_rpg:anim_state') != 'attack'"
+            }
+          ]
+        },
+        "special_attack": {
+          "animations": [
+            "special_attack"
+          ],
+          "transitions": [
+            {
+              "idle": "query.property('roria_rpg:anim_state') == 'idle'"
+            },
+            {
+              "idle": "query.all_animations_finished && query.property('roria_rpg:anim_state') != 'special_attack'"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:jolteon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/jolteon",
+        "shiny": "textures/entity/pokemon/jolteon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.jolteon"
+      },
+      "animations": {
+        "idle": "animation.jolteon.idle",
+        "walk": "animation.jolteon.walk",
+        "run": "animation.jolteon.run",
+        "attack": "animation.jolteon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.jolteon"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:meowth-galar",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/meowth-galar",
+        "shiny": "textures/entity/pokemon/meowth-galar_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.meowth-galar"
+      },
+      "animations": {
+        "idle": "animation.meowth-galar.idle",
+        "walk": "animation.meowth-galar.walk",
+        "run": "animation.meowth-galar.run",
+        "attack": "animation.meowth-galar.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.meowth-galar"
+      ]
+    }
+  }
+}

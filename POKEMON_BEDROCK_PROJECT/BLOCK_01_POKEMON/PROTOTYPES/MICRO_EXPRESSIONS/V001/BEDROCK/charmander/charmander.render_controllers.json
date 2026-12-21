@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.charmander_expr": {
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.std_neutral",
+            "Texture.std_blink_sleep",
+            "Texture.std_happy",
+            "Texture.std_angry_attack",
+            "Texture.std_hurt_faint",
+            "Texture.shiny_neutral",
+            "Texture.shiny_blink_sleep",
+            "Texture.shiny_happy",
+            "Texture.shiny_angry_attack",
+            "Texture.shiny_hurt_faint"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.skins[query.variant * 5 + (!query.is_alive ? 4 : (query.hurt_time > 0 ? 4 : (query.is_sleeping ? 1 : (query.is_angry || query.has_target ? 3 : (query.is_celebrating ? 2 : (math.mod(math.floor(query.life_time * 10), 42) == 0 ? 1 : 0))))))]"
+      ]
+    }
+  }
+}

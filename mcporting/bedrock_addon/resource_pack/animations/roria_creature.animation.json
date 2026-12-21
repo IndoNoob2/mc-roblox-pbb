@@ -1,0 +1,57 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.roria_rpg.creature.idle": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 180) * 0.25",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            10,
+            "math.sin(query.life_time * 240) * 18",
+            0
+          ]
+        }
+      }
+    },
+    "animation.roria_rpg.creature.walk": {
+      "loop": true,
+      "bones": {
+        "leg_fl": {
+          "rotation": [
+            "math.cos(query.modified_distance_moved * 38.17) * 45",
+            0,
+            0
+          ]
+        },
+        "leg_br": {
+          "rotation": [
+            "math.cos(query.modified_distance_moved * 38.17) * 45",
+            0,
+            0
+          ]
+        },
+        "leg_fr": {
+          "rotation": [
+            "-math.cos(query.modified_distance_moved * 38.17) * 45",
+            0,
+            0
+          ]
+        },
+        "leg_bl": {
+          "rotation": [
+            "-math.cos(query.modified_distance_moved * 38.17) * 45",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

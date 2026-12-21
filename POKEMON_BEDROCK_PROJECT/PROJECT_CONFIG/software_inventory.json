@@ -1,0 +1,94 @@
+{
+  "audited_at": "2026-12-14T20:12:00+08:00",
+  "os": {
+    "caption": "Microsoft Windows 11 Home Single Language",
+    "version": "10.0.26300",
+    "build_number": "26300",
+    "architecture": "64-bit"
+  },
+  "storage": {
+    "drive": "D",
+    "file_system": "NTFS",
+    "total_gb": 374.4,
+    "used_gb": 188.93,
+    "free_gb": 185.46
+  },
+  "software": {
+    "antigravity": {
+      "tier": "mandatory",
+      "installed": true,
+      "version": "active_session",
+      "executable": null,
+      "on_path": true
+    },
+    "python": {
+      "tier": "mandatory",
+      "installed": true,
+      "version": "3.12.10",
+      "executable": "C:\\Users\\acer nitro 5\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "on_path": true,
+      "additional_versions": [
+        {
+          "version": "3.15.0",
+          "install_root": "C:\\Users\\acer nitro 5\\AppData\\Local\\Python\\pythoncore-3.15-64"
+        }
+      ],
+      "key_packages_verified": {
+        "requests": "2.34.2",
+        "httpx": "0.29.0",
+        "aiohttp": "3.14.5",
+        "pillow": "13.0.0",
+        "jsonschema": "4.26.0",
+        "PyYAML": "6.0.4",
+        "pydantic": "2.14.4",
+        "tqdm": "4.70.1"
+      }
+    },
+    "blender": {
+      "tier": "mandatory",
+      "installed": true,
+      "version": "5.3.0",
+      "executable": "D:\\Code\\Blender\\blender.exe",
+      "on_path": false,
+      "launch_requires_user_approval": true
+    },
+    "gimp": {
+      "tier": "recommended",
+      "installed": true,
+      "version": "3.2.8",
+      "executable": "D:\\Program Files\\GIMP 3\\bin\\gimp-3.2.exe",
+      "console_executable": "D:\\Program Files\\GIMP 3\\bin\\gimp-console-3.2.exe",
+      "on_path": false,
+      "launch_requires_user_approval": true
+    },
+    "blockbench": {
+      "tier": "recommended",
+      "installed": true,
+      "version": "5.2.4",
+      "executable": "D:\\Program Files\\BlockBench\\Blockbench.exe",
+      "on_path": false,
+      "launch_requires_user_approval": true
+    },
+    "git": {
+      "tier": "recommended",
+      "installed": true,
+      "version": "2.56.1.windows.1",
+      "executable": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "on_path": true
+    },
+    "ffmpeg": {
+      "tier": "optional",
+      "installed": true,
+      "version": "N-129166-gae9f4540cb-20261121",
+      "executable": "C:\\ffmpeg\\ffmpeg-master-latest-win64-gpl-shared\\ffmpeg-master-latest-win64-gpl-shared\\bin\\ffmpeg.exe",
+      "on_path": true
+    },
+    "vscode": {
+      "tier": "optional",
+      "installed": true,
+      "version": "1.150.0",
+      "executable": "D:\\Code\\Microsoft VS Code\\bin\\code.cmd",
+      "on_path": true
+    }
+  }
+}

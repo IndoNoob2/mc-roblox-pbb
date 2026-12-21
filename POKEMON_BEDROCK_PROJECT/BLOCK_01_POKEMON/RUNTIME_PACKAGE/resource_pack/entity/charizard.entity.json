@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:charizard",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/charizard",
+        "shiny": "textures/entity/pokemon/charizard_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.charizard"
+      },
+      "animations": {
+        "idle": "animation.charizard.idle",
+        "walk": "animation.charizard.walk",
+        "run": "animation.charizard.run",
+        "attack": "animation.charizard.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.charizard"
+      ]
+    }
+  }
+}

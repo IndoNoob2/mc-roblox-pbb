@@ -1,0 +1,156 @@
+{
+  "next_seq": 25,
+  "tasks": {
+    "ATLAS-DISC-20261215-001": {
+      "task_id": "ATLAS-DISC-20261215-001",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:14:45.452146Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-003": {
+      "task_id": "ATLAS-DISC-20261215-003",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:15:01.778741Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-005": {
+      "task_id": "ATLAS-DISC-20261215-005",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:15:07.696705Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-007": {
+      "task_id": "ATLAS-DISC-20261215-007",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:15:36.747608Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-010": {
+      "task_id": "ATLAS-DISC-20261215-010",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:15:58.235106Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-013": {
+      "task_id": "ATLAS-DISC-20261215-013",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:16:29.000599Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-016": {
+      "task_id": "ATLAS-DISC-20261215-016",
+      "channel": "general-prompt",
+      "author_id": "user123",
+      "prompt": "Test prompt",
+      "created_at": "2026-12-15T17:17:28.436579Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Queued"
+    },
+    "ATLAS-DISC-20261215-017": {
+      "task_id": "ATLAS-DISC-20261215-017",
+      "channel": "",
+      "author_id": "695959814735659076",
+      "prompt": "jawab singkat yes/no. apakah pesan saya terbaca.",
+      "created_at": "2026-12-15T17:56:39.398714Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Hermes CLI not found, queued for handoff"
+    },
+    "ATLAS-DISC-20261215-018": {
+      "task_id": "ATLAS-DISC-20261215-018",
+      "channel": "",
+      "author_id": "695959814735659076",
+      "prompt": "jawab singkat yes/no. apakah pesan saya terbaca.",
+      "created_at": "2026-12-15T17:58:03.633275Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Hermes CLI not found, queued for handoff"
+    },
+    "ATLAS-DISC-20261215-019": {
+      "task_id": "ATLAS-DISC-20261215-019",
+      "channel": "general-prompt",
+      "author_id": "695959814735659076",
+      "prompt": "Create a read-only task to inspect the ATLAS project structure. Do not modify any files.",
+      "created_at": "2026-12-15T18:08:52.167907Z",
+      "status": "completed",
+      "route_type": "general",
+      "response_summary": "Read-only inspection of D:\\ATLAS complete. Zero files modified.\n\nTop-level layout (12 entries: 10 dirs, 2 files):\n\n  .git/           Git repo metadata\n  .gitignore      Ignores SYSTEMS/GIT_MANAGER/logs/checkpoints.json and rollback_history.json\n  README.md       Empty (0 bytes)\n\n  AGENTS/         Empty directory\n  ASSETS/         Subdirs: approved/, catalog/, processing/\n  CHANGELOG/      CHANGELOG.md, entry_template.md\n  KNOWLEDGE/      12 process/architecture docs (changelog, git_manager, herm"
+    },
+    "ATLAS-DISC-20261215-020": {
+      "task_id": "ATLAS-DISC-20261215-020",
+      "channel": "",
+      "author_id": "695959814735659076",
+      "prompt": "jawab singkat yes/no. apakah pesan saya terbaca.",
+      "created_at": "2026-12-15T18:10:22.385970Z",
+      "status": "pending",
+      "route_type": "general",
+      "response_summary": "Hermes CLI not found, queued for handoff"
+    },
+    "ATLAS-DISC-20261215-021": {
+      "task_id": "ATLAS-DISC-20261215-021",
+      "channel": "general-prompt",
+      "author_id": "695959814735659076",
+      "prompt": "jawab singkat yes/no. apakah pesan saya terbaca.",
+      "created_at": "2026-12-15T18:15:29.112090Z",
+      "status": "completed",
+      "route_type": "general",
+      "response_summary": "Yes."
+    },
+    "ATLAS-DISC-20261215-022": {
+      "task_id": "ATLAS-DISC-20261215-022",
+      "channel": "general-prompt",
+      "author_id": "695959814735659076",
+      "prompt": "",
+      "created_at": "2026-12-15T18:24:48.551339Z",
+      "status": "completed",
+      "route_type": "general",
+      "response_summary": "Prompt empty in ATLAS-DISC-20261215-022. Send task text (if image or attachment only, Discord bridge did not pass it)."
+    },
+    "ATLAS-DISC-20261215-023": {
+      "task_id": "ATLAS-DISC-20261215-023",
+      "channel": "general-prompt",
+      "author_id": "695959814735659076",
+      "prompt": "[Attached file: prompt.txt]\nPROJECT ATLAS \u2014 DEEP RORIA RPG PROJECT RECOVERY\r\n\r\nYou are ATLAS-BRAIN, acting as the project recovery architect.\r\n\r\nYour mission is to reconstruct a reliable understanding of the existing Roria RPG project before any new development begins.\r\n\r\n1. PROJECT CONTEXT\r\n\r\nRoria RPG is an existing Minecraft Bedrock RPG project derived from a Pok\u00e9mon-like game concept.\r\n\r\nDevelopment was previously performed using Antigravity.\r\n\r\nDuring that development:\r\n\r\n- Some systems were implemented.\r\n- Some systems were only partially completed.\r\n- Some features were revised several times.\r\n- Some features were explicitly excluded or postponed.\r\n- Development was paused while the owner established the ATLAS and Hermes Agent infrastructure.\r\n\r\nThis is NOT a greenfield project.\r\n\r\nDo not assume the original game feature set represents the final Roria RPG scope.\r\n\r\n2. RECOVERY SOURCES\r\n\r\nInspect all available sources relevant to Roria RPG:\r\n\r\nA. Actual workspace:\r\nD:\\ATLAS\\mcporting\r\n\r\nB. ATLAS project documentation:\r\nD:\\ATLAS\\PROJECT\r\nD:\\ATLAS\\KNOWLEDGE\r\nD:\\ATLAS\\TASKS\r\nD:\\ATLAS\\CHANGELOG\r\n\r\nC. Existing reverse-engineering documentation and reports.\r\n\r\nD. Available Antigravity project artifacts, conversation records, task histories, prompts, and implementation notes.\r\n\r\nE. Existing Git history and commits.\r\n\r\nDo not assume every source exists or is accessible.\r\n\r\nReport unavailable sources explicitly. Never fabricate recovered decisions.\r\n\r\n3. DEEP TECHNICAL UNDERSTANDING\r\n\r\nDo not merely inventory files.\r\n\r\nUnderstand:\r\n\r\n- Overall game architecture.\r\n- Behavior Pack and Resource Pack structure.\r\n- Script entry points and dependencies.\r\n- Entity and creature systems.\r\n- Pok\u00e9mon data and stat structures.\r\n- Battle and combat systems.\r\n- Inventory and item systems.\r\n- UI and interaction systems.\r\n- Progression and evolution systems.\r\n- World interactions and other implemented gameplay.\r\n- Asset pipeline and resource dependencies.\r\n- External integrations and configuration.\r\n\r\nOnly investigate systems that actually exist or are documented as planned.\r\n\r\nMap dependencies between systems and identify incomplete connections.\r\n\r\n4. DEVELOPMENT HISTORY RECONSTRUCTION\r\n\r\nReconstruct the development timeline where evidence is available.\r\n\r\nIdentify:\r\n\r\n- Original implementation goals.\r\n- Major architectural decisions.\r\n- Changes requested by the owner.\r\n- Features explicitly excluded.\r\n- Features postponed.\r\n- Rejected approaches.\r\n- Known bugs and unresolved issues.\r\n- Work interrupted when development moved from Antigravity to Hermes.\r\n\r\nPreserve the distinction between confirmed decisions and uncertain interpretations.\r\n\r\nFor every important decision, include its evidence source.\r\n\r\n5. IMPLEMENTATION VERIFICATION\r\n\r\nInspect actual code and assets.\r\n\r\nClassify every major feature as:\r\n\r\n- IMPLEMENTED AND VERIFIED\r\n- IMPLEMENTED BUT UNVERIFIED\r\n- PARTIALLY IMPLEMENTED\r\n- PLANNED ONLY\r\n- EXPLICITLY EXCLUDED\r\n- UNKNOWN\r\n\r\nDo not classify a feature as working merely because its files exist.\r\n\r\nIdentify missing dependencies, disconnected modules, unused configurations, incomplete references, and broken integration points.\r\n\r\n6. SYSTEM DEPENDENCY MAP\r\n\r\nBuild a dependency map showing:\r\n\r\n- Which systems depend on other systems.\r\n- Which systems are foundational.\r\n- Which systems can be developed independently.\r\n- Which incomplete systems block other development.\r\n- Which assets or configurations are required by each system.\r\n\r\nDo not invent dependencies without evidence.\r\n\r\n7. RECOVERY DOCUMENTATION\r\n\r\nCreate:\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_RECOVERY_REPORT.md\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_SYSTEM_MAP.md\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_DECISION_REGISTER.md\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_DEVELOPMENT_STATUS.md\r\n\r\nThese documents must provide a unified and evidence-based understanding of the project.\r\n\r\n8. CROSS-AGENT KNOWLEDGE\r\n\r\nPrepare the recovered project context so that:\r\n\r\n- ATLAS-BRAIN understands project goals and decisions.\r\n- ATLAS-WORKER understands implementation structure and coding constraints.\r\n- ATLAS-REVIEW understands intended behavior and acceptance criteria.\r\n- Antigravity can continue visual and development work without contradicting existing decisions.\r\n\r\nAvoid duplicating large documentation unnecessarily. Use clear references between documents.\r\n\r\n9. STRICT SAFETY RULES\r\n\r\nThis phase is READ-ONLY regarding game implementation.\r\n\r\n- Do not modify game source code.\r\n- Do not delete, move, or replace assets.\r\n- Do not implement missing features.\r\n- Do not reverse previously approved exclusions.\r\n- Do not change project architecture.\r\n- Do not commit changes.\r\n- Do not assume missing historical information.\r\n- Do not overwrite existing documentation without explicit approval.\r\n\r\nYou may create the four recovery documents listed above.\r\n\r\n10. INDEPENDENT REVIEW\r\n\r\nUse ATLAS-REVIEW to assess:\r\n\r\n- Accuracy of recovered information.\r\n- Evidence quality.\r\n- Completeness of system mapping.\r\n- Consistency of recovered decisions.\r\n- Correct classification of implementation status.\r\n\r\nCorrect factual mistakes before presenting the final report.\r\n\r\n11. FINAL DELIVERABLE\r\n\r\nProvide:\r\n\r\n1. Executive project summary.\r\n2. Actual implementation status.\r\n3. Reconstructed development history.\r\n4. Confirmed owner decisions.\r\n5. Explicitly excluded features.\r\n6. Technical architecture and dependency map.\r\n7. Unresolved issues.\r\n8. Missing or inaccessible historical information.\r\n9. Recommended continuation sequence.\r\n10. Evidence references for important conclusions.\r\n\r\nIMPORTANT:\r\n\r\nDo not begin implementation after completing recovery.\r\n\r\nWait for explicit project-owner approval before starting the next development phase.",
+      "created_at": "2026-12-15T18:35:20.356253Z",
+      "status": "failed",
+      "route_type": "general",
+      "response_summary": "Hermes CLI timed out after 180s"
+    },
+    "ATLAS-DISC-20261215-024": {
+      "task_id": "ATLAS-DISC-20261215-024",
+      "channel": "general-prompt",
+      "author_id": "695959814735659076",
+      "prompt": "[Attached file: prompt.txt]\nPROJECT ATLAS \u2014 DEEP RORIA RPG PROJECT RECOVERY\r\n\r\nYou are ATLAS-BRAIN, acting as the project recovery architect.\r\n\r\nYour mission is to reconstruct a reliable understanding of the existing Roria RPG project before any new development begins.\r\n\r\n1. PROJECT CONTEXT\r\n\r\nRoria RPG is an existing Minecraft Bedrock RPG project derived from a Pok\u00e9mon-like game concept.\r\n\r\nDevelopment was previously performed using Antigravity.\r\n\r\nDuring that development:\r\n\r\n- Some systems were implemented.\r\n- Some systems were only partially completed.\r\n- Some features were revised several times.\r\n- Some features were explicitly excluded or postponed.\r\n- Development was paused while the owner established the ATLAS and Hermes Agent infrastructure.\r\n\r\nThis is NOT a greenfield project.\r\n\r\nDo not assume the original game feature set represents the final Roria RPG scope.\r\n\r\n2. RECOVERY SOURCES\r\n\r\nInspect all available sources relevant to Roria RPG:\r\n\r\nA. Actual workspace:\r\nD:\\ATLAS\\mcporting\r\n\r\nB. ATLAS project documentation:\r\nD:\\ATLAS\\PROJECT\r\nD:\\ATLAS\\KNOWLEDGE\r\nD:\\ATLAS\\TASKS\r\nD:\\ATLAS\\CHANGELOG\r\n\r\nC. Existing reverse-engineering documentation and reports.\r\n\r\nD. Available Antigravity project artifacts, conversation records, task histories, prompts, and implementation notes.\r\n\r\nE. Existing Git history and commits.\r\n\r\nDo not assume every source exists or is accessible.\r\n\r\nReport unavailable sources explicitly. Never fabricate recovered decisions.\r\n\r\n3. DEEP TECHNICAL UNDERSTANDING\r\n\r\nDo not merely inventory files.\r\n\r\nUnderstand:\r\n\r\n- Overall game architecture.\r\n- Behavior Pack and Resource Pack structure.\r\n- Script entry points and dependencies.\r\n- Entity and creature systems.\r\n- Pok\u00e9mon data and stat structures.\r\n- Battle and combat systems.\r\n- Inventory and item systems.\r\n- UI and interaction systems.\r\n- Progression and evolution systems.\r\n- World interactions and other implemented gameplay.\r\n- Asset pipeline and resource dependencies.\r\n- External integrations and configuration.\r\n\r\nOnly investigate systems that actually exist or are documented as planned.\r\n\r\nMap dependencies between systems and identify incomplete connections.\r\n\r\n4. DEVELOPMENT HISTORY RECONSTRUCTION\r\n\r\nReconstruct the development timeline where evidence is available.\r\n\r\nIdentify:\r\n\r\n- Original implementation goals.\r\n- Major architectural decisions.\r\n- Changes requested by the owner.\r\n- Features explicitly excluded.\r\n- Features postponed.\r\n- Rejected approaches.\r\n- Known bugs and unresolved issues.\r\n- Work interrupted when development moved from Antigravity to Hermes.\r\n\r\nPreserve the distinction between confirmed decisions and uncertain interpretations.\r\n\r\nFor every important decision, include its evidence source.\r\n\r\n5. IMPLEMENTATION VERIFICATION\r\n\r\nInspect actual code and assets.\r\n\r\nClassify every major feature as:\r\n\r\n- IMPLEMENTED AND VERIFIED\r\n- IMPLEMENTED BUT UNVERIFIED\r\n- PARTIALLY IMPLEMENTED\r\n- PLANNED ONLY\r\n- EXPLICITLY EXCLUDED\r\n- UNKNOWN\r\n\r\nDo not classify a feature as working merely because its files exist.\r\n\r\nIdentify missing dependencies, disconnected modules, unused configurations, incomplete references, and broken integration points.\r\n\r\n6. SYSTEM DEPENDENCY MAP\r\n\r\nBuild a dependency map showing:\r\n\r\n- Which systems depend on other systems.\r\n- Which systems are foundational.\r\n- Which systems can be developed independently.\r\n- Which incomplete systems block other development.\r\n- Which assets or configurations are required by each system.\r\n\r\nDo not invent dependencies without evidence.\r\n\r\n7. RECOVERY DOCUMENTATION\r\n\r\nCreate:\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_RECOVERY_REPORT.md\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_SYSTEM_MAP.md\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_DECISION_REGISTER.md\r\n\r\nD:\\ATLAS\\PROJECT\\RORIA_RPG_DEVELOPMENT_STATUS.md\r\n\r\nThese documents must provide a unified and evidence-based understanding of the project.\r\n\r\n8. CROSS-AGENT KNOWLEDGE\r\n\r\nPrepare the recovered project context so that:\r\n\r\n- ATLAS-BRAIN understands project goals and decisions.\r\n- ATLAS-WORKER understands implementation structure and coding constraints.\r\n- ATLAS-REVIEW understands intended behavior and acceptance criteria.\r\n- Antigravity can continue visual and development work without contradicting existing decisions.\r\n\r\nAvoid duplicating large documentation unnecessarily. Use clear references between documents.\r\n\r\n9. STRICT SAFETY RULES\r\n\r\nThis phase is READ-ONLY regarding game implementation.\r\n\r\n- Do not modify game source code.\r\n- Do not delete, move, or replace assets.\r\n- Do not implement missing features.\r\n- Do not reverse previously approved exclusions.\r\n- Do not change project architecture.\r\n- Do not commit changes.\r\n- Do not assume missing historical information.\r\n- Do not overwrite existing documentation without explicit approval.\r\n\r\nYou may create the four recovery documents listed above.\r\n\r\n10. INDEPENDENT REVIEW\r\n\r\nUse ATLAS-REVIEW to assess:\r\n\r\n- Accuracy of recovered information.\r\n- Evidence quality.\r\n- Completeness of system mapping.\r\n- Consistency of recovered decisions.\r\n- Correct classification of implementation status.\r\n\r\nCorrect factual mistakes before presenting the final report.\r\n\r\n11. FINAL DELIVERABLE\r\n\r\nProvide:\r\n\r\n1. Executive project summary.\r\n2. Actual implementation status.\r\n3. Reconstructed development history.\r\n4. Confirmed owner decisions.\r\n5. Explicitly excluded features.\r\n6. Technical architecture and dependency map.\r\n7. Unresolved issues.\r\n8. Missing or inaccessible historical information.\r\n9. Recommended continuation sequence.\r\n10. Evidence references for important conclusions.\r\n\r\nIMPORTANT:\r\n\r\nDo not begin implementation after completing recovery.\r\n\r\nWait for explicit project-owner approval before starting the next development phase.",
+      "created_at": "2026-12-15T18:51:21.744648Z",
+      "status": "completed",
+      "route_type": "general",
+      "response_summary": "RECOVERY COMPLETE. READ-ONLY AUDIT VERIFIED. ZERO GAME FILES MODIFIED. ZERO COMMITS MADE.\n\nCreated 4 recovery documents (verified by independent ATLAS-REVIEW audit: PASS WITH MINOR FIXES, applied):\n  D:\\ATLAS\\PROJECT\\RORIA_RPG_RECOVERY_REPORT.md\n  D:\\ATLAS\\PROJECT\\RORIA_RPG_SYSTEM_MAP.md\n  D:\\ATLAS\\PROJECT\\RORIA_RPG_DECISION_REGISTER.md\n  D:\\ATLAS\\PROJECT\\RORIA_RPG_DEVELOPMENT_STATUS.md\n\n1. EXECUTIVE PROJECT SUMMARY\n\nRoria RPG (namespace roria_rpg) is Minecraft Bedrock creature-collector RPG rec"
+    }
+  },
+  "last_date": "20261215"
+}

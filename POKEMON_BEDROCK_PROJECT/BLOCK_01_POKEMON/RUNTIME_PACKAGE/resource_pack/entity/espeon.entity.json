@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:espeon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/espeon",
+        "shiny": "textures/entity/pokemon/espeon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.espeon"
+      },
+      "animations": {
+        "idle": "animation.espeon.idle",
+        "walk": "animation.espeon.walk",
+        "run": "animation.espeon.run",
+        "attack": "animation.espeon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.espeon"
+      ]
+    }
+  }
+}

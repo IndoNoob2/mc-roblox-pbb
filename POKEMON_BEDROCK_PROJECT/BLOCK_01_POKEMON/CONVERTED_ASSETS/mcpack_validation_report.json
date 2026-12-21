@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-16T18:15:39+08:00",
+  "mcpack_path": "D:\\POKEMON_BEDROCK_PROJECT\\BLOCK_01_POKEMON\\CONVERTED_ASSETS\\pokemon_block01_prototypes_rp.mcpack",
+  "header_uuid": "833b535a-5616-42b1-9367-e1f58ccba620",
+  "module_uuid": "ccbff001-513c-4773-8f9d-6b7ffd41db82",
+  "min_engine_version": [
+    1,
+    21,
+    0
+  ],
+  "total_files": 147,
+  "json_files_validated": 93,
+  "png_files_packaged": 54,
+  "uncompressed_kb": 13203.0,
+  "compressed_mcpack_kb": 8597.3,
+  "compression_ratio_pct": 34.9,
+  "validation_errors": [],
+  "status": "PASS"
+}

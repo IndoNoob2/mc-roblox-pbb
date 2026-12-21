@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:charmander",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/charmander",
+        "shiny": "textures/entity/pokemon/charmander_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.charmander"
+      },
+      "animations": {
+        "idle": "animation.charmander.idle",
+        "walk": "animation.charmander.walk",
+        "run": "animation.charmander.run",
+        "attack": "animation.charmander.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.charmander"
+      ]
+    }
+  }
+}

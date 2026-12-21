@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:vaporeon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/vaporeon",
+        "shiny": "textures/entity/pokemon/vaporeon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.vaporeon"
+      },
+      "animations": {
+        "idle": "animation.vaporeon.idle",
+        "walk": "animation.vaporeon.walk",
+        "run": "animation.vaporeon.run",
+        "attack": "animation.vaporeon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.vaporeon"
+      ]
+    }
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-12-14T21:07:24+08:00",
+  "stage": "STAGE_B_PROTOTYPE_V001",
+  "overall_status": "PASS",
+  "checks_passed": 57,
+  "checks_total": 57,
+  "two_layer_runtime_clean": true,
+  "prototypes": [
+    {
+      "creature_id": "charizard-mega-x",
+      "prototype_slot": "POKEMON_01",
+      "display_title": "Mega Charizard X (#0006)",
+      "triangles": 5684,
+      "bones": 22,
+      "clips": 14,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 2.66,
+      "blend_kb": 211.4,
+      "geo_kb": 394.8,
+      "anim_kb": 7.7,
+      "base_tex_kb": 9.4,
+      "shiny_tex_kb": 9.3,
+      "mer_kb": 6.3,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "charizard-mega-x_V001.blend (211.4 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "5,684 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.4 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.3 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=21, tris=5,684"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 5,684 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "14 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    },
+    {
+      "creature_id": "charizard-mega-y",
+      "prototype_slot": "POKEMON_01",
+      "display_title": "Mega Charizard Y (#0006)",
+      "triangles": 4724,
+      "bones": 22,
+      "clips": 14,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 2.66,
+      "blend_kb": 192.9,
+      "geo_kb": 323.9,
+      "anim_kb": 7.7,
+      "base_tex_kb": 9.4,
+      "shiny_tex_kb": 9.8,
+      "mer_kb": 6.3,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "charizard-mega-y_V001.blend (192.9 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "4,724 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.4 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.8 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=21, tris=4,724"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 4,724 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "14 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    },
+    {
+      "creature_id": "charizard",
+      "prototype_slot": "POKEMON_01",
+      "display_title": "Charizard (#0006)",
+      "triangles": 4360,
+      "bones": 22,
+      "clips": 14,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 2.66,
+      "blend_kb": 185.7,
+      "geo_kb": 298.5,
+      "anim_kb": 7.6,
+      "base_tex_kb": 9.6,
+      "shiny_tex_kb": 9.3,
+      "mer_kb": 6.3,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "charizard_V001.blend (185.7 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "4,360 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.6 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.3 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=21, tris=4,360"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 4,360 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "14 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    },
+    {
+      "creature_id": "eevee",
+      "prototype_slot": "POKEMON_02",
+      "display_title": "Eevee (#0133)",
+      "triangles": 5476,
+      "bones": 18,
+      "clips": 13,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 1.33,
+      "blend_kb": 194.4,
+      "geo_kb": 357.2,
+      "anim_kb": 5.8,
+      "base_tex_kb": 9.0,
+      "shiny_tex_kb": 8.9,
+      "mer_kb": 0.0,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "eevee_V001.blend (194.4 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "5,476 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.0 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 8.9 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=15, tris=5,476"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 5,476 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "13 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    },
+    {
+      "creature_id": "meowth-alola",
+      "prototype_slot": "POKEMON_03",
+      "display_title": "Alolan Meowth (#0052)",
+      "triangles": 3112,
+      "bones": 16,
+      "clips": 13,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 2.66,
+      "blend_kb": 155.4,
+      "geo_kb": 211.7,
+      "anim_kb": 4.9,
+      "base_tex_kb": 9.2,
+      "shiny_tex_kb": 8.7,
+      "mer_kb": 6.4,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "meowth-alola_V001.blend (155.4 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "3,112 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.2 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 8.7 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=14, tris=3,112"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 3,112 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "13 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    },
+    {
+      "creature_id": "meowth-galar",
+      "prototype_slot": "POKEMON_03",
+      "display_title": "Galarian Meowth (#0052)",
+      "triangles": 3636,
+      "bones": 16,
+      "clips": 13,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 2.66,
+      "blend_kb": 165.1,
+      "geo_kb": 251.8,
+      "anim_kb": 4.9,
+      "base_tex_kb": 10.0,
+      "shiny_tex_kb": 10.1,
+      "mer_kb": 6.2,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "meowth-galar_V001.blend (165.1 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "3,636 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 10.0 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 10.1 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=14, tris=3,636"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 3,636 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "13 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    },
+    {
+      "creature_id": "meowth",
+      "prototype_slot": "POKEMON_03",
+      "display_title": "Meowth \u2014 Kanto (#0052)",
+      "triangles": 3216,
+      "bones": 16,
+      "clips": 13,
+      "texture_resolution": "512x512",
+      "estimated_vram_mb": 2.66,
+      "blend_kb": 157.3,
+      "geo_kb": 219.2,
+      "anim_kb": 4.8,
+      "base_tex_kb": 9.2,
+      "shiny_tex_kb": 9.0,
+      "mer_kb": 6.4,
+      "checks_passed": 8,
+      "checks_total": 8,
+      "status": "PASS",
+      "checks": [
+        {
+          "domain": "Model QA",
+          "check": "Editable .blend master exists",
+          "status": "PASS",
+          "detail": "meowth_V001.blend (157.3 KB)"
+        },
+        {
+          "domain": "Model QA",
+          "check": "Polygon budget (2,000-8,000 tris)",
+          "status": "PASS",
+          "detail": "3,216 tris"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Base Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.2 KB"
+        },
+        {
+          "domain": "Texture QA",
+          "check": "Shiny Color PNG valid 512x512/1024x1024",
+          "status": "PASS",
+          "detail": "512x512, 9.0 KB"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "Zero Minecraft cubes (pure poly_mesh)",
+          "status": "PASS",
+          "detail": "cubes=0, poly_mesh_bones=14, tris=3,216"
+        },
+        {
+          "domain": "Bedrock QA",
+          "check": "All poly_mesh indices in-bounds",
+          "status": "PASS",
+          "detail": "Validated 3,216 triangles"
+        },
+        {
+          "domain": "Rig & Animation QA",
+          "check": "All animation bone tracks match rig bones",
+          "status": "PASS",
+          "detail": "13 clips validated, broken_refs=0"
+        },
+        {
+          "domain": "Runtime QA",
+          "check": "All Bedrock runtime pack files present",
+          "status": "PASS",
+          "detail": "geo + anim + entity + render_controller + std/shiny PNGs"
+        }
+      ]
+    }
+  ]
+}

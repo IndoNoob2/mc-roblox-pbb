@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "pokemon:glaceon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/pokemon/glaceon",
+        "shiny": "textures/entity/pokemon/glaceon_shiny"
+      },
+      "geometry": {
+        "default": "geometry.pokemon.glaceon"
+      },
+      "animations": {
+        "idle": "animation.glaceon.idle",
+        "walk": "animation.glaceon.walk",
+        "run": "animation.glaceon.run",
+        "attack": "animation.glaceon.attack"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.pokemon.glaceon"
+      ]
+    }
+  }
+}
